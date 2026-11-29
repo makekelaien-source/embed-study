@@ -1,8 +1,0 @@
-{
-  "role": "teacher_argument_units_probe",
-  "source": "#include \"D20-device-state.h\"\n#include <stdio.h>\nint main(void)\n{\n    int values[] = {20, -999, 30};\n    printf(\"bytes=%zu elements=%zu RUN=%d START=%d STOP=%d\\n\", sizeof values, sizeof values / sizeof values[0], RUN, START, STOP);\n    return 0;\n}\n",
-  "build_exit": 0,
-  "build_stderr": "",
-  "run_exit": 0,
-  "stdout": "bytes=12 elements=3 RUN=2 START=1 STOP=2\n"
-}
