@@ -1,0 +1,9 @@
+{
+  "role": "teacher_pointer_declaration_example",
+  "source": "#include <stdio.h>\nint main(void)\n{\n    int a = 10;\n    int b = 20;\n    int *p = &a;\n    printf(\"declare: a=%d b=%d points_a=%d points_b=%d\\n\", a, b, p == &a, p == &b);\n    *p = b;\n    printf(\"write_object: a=%d b=%d points_a=%d points_b=%d\\n\", a, b, p == &a, p == &b);\n    p = &b;\n    printf(\"change_pointer: a=%d b=%d points_a=%d points_b=%d\\n\", a, b, p == &a, p == &b);\n    return 0;\n}\n",
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "run_stdout": "declare: a=10 b=20 points_a=1 points_b=0\nwrite_object: a=20 b=20 points_a=1 points_b=0\nchange_pointer: a=20 b=20 points_a=0 points_b=1\n",
+  "run_stderr": ""
+}

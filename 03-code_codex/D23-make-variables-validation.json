@@ -1,0 +1,15 @@
+{
+  "role": "teacher_make_variables_minimal_example",
+  "makefile": "CC = gcc\nCFLAGS = -std=c11 -Wall\n\napp.exe: app.c\n\t$(CC) $(CFLAGS) app.c -o app.exe\n\napp.o: app.c\n\t$(CC) $(CFLAGS) -c app.c -o app.o\n",
+  "c_source": "#include <stdio.h>\nint main(void)\n{\n    puts(\"MAKE_VARIABLES=PASS\");\n    return 0;\n}\n",
+  "dry_run_exit": 0,
+  "dry_run_stdout": "gcc -std=c11 -Wall app.c -o app.exe\n",
+  "build_exit": 0,
+  "build_stdout": "gcc -std=c11 -Wall app.c -o app.exe\n",
+  "build_stderr": "",
+  "run_exit": 0,
+  "run_stdout": "MAKE_VARIABLES=PASS\n",
+  "object_prediction_precheck_exit": 0,
+  "object_prediction_command": "gcc -std=c11 -Wall -c app.c -o app.o\n",
+  "student_project_modified": false
+}

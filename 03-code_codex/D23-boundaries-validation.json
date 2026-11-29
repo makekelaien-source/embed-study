@@ -1,0 +1,211 @@
+{
+  "role": "teacher_boundary_validation",
+  "proof_stage": "host",
+  "student_core_modified": false,
+  "created_at": "2026-11-29T16:19:38.187103+08:00",
+  "status": "passed",
+  "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\teacher-pipeline-boundaries.c",
+  "source_sha256": "25c406e7bcdf2f9ead58d4f1aa380957edea26297ffe950846acdef771ada755",
+  "source_sha256_after": "25c406e7bcdf2f9ead58d4f1aa380957edea26297ffe950846acdef771ada755",
+  "receipt_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-boundaries-validation.json",
+  "temporary_build_directory": "C:\\Users\\Admin\\AppData\\Local\\Temp\\d23_teacher_boundaries_y9yey1hj",
+  "assertions_enabled": true,
+  "compiler_path": "D:\\embedded\\mingw64\\bin\\gcc.exe",
+  "compiler_sha256": "7e7ed95e0333c76afa593cbb732a4f22c37a9420b091a66b0ebb27077bf3a9b4",
+  "compiler_version": {
+    "argv": [
+      "D:\\embedded\\mingw64\\bin\\gcc.exe",
+      "--version"
+    ],
+    "command": "D:\\embedded\\mingw64\\bin\\gcc.exe --version",
+    "cwd": "D:\\Apostgraduate\\opencode\\embed-study",
+    "started_at": "2026-11-29T16:19:37.817174+08:00",
+    "duration_seconds": 0.004958,
+    "exit_code": 0,
+    "stdout": "gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "stderr": ""
+  },
+  "dependencies": [
+    {
+      "path": "03-code_codex/D22-command-pipeline/submit-command.c",
+      "sha256": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+      "sha256_after": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/shared-command/d12-command-kind.c",
+      "sha256": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+      "sha256_after": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D19-ring-queue.c",
+      "sha256": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+      "sha256_after": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D20-device-step.c",
+      "sha256": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30",
+      "sha256_after": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/consume-all.c",
+      "sha256": "f12db0d0a6249a2190ab1ea729a5b4721a5c987c5d558bcb4ee5fc0300037081",
+      "sha256_after": "f12db0d0a6249a2190ab1ea729a5b4721a5c987c5d558bcb4ee5fc0300037081",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D22-statistics/sample-stats.c",
+      "sha256": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+      "sha256_after": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D22-statistics/collect-samples.c",
+      "sha256": "11312e4a48a099acce648f2a814f5d3cb7a5e2775a88d26eb505fa9530936a7b",
+      "sha256_after": "11312e4a48a099acce648f2a814f5d3cb7a5e2775a88d26eb505fa9530936a7b",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D23-device-statistics/stats-equal.c",
+      "sha256": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+      "sha256_after": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D22-command-pipeline/submit-command.h",
+      "sha256": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b",
+      "sha256_after": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/shared-command/d12-command-kind.h",
+      "sha256": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d",
+      "sha256_after": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D19-ring-queue.h",
+      "sha256": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266",
+      "sha256_after": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D20-device-state.h",
+      "sha256": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee",
+      "sha256_after": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/queue-device-all.h",
+      "sha256": "09d80d9e1ddc5a04e28150f2c7ab2b6d6f5c59fc817b38182bfbbdc4fbe41d8d",
+      "sha256_after": "09d80d9e1ddc5a04e28150f2c7ab2b6d6f5c59fc817b38182bfbbdc4fbe41d8d",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D22-statistics/sample-stats.h",
+      "sha256": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+      "sha256_after": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D22-statistics/collect-samples.h",
+      "sha256": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833",
+      "sha256_after": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D23-device-statistics/stats-equal.h",
+      "sha256": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+      "sha256_after": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+      "unchanged": true
+    }
+  ],
+  "protected_student_entry_and_build_files": [
+    {
+      "path": "03-code_codex/D23-device-statistics/test-main.c",
+      "sha256": "bdbfb90ec5c06f653f9eca975ec7b4be6777b59a4386dd4830efe218a213695e",
+      "sha256_after": "bdbfb90ec5c06f653f9eca975ec7b4be6777b59a4386dd4830efe218a213695e",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D23-device-statistics/test-main-v8.c",
+      "sha256": "bdbfb90ec5c06f653f9eca975ec7b4be6777b59a4386dd4830efe218a213695e",
+      "sha256_after": "bdbfb90ec5c06f653f9eca975ec7b4be6777b59a4386dd4830efe218a213695e",
+      "unchanged": true
+    },
+    {
+      "path": "03-code_codex/D23-device-statistics/Makefile",
+      "sha256": "97fe8afb305663d8122b55b93f04de6aabd03edd7fb8e573a8e7572157946d89",
+      "sha256_after": "97fe8afb305663d8122b55b93f04de6aabd03edd7fb8e573a8e7572157946d89",
+      "unchanged": true
+    }
+  ],
+  "changed_existing_files": [],
+  "preconditions": [
+    "Queues are initialized with valid capacity-three ring invariants.",
+    "Queue, state and output pointers denote valid objects.",
+    "Positive sample counts have readable arrays; NULL samples are used only with count zero.",
+    "Only valid DeviceState and DeviceEvent enumerators are supplied.",
+    "Operation calls execute outside assertions; assertions compare independent expected values."
+  ],
+  "coverage": [
+    "24 invalid-text cases: NULL, empty, RUNx, STOPx, lowercase, leading space at occupancy 0..3; queue fields, state and report preserved; INVALID priority at full capacity.",
+    "Both legal commands against a wrapped full queue return SUBMIT_FULL; all slots, head, tail, count, state, report and input samples preserved.",
+    "Wrapped logical FIFO STOP, STOP, START is checked through queue_pop on a value copy and device_consume_all on the original; final RUN followed by exact 0.5-average sampling.",
+    "Two instances interleaved: SAFE preserves an independent old report while the other transitions IDLE to RUN, refreshes twice, consumes STOP, returns IDLE and preserves the last report.",
+    "Empty consumption in all four states returns QUEUE_EMPTY and preserves every queue field, state and report.",
+    "Inactive state takes priority over empty data; RUN empty and all-invalid batches return COLLECT_NO_DATA with distinct reports; valid zero average returns COLLECT_OK.",
+    "Every positive-count sample array is compared with independent fixed expected elements."
+  ],
+  "build": {
+    "argv": [
+      "D:\\embedded\\mingw64\\bin\\gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline",
+      "-ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command",
+      "-ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device",
+      "-ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+      "-ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\teacher-pipeline-boundaries.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\consume-all.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\d23_teacher_boundaries_y9yey1hj\\teacher-pipeline-boundaries.exe"
+    ],
+    "command": "D:\\embedded\\mingw64\\bin\\gcc.exe -std=c11 -Wall -Wextra -Werror -pedantic -ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline -ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command -ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device -ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics -ID:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\teacher-pipeline-boundaries.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-step.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\consume-all.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c -o C:\\Users\\Admin\\AppData\\Local\\Temp\\d23_teacher_boundaries_y9yey1hj\\teacher-pipeline-boundaries.exe",
+    "cwd": "D:\\Apostgraduate\\opencode\\embed-study",
+    "started_at": "2026-11-29T16:19:37.822418+08:00",
+    "duration_seconds": 0.311531,
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "run": {
+    "argv": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\d23_teacher_boundaries_y9yey1hj\\teacher-pipeline-boundaries.exe"
+    ],
+    "command": "C:\\Users\\Admin\\AppData\\Local\\Temp\\d23_teacher_boundaries_y9yey1hj\\teacher-pipeline-boundaries.exe",
+    "cwd": "D:\\Apostgraduate\\opencode\\embed-study",
+    "started_at": "2026-11-29T16:19:38.133190+08:00",
+    "duration_seconds": 0.05261,
+    "exit_code": 0,
+    "stdout": "INVALID_TEXT_24_CASES=PASS\nFULL_QUEUE_BOTH_COMMANDS=PASS\nWRAPPED_FIFO_AND_COLLECTION=PASS\nINTERLEAVED_SAFE_RUN_INSTANCES=PASS\nEMPTY_CONSUMPTION_ALL_FOUR_STATES=PASS\nCOLLECTION_RESULT_CONTRACT_AND_INPUTS=PASS\nD23_TEACHER_PIPELINE_BOUNDARIES=PASS\n",
+    "stderr": ""
+  },
+  "unverified": [
+    "Physical hardware, peripheral electrical behavior and real-time timing are outside this host validation."
+  ]
+}

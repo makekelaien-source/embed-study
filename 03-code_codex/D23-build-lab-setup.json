@@ -1,0 +1,258 @@
+{
+  "kind": "teacher_temporary_header_dependency_lab_setup",
+  "performed_at": "2026-11-29T16:16:35.301097+08:00",
+  "lab_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9",
+  "lab_build_directory": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics",
+  "preserve_lab_for_coordinator": true,
+  "accepted_main_snapshot": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\test-main-v8.c",
+  "copied_files": [
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\Makefile",
+      "source_relative": "D23-device-statistics/Makefile",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\Makefile",
+      "lab_relative": "D23-device-statistics/Makefile",
+      "sha256": "97fe8afb305663d8122b55b93f04de6aabd03edd7fb8e573a8e7572157946d89",
+      "bytes": 2142
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\test-main-v8.c",
+      "source_relative": "D23-device-statistics/test-main-v8.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\test-main.c",
+      "lab_relative": "D23-device-statistics/test-main.c",
+      "sha256": "bdbfb90ec5c06f653f9eca975ec7b4be6777b59a4386dd4830efe218a213695e",
+      "bytes": 2679
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.h",
+      "source_relative": "D23-device-statistics/stats-equal.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\stats-equal.h",
+      "lab_relative": "D23-device-statistics/stats-equal.h",
+      "sha256": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+      "bytes": 163
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+      "source_relative": "D23-device-statistics/stats-equal.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\stats-equal.c",
+      "lab_relative": "D23-device-statistics/stats-equal.c",
+      "sha256": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+      "bytes": 290
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+      "source_relative": "D22-command-pipeline/submit-command.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-command-pipeline\\submit-command.c",
+      "lab_relative": "D22-command-pipeline/submit-command.c",
+      "sha256": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+      "bytes": 496
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.h",
+      "source_relative": "D22-command-pipeline/submit-command.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-command-pipeline\\submit-command.h",
+      "lab_relative": "D22-command-pipeline/submit-command.h",
+      "sha256": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b",
+      "bytes": 348
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+      "source_relative": "shared-command/d12-command-kind.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\shared-command\\d12-command-kind.c",
+      "lab_relative": "shared-command/d12-command-kind.c",
+      "sha256": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+      "bytes": 283
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.h",
+      "source_relative": "shared-command/d12-command-kind.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\shared-command\\d12-command-kind.h",
+      "lab_relative": "shared-command/d12-command-kind.h",
+      "sha256": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d",
+      "bytes": 100
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+      "source_relative": "D21-queue-device/D19-ring-queue.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\D19-ring-queue.c",
+      "lab_relative": "D21-queue-device/D19-ring-queue.c",
+      "sha256": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+      "bytes": 565
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.h",
+      "source_relative": "D21-queue-device/D19-ring-queue.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\D19-ring-queue.h",
+      "lab_relative": "D21-queue-device/D19-ring-queue.h",
+      "sha256": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266",
+      "bytes": 387
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+      "source_relative": "D21-queue-device/D20-device-step.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\D20-device-step.c",
+      "lab_relative": "D21-queue-device/D20-device-step.c",
+      "sha256": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30",
+      "bytes": 529
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-state.h",
+      "source_relative": "D21-queue-device/D20-device-state.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\D20-device-state.h",
+      "lab_relative": "D21-queue-device/D20-device-state.h",
+      "sha256": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee",
+      "bytes": 239
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\consume-all.c",
+      "source_relative": "D21-queue-device/consume-all.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\consume-all.c",
+      "lab_relative": "D21-queue-device/consume-all.c",
+      "sha256": "f12db0d0a6249a2190ab1ea729a5b4721a5c987c5d558bcb4ee5fc0300037081",
+      "bytes": 386
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\queue-device-all.h",
+      "source_relative": "D21-queue-device/queue-device-all.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D21-queue-device\\queue-device-all.h",
+      "lab_relative": "D21-queue-device/queue-device-all.h",
+      "sha256": "09d80d9e1ddc5a04e28150f2c7ab2b6d6f5c59fc817b38182bfbbdc4fbe41d8d",
+      "bytes": 248
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+      "source_relative": "D22-statistics/sample-stats.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-statistics\\sample-stats.c",
+      "lab_relative": "D22-statistics/sample-stats.c",
+      "sha256": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+      "bytes": 692
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.h",
+      "source_relative": "D22-statistics/sample-stats.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-statistics\\sample-stats.h",
+      "lab_relative": "D22-statistics/sample-stats.h",
+      "sha256": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+      "bytes": 231
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c",
+      "source_relative": "D22-statistics/collect-samples.c",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-statistics\\collect-samples.c",
+      "lab_relative": "D22-statistics/collect-samples.c",
+      "sha256": "11312e4a48a099acce648f2a814f5d3cb7a5e2775a88d26eb505fa9530936a7b",
+      "bytes": 563
+    },
+    {
+      "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.h",
+      "source_relative": "D22-statistics/collect-samples.h",
+      "lab_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-statistics\\collect-samples.h",
+      "lab_relative": "D22-statistics/collect-samples.h",
+      "sha256": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833",
+      "bytes": 400
+    }
+  ],
+  "copied_file_count": 18,
+  "commands": [
+    {
+      "label": "ordinary_make_baseline",
+      "cwd": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics",
+      "command": [
+        "D:\\embedded\\mingw64\\bin\\mingw32-make.exe"
+      ],
+      "started_at": "2026-11-29T16:16:34.825143+08:00",
+      "finished_at": "2026-11-29T16:16:35.190690+08:00",
+      "exit_code": 0,
+      "stdout": "gcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c test-main.c -o test-main.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D22-command-pipeline/submit-command.c -o submit-command.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../shared-command/d12-command-kind.c -o d12-command-kind.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D21-queue-device/D19-ring-queue.c -o D19-ring-queue.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D21-queue-device/D20-device-step.c -o D20-device-step.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D21-queue-device/consume-all.c -o consume-all.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D22-statistics/sample-stats.c -o sample-stats.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c ../D22-statistics/collect-samples.c -o collect-samples.o\ngcc -I../D22-command-pipeline -I../shared-command -I../D21-queue-device -I../D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic -c stats-equal.c -o stats-equal.o\ngcc -std=c11 -Wall -Wextra -Werror -pedantic test-main.o submit-command.o d12-command-kind.o D19-ring-queue.o D20-device-step.o consume-all.o sample-stats.o collect-samples.o stats-equal.o -o device-statistics-check.exe\n",
+      "stderr": ""
+    },
+    {
+      "label": "accepted_six_stage_copy",
+      "cwd": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics",
+      "command": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\device-statistics-check.exe"
+      ],
+      "started_at": "2026-11-29T16:16:35.190690+08:00",
+      "finished_at": "2026-11-29T16:16:35.278280+08:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "ordinary_make_n_no_changes",
+      "cwd": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics",
+      "command": [
+        "D:\\embedded\\mingw64\\bin\\mingw32-make.exe",
+        "-n"
+      ],
+      "started_at": "2026-11-29T16:16:35.278280+08:00",
+      "finished_at": "2026-11-29T16:16:35.300116+08:00",
+      "exit_code": 0,
+      "stdout": "mingw32-make: 'device-statistics-check.exe' is up to date.\n",
+      "stderr": ""
+    }
+  ],
+  "generated_artifacts": [
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\collect-samples.o",
+      "sha256": "915bc1957ae382785a4ea5c8e2893d6fc4e9f2d183f41aa68a9b06930baae87c",
+      "bytes": 930
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\consume-all.o",
+      "sha256": "5b00922f632395a4934344164fb59be0deea58133984c92f974f6c0a36f02d54",
+      "bytes": 943
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\d12-command-kind.o",
+      "sha256": "0a41c88e81505005c1dd18613cf209f3ab4066328ddb39f7bd94c7e57957502a",
+      "bytes": 983
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\D19-ring-queue.o",
+      "sha256": "78c389dc78f3d5510d7f53edeb3d67eab27321e06d14393d91a1fd2a4eced79a",
+      "bytes": 1067
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\D20-device-step.o",
+      "sha256": "f2c70e17614595c23305b5fffac21ab6b4ec120745ff6298f6f01a4ba9f13a18",
+      "bytes": 828
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\device-statistics-check.exe",
+      "sha256": "665c9349eb645d4f5f1882c5c8a3a22b802d7cf633f01b19fc14a547c7e75a80",
+      "bytes": 68760
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\sample-stats.o",
+      "sha256": "c5b259bd63e8198da88dffa902e3ed0bf08b5c96872a2079b3d69bf752bfa3d9",
+      "bytes": 1052
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\stats-equal.o",
+      "sha256": "c9e6b0991434dfff476111bd34da843ba40d8020828cc59bac80e8f133f32205",
+      "bytes": 855
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\submit-command.o",
+      "sha256": "30ffbacd8c2a63224cf3c71413fdd8296d98e91875e72510436d41d24b51b7c5",
+      "bytes": 941
+    },
+    {
+      "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D23-device-statistics\\test-main.o",
+      "sha256": "4b3dc4da46754874577f4558dcf12505867f0d35aef392c42e9b7ee82179fdd2",
+      "bytes": 4229
+    }
+  ],
+  "official_source_hashes_unchanged": true,
+  "sample_stats_header": {
+    "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-build-lab-e64n_vj9\\D22-statistics\\sample-stats.h",
+    "sha256_before": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "sha256_after": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "unchanged": true,
+    "intentionally_modified": false
+  },
+  "dry_run_scheduled_compiler_commands": [],
+  "dry_run_confirmed_up_to_date": true,
+  "setup_verified": true,
+  "scope": "Copied accepted student code, teacher build validation only; no official source writes."
+}

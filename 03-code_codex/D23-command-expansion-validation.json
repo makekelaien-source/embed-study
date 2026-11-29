@@ -1,0 +1,36 @@
+{
+  "role": "teacher_command_spacing_verification",
+  "results": [
+    {
+      "case": "student_spacing",
+      "arguments": [
+        "gcc",
+        "-std=c11",
+        "-",
+        "Wall",
+        "-c",
+        "app.c",
+        "-o",
+        "app.o"
+      ],
+      "exit_code": 1,
+      "stderr": "gcc: fatal error: cannot specify '-o' with '-c', '-S' or '-E' with multiple files\ncompilation terminated.\n",
+      "object_exists": false
+    },
+    {
+      "case": "correct_spacing",
+      "arguments": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-c",
+        "app.c",
+        "-o",
+        "app.o"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "object_exists": true
+    }
+  ]
+}

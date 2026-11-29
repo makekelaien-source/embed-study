@@ -1,0 +1,73 @@
+{
+  "kind": "D24_teacher_preparation_only",
+  "performed_at": "2026-11-29T20:01:14.005231+08:00",
+  "lesson": {
+    "path": "D:\\Apostgraduate\\opencode\\embed-study\\04-notes\\D24-g0-contracts-and-streams.md",
+    "sha256": "68f8ed08482aa58540d889956ba9bc0fcf6209a681b64ddf85e1a33595ced194",
+    "planned_minutes": 300,
+    "opening_question_preserves_D23_unanswered_alias_case": true,
+    "teaching_dependency_order_explained": true
+  },
+  "new_files": [
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\04-notes\\D24-g0-contracts-and-streams.md",
+      "sha256": "68f8ed08482aa58540d889956ba9bc0fcf6209a681b64ddf85e1a33595ced194",
+      "bytes": 17380
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream.h",
+      "sha256": "6d713a5ecb07521e6b18ed8ba72f31cc99b018c0042e4301672f650936672b43",
+      "bytes": 647
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-line-feed.c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-submit-counted.c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-stream-context-demo.c",
+      "sha256": "ff7a33489f88afa1a99f7ced40f6298991e8690278b18916223884a23b2f2a8b",
+      "bytes": 662
+    }
+  ],
+  "compile": {
+    "command": [
+      "D:/embedded/mingw64/bin/gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-stream-context-demo.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-preflight-xb3s7g4v\\D24-stream-context-demo.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "run": {
+    "command": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-preflight-xb3s7g4v\\D24-stream-context-demo.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "D24_CONTEXT_DEMO=PASS chunks=2 bytes=4 last=LF\n",
+    "stderr": ""
+  },
+  "student_targets_not_implemented": [
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-line-feed.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-submit-counted.c"
+  ],
+  "student_target_bytes": [
+    0,
+    0
+  ],
+  "target_function_tests_run": false,
+  "A02_full_acceptance_passed": false,
+  "A03_counted_implementation_passed": false
+}

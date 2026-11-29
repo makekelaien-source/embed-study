@@ -1,0 +1,8 @@
+{
+  "role": "teacher_minimal_example",
+  "source": "#include \"sample-stats.h\"\n#include <stdio.h>\nint main(void)\n{\n    struct SampleStats report = {7, 8, 9, 10.0f};\n    struct SampleStats fresh = {2, 1, 50, 25.0f};\n    struct SampleStats *p = &report;\n    *p = fresh;\n    printf(\"%d %d %d %.1f\\n\", report.valid_count, report.invalid_count, report.sum, (double)report.average);\n    return 0;\n}\n",
+  "build_exit": 0,
+  "run_exit": 0,
+  "stdout": "2 1 50 25.0\n",
+  "expected_stdout": "2 1 50 25.0\n"
+}

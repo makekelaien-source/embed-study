@@ -1,0 +1,16 @@
+{
+  "role": "teacher_field_pointer_clarification",
+  "source": "#include \"D19-ring-queue.h\"\n#include \"D20-device-state.h\"\n#include <stdio.h>\nint main(void)\n{\n    struct IntQueue q = {0};\n    enum DeviceState state = IDLE;\n    unsigned int *a = &q.count;\n    enum DeviceState *b = &state;\n    printf(\"count=%u state_is_idle=%d points_count=%d points_state=%d\\n\", *a, *b == IDLE, a == &q.count, b == &state);\n    return 0;\n}\n",
+  "compiler_flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic"
+  ],
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "count=0 state_is_idle=1 points_count=1 points_state=1\n",
+  "student_source_modified": false
+}

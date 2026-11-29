@@ -1,0 +1,21 @@
+{
+  "role": "teacher_assert_business_operations_comparison",
+  "source": "#include <assert.h>\n#include <stdio.h>\n#include \"submit-command.h\"\n#include \"queue-device-all.h\"\nint main(void)\n{\n    struct IntQueue q = {0};\n    enum DeviceState state = IDLE;\n    assert(submit_command(&q, \"RUN\") == SUBMIT_OK);\n    assert(device_consume_all(&q, &state) == QUEUE_OK);\n    printf(\"q=%u IDLE=%d RUN=%d\\n\", q.count, state == IDLE, state == RUN);\n    return 0;\n}\n",
+  "results": [
+    {
+      "case": "assert_enabled",
+      "build_exit": 0,
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "q=0 IDLE=0 RUN=1\n"
+    },
+    {
+      "case": "NDEBUG",
+      "build_exit": 0,
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "q=0 IDLE=1 RUN=0\n"
+    }
+  ],
+  "whole_student_NDEBUG_build_claim": false
+}

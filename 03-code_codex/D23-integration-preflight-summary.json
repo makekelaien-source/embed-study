@@ -1,0 +1,114 @@
+{
+  "kind": "teacher_preflight_only",
+  "performed_at": "2026-11-29T14:28:42.4586872+08:00",
+  "dependencies": [
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+      "sha256": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+      "sha256": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+      "sha256": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+      "sha256": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\consume-all.c",
+      "sha256": "f12db0d0a6249a2190ab1ea729a5b4721a5c987c5d558bcb4ee5fc0300037081"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+      "sha256": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c",
+      "sha256": "11312e4a48a099acce648f2a814f5d3cb7a5e2775a88d26eb505fa9530936a7b"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.h",
+      "sha256": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.h",
+      "sha256": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.h",
+      "sha256": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-state.h",
+      "sha256": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\queue-device-all.h",
+      "sha256": "09d80d9e1ddc5a04e28150f2c7ab2b6d6f5c59fc817b38182bfbbdc4fbe41d8d"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.h",
+      "sha256": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0"
+    },
+    {
+      "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.h",
+      "sha256": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833"
+    }
+  ],
+  "dependencies_unchanged_during_preflight": true,
+  "compile": {
+    "executable": "D:\\embedded\\mingw64\\bin\\gcc.exe",
+    "arguments": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-integration-preflight-2b4b00db8c284aaa8eabcdcd25762409\\teacher-six-stages.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\consume-all.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-integration-preflight-2b4b00db8c284aaa8eabcdcd25762409\\teacher-six-stages.exe"
+    ],
+    "exit_code": 0,
+    "stdout_and_stderr": ""
+  },
+  "run": {
+    "executable": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D23-integration-preflight-2b4b00db8c284aaa8eabcdcd25762409\\teacher-six-stages.exe",
+    "arguments": [],
+    "exit_code": 0,
+    "stdout_and_stderr": "PHASE_1_IDLE_KEEP=PASS\r\nPHASE_2_PENDING_RUN_KEEP=PASS\r\nPHASE_3_RUN_VALUES=PASS\r\nPHASE_4_INVALID_REPLACE=PASS\r\nPHASE_5_PENDING_STOP_LATE_VALUES=PASS\r\nPHASE_6_STOPPED_KEEP=PASS\r\nD23_INTEGRATION_PREFLIGHT=PASS\r\n"
+  },
+  "blank_student_main": {
+    "path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\test-main.c",
+    "before": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "unchanged": true
+  },
+  "role": "teacher_preflight_summary_only",
+  "student_implementation_pass_claim": false,
+  "reference_source_omitted": true
+}

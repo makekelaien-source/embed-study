@@ -1,0 +1,17 @@
+{
+  "role": "teacher_explanation_verification",
+  "source_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+  "source_sha256": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+  "driver_source": "#include \"sample-stats.h\"\n#include <stdio.h>\n#include <stddef.h>\nint main(void)\n{\n    int bad[] = {-999, -999};\n    int zero[] = {0};\n    int mixed[] = {-10, 10};\n    struct SampleStats r = summarize_samples(bad, 2);\n    printf(\"all_invalid: valid=%d invalid=%d sum=%d average=%.1f\\n\", r.valid_count, r.invalid_count, r.sum, (double)r.average);\n    r = summarize_samples(zero, 1);\n    printf(\"real_zero: valid=%d invalid=%d sum=%d average=%.1f\\n\", r.valid_count, r.invalid_count, r.sum, (double)r.average);\n    r = summarize_samples(NULL, 0);\n    printf(\"empty: valid=%d invalid=%d sum=%d average=%.1f\\n\", r.valid_count, r.invalid_count, r.sum, (double)r.average);\n    r = summarize_samples(mixed, 2);\n    printf(\"cancel: valid=%d invalid=%d sum=%d average=%.1f\\n\", r.valid_count, r.invalid_count, r.sum, (double)r.average);\n    return 0;\n}\n",
+  "compiler_flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic"
+  ],
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "all_invalid: valid=0 invalid=2 sum=0 average=0.0\nreal_zero: valid=1 invalid=0 sum=0 average=0.0\nempty: valid=0 invalid=0 sum=0 average=0.0\ncancel: valid=2 invalid=0 sum=0 average=0.0\n"
+}

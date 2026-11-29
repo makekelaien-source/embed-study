@@ -1,0 +1,47 @@
+{
+  "role": "teacher_header_search_minimal_example",
+  "source": "#include \"sample-stats.h\"\n",
+  "header": "#ifndef D22_SAMPLE_STATS_H\n#define D22_SAMPLE_STATS_H\nstruct SampleStats {\n    int valid_count;\n    int invalid_count;\n    int sum;\n    float average;\n};\nstruct SampleStats summarize_samples(const int samples[], int count);\n#endif\n",
+  "working_directory": "D23-device-statistics (temporary example)",
+  "results": [
+    {
+      "case": "without_search_path",
+      "arguments": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "probe.c",
+        "-o",
+        "probe.o"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "probe.c:1:10: fatal error: sample-stats.h: No such file or directory\n    1 | #include \"sample-stats.h\"\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\n",
+      "object_exists": false
+    },
+    {
+      "case": "with_search_path",
+      "arguments": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I../D22-statistics",
+        "-c",
+        "probe.c",
+        "-o",
+        "probe.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "object_exists": true
+    }
+  ]
+}

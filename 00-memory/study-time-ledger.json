@@ -4558,6 +4558,563 @@
       "ended_at": "2026-11-28T18:50:32+08:00",
       "next_lesson": "04-notes/D23-statistics-integration.md",
       "note": "16:39:47开课，18:50:32停表，墙钟130.8分钟；可观测教师处理及短暂停13.0分钟排除，课堂区间上限117.8分钟，仍含未确认长间隔及未采样讲解处理。净有效分钟未确认，相对300分钟计划至少差182.2分钟。"
+    },
+    {
+      "session_id": "2026-11-29-l6-statistics-integration",
+      "date": "2026-11-29",
+      "lesson": "D23",
+      "started_at": "2026-11-29T13:26:25+08:00",
+      "planned_capacity_minutes": 300,
+      "effective_minutes": null,
+      "current_state": "ended",
+      "classroom_ended": true,
+      "segments": [
+        {
+          "started_at": "2026-11-29T13:26:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取项目规范、最新断点、D23讲义与计划；纯教师课前核对，不计学生有效学习。回复前采时结束本段。",
+          "ended_at": "2026-11-29T13:28:07+08:00"
+        },
+        {
+          "started_at": "2026-11-29T13:28:07+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "发送当周状态与当日300分钟安排；开场旧统计结果有效性短答待学生回答。",
+          "ended_at": "2026-11-29T13:29:27+08:00"
+        },
+        {
+          "started_at": "2026-11-29T13:29:27+08:00",
+          "ended_at": "2026-11-29T13:29:51+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "学生要求把前因贴出；核对并补齐实际结构体、旧统计函数及本题业务上下文，处理等待不计学生有效学习。"
+        },
+        {
+          "started_at": "2026-11-29T13:29:51+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "带完整已有定义重述开场复习；学生尚未作答，不记通过。",
+          "ended_at": "2026-11-29T13:36:26+08:00"
+        },
+        {
+          "started_at": "2026-11-29T13:36:26+08:00",
+          "ended_at": "2026-11-29T13:37:28+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对学生除法失败自动为0的误解；临时驱动严格C11编译运行原统计函数，四例实测。教师处理排除。"
+        },
+        {
+          "started_at": "2026-11-29T13:37:28+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "补讲结构体零初始化与分支未执行：全无效时average保留初值0，非除法失败。空批短预测待答；不记理解通过。",
+          "ended_at": "2026-11-29T13:38:15+08:00"
+        },
+        {
+          "started_at": "2026-11-29T13:38:15+08:00",
+          "ended_at": "2026-11-29T13:39:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对依赖与原COLLECT验收；验证结构体指针整体赋值短例。准备与记录不计学习。"
+        },
+        {
+          "started_at": "2026-11-29T13:39:42+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "结果有效性空批预测答对，结束该局部复习；讲解*p=结构体与p=地址的区别，短预测待答，再进入collect_samples核心。",
+          "ended_at": "2026-11-29T13:41:24+08:00"
+        },
+        {
+          "started_at": "2026-11-29T13:41:24+08:00",
+          "ended_at": "2026-11-29T13:42:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对collect_samples旧函数实际定义、状态契约和原验收；确认原目标仍空，不写核心。准备排除学习。"
+        },
+        {
+          "started_at": "2026-11-29T13:42:10+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生正确区分p改指向与*p改报告，进入collect_samples学生新增核心任务；代码待写、整体验收未测。 学生提交首稿，区间超过10分钟，是否夹有休息待本轮核对；不把整段自动计有效学习。",
+          "ended_at": "2026-11-29T14:06:49+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:06:49+08:00",
+          "ended_at": "2026-11-29T14:08:18+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取调试技能，保全首稿，原验收与补测均严格构建失败out set but not used；未弱化编译选项，功能未运行。"
+        },
+        {
+          "started_at": "2026-11-29T14:08:18+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "反馈两个根因：out=&receive仅重绑形参，没有改调用者报告；count分支先于设备状态，使非运行空批返回错误状态。学生自行修订待提交。",
+          "ended_at": "2026-11-29T14:10:27+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:10:27+08:00",
+          "ended_at": "2026-11-29T14:11:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存学生v2，保持严格C11选项重跑原验收及加非运行空批补测，两套构建/运行均退出0；备下一集成支架与留证排除学习。"
+        },
+        {
+          "started_at": "2026-11-29T14:11:52+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "反馈统计状态控制提示后修订通过，进入结果是否属于本次调用的契约解释；SAFE返回INACTIVE却保留旧有效报告的短判断待答。",
+          "ended_at": "2026-11-29T14:14:18+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:14:18+08:00",
+          "ended_at": "2026-11-29T14:16:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "学生询问Codex输入吞星号，查本机版本、实际代码及官方文档。软件使用排查与教师等待不计本课有效学习；课堂解释题未作答。"
+        },
+        {
+          "started_at": "2026-11-29T14:16:31+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "课堂断点保持：SAFE返回INACTIVE时保留的旧均值25是否属于本次新采样。应用输入问题说明后继续等待该解释。",
+          "ended_at": "2026-11-29T14:17:18+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:17:18+08:00",
+          "ended_at": "2026-11-29T14:18:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户确认键入过程中星号消失。读取桌面连续性与Computer Use技能、检索工具、本机偏好及标签，未使用UI输入或修改设置。软件排查不计课程学时。"
+        },
+        {
+          "started_at": "2026-11-29T14:18:59+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "课程解释题仍待答；纯文本输入选项标签已找到，自动切换未执行，无课堂新成果。",
+          "ended_at": "2026-11-29T14:21:50+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:21:50+08:00",
+          "ended_at": "2026-11-29T14:22:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对指针声明与两种赋值，严格C11编译并运行a/b/p最小例；备课与留证排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T14:22:50+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "用户正确解释保留均值25来自此前RUN；局部补强int*p=&a是声明初始化、不读取a值；*p=b是b值写入a；p=&b改指向b。随后*p=30的a/b短预测待答，再继续联动。",
+          "ended_at": "2026-11-29T14:26:30+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:26:30+08:00",
+          "ended_at": "2026-11-29T14:30:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验学生指针预测a20/b30，核对新集成依赖、空白入口与教师六阶段预检；准备与记录排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T14:30:06+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "指针短变式正确，局部补强收口。进入四模块联动70分钟计划的前半段：学生只写新test-main入口1至3阶段，旧函数链接复用；核心待写。 学生给出未完工骨架并明确正在理清思路，长区间净学习范围未确认，不直接按墙钟计入。",
+          "ended_at": "2026-11-29T14:56:25+08:00"
+        },
+        {
+          "started_at": "2026-11-29T14:56:25+08:00",
+          "ended_at": "2026-11-29T14:57:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取学生思路骨架和实际接口，保全未完成稿，按要求重述阶段操作；未编译未完成稿。"
+        },
+        {
+          "started_at": "2026-11-29T14:57:22+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "梳理main三个外层入口：collect_samples、submit_command、device_consume_all，旧函数内部已组合底层调用；按三步需求续写，学生代码待完成。 学生提交三个阶段首稿；较长写题区间有代码行为证据，净有效分钟仍未确认。",
+          "ended_at": "2026-11-29T15:16:17+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:16:17+08:00",
+          "ended_at": "2026-11-29T15:18:01+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存集成main-v1原字节，实际严格C11构建失败，记录完整诊断；指针无效风险未消除，不运行。"
+        },
+        {
+          "started_at": "2026-11-29T15:18:01+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2局部反馈两类根因：values需数组且count是元素数，q.count/state是值、d未指向有效对象即解引用。先修地址/长度，再检启动入口和报告字段；学生修订待提交。",
+          "ended_at": "2026-11-29T15:21:46+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:21:46+08:00",
+          "ended_at": "2026-11-29T15:22:26+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对q.count和state可取地址及对应类型，严格C11编译运行合法指针别名短例，未修改学生main。"
+        },
+        {
+          "started_at": "2026-11-29T15:22:26+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "澄清可以保留指针a/b；unsigned int*a=&q.count和enum DeviceState*b=&state合法，先前错误在值当地址及类型不匹配。学生main修订待续。",
+          "ended_at": "2026-11-29T15:23:30+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:23:30+08:00",
+          "ended_at": "2026-11-29T15:25:20+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全main-v2，原严格C11编译成功，运行在state==RUN断言失败；独立探针验证sizeof数组12字节/3元素及RUN2/START1/STOP2。"
+        },
+        {
+          "started_at": "2026-11-29T15:25:20+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2反馈先修三处样本数量单位与第二步submit_command文本入口。报告字段检查与调用返回值仍待补，后半联动暂不追加。",
+          "ended_at": "2026-11-29T15:30:27+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:30:27+08:00",
+          "ended_at": "2026-11-29T15:31:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "针对学生*d==report问题，在临时例复现结构体==编译失败，保留失败；原类型下改字段断言，严格编译运行均退出0。未改学生main。"
+        },
+        {
+          "started_at": "2026-11-29T15:31:29+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "讲解C结构体可整体赋值但不能整体==；d指report，*d与report同一对象，应比预期字段。给第一阶段局部字段断言示例，其他阶段学生继续写。",
+          "ended_at": "2026-11-29T15:33:37+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:33:37+08:00",
+          "ended_at": "2026-11-29T15:37:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "应用户要求准备简洁报告比较法。验证&&合并一条断言；读TDD并先观察比较缺失行为失败，再准备教师辅助函数与8组检查；Makefile接入/dryrun通过。教师准备排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T15:37:55+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "讲解教师辅助sample_stats_equal按值接收两份报告、四字段相等返1否则0，不改报告；学生用独立expected和一条assert替换地址比较，继续自主修订main。",
+          "ended_at": "2026-11-29T15:38:34+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:38:34+08:00",
+          "ended_at": "2026-11-29T15:40:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全main-v3，含比较辅助的9源严格编译失败：首个count表达式多values、末尾断言漏分号；未运行。准备解释旧快照与独立预期，留证排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T15:40:07+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "解释e在第三次collect前复制旧report，不能当新统计预期；实际交付已准备的比较辅助定义及expected_run单条assert用法。学生修订语法、期望值及返回检查待续。",
+          "ended_at": "2026-11-29T15:44:31+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:44:31+08:00",
+          "ended_at": "2026-11-29T15:46:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全main-v4，原9源严格编译/运行通过；独立教师错误版本在INACTIVE时改sum=-1234，学生入口仍退出0，定位自比较漏检，原模块不变。"
+        },
+        {
+          "started_at": "2026-11-29T15:46:39+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "讲解*d与report同对象导致前两次比较恒真；需第一次采样前独立旧报告预期，并补提交/消费返回值检查。第三阶段verify独立预期已正确。",
+          "ended_at": "2026-11-29T15:51:01+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:51:01+08:00",
+          "ended_at": "2026-11-29T15:52:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全main-v5，原模块严格编译运行通过，同一错误模块被独立旧报告断言拒绝；用实际两次业务调用短例严格验证NDEBUG会跳过调用。"
+        },
+        {
+          "started_at": "2026-11-29T15:52:22+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "反馈保持检查已有效，最后把提交/消费操作移出assert：先保存对应枚举返回值再检查；纯比较可留assert。学生修订待续。",
+          "ended_at": "2026-11-29T15:53:09+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:53:09+08:00",
+          "ended_at": "2026-11-29T15:55:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户明确让助手代改两次业务调用；保留原字节，仅移动调用并保存正确枚举类型，再严格复验原模块通过与同错误版被拒绝。"
+        },
+        {
+          "started_at": "2026-11-29T15:55:03+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "前半阶段1至3验收收口，最后两处按用户授权教师代改，不记学生独立实现；课堂未结束，后半阶段4至6待续，短休如发生须另采时。",
+          "ended_at": "2026-11-29T15:56:12+08:00"
+        },
+        {
+          "started_at": "2026-11-29T15:56:12+08:00",
+          "ended_at": "2026-11-29T15:58:20+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户说继续，采时核对v6当前状态、教学规范和既有实现，准备后半任务。未确认休息，不反填休息分钟。"
+        },
+        {
+          "started_at": "2026-11-29T15:58:20+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "布置同一main续写阶段4至6，计划35分钟容量：RUN无效批覆盖、STOP待消费仍采样、消费后IDLE保持阶段5报告；学生新增核心待写。 学生提交后半三阶段首稿，区间有新增代码证据；净有效分钟未单独确认。",
+          "ended_at": "2026-11-29T16:08:45+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:08:45+08:00",
+          "ended_at": "2026-11-29T16:10:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全六阶段main-v7，严格C11因verift2未使用编译失败；核对后半预期对象、STOP消费后状态与返回码，未运行。"
+        },
+        {
+          "started_at": "2026-11-29T16:10:14+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2两类反馈：步骤4应接verift2，5/6应接独立150预期且提前声明；步骤6消费STOP后IDLE/INACTIVE。学生自行修订待提交。",
+          "ended_at": "2026-11-29T16:13:16+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:13:16+08:00",
+          "ended_at": "2026-11-29T16:17:15+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全main-v8并按原严格选项验证六阶段通过、同错误版本被拒；准备Make变量已跑通的最小例，记录、后续教师边界/构建lab准备均排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T16:17:15+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "六阶段内容提示后通过，转构建与成本60分钟计划单元。先讲Make变量NAME=文本/$(NAME)展开，再问对象编译命令展开；新短题待答。",
+          "ended_at": "2026-11-29T16:18:55+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:18:55+08:00",
+          "ended_at": "2026-11-29T16:19:45+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户询问剩余额定内容是否需手写代码；核对原教案与完成证据，行政说明不算学习。"
+        },
+        {
+          "started_at": "2026-11-29T16:19:45+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "额定主线C核心和六阶段入口已完成；剩余Make变量/依赖预测、构建验证、成本解释与复盘。当前Make变量展开短答仍待学生回答，用户未取消或结束课程。",
+          "ended_at": "2026-11-29T16:23:14+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:23:14+08:00",
+          "ended_at": "2026-11-29T16:25:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对Make变量答案、复现-Wall空格错误并正确编译对象；准备-I头搜索短例并复读教师边界源与回执，排除等待。"
+        },
+        {
+          "started_at": "2026-11-29T16:25:21+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "Make变量展开概念正确，纠正-Wall为完整选项；进入-I与CPPFLAGS、相对目录与预处理首讲，去掉-I时失败阶段短预测待答。",
+          "ended_at": "2026-11-29T16:29:18+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:29:18+08:00",
+          "ended_at": "2026-11-29T16:29:34+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对真实CPPFLAGS四项目录与已执行缺头诊断，纠正简化例子的展示歧义。"
+        },
+        {
+          "started_at": "2026-11-29T16:29:34+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "补讲缺头在预处理阶段失败；CPPFLAGS单变量包含四个-I选项，全部展开，非只剩一个。理解仍待后续证据。",
+          "ended_at": "2026-11-29T16:31:01+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:31:01+08:00",
+          "ended_at": "2026-11-29T16:31:43+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按用户要求从目录位置重讲-I，复读已执行的头搜索实验；准备与记录排除学时。"
+        },
+        {
+          "started_at": "2026-11-29T16:31:43+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "-I大写I后接目录，明确编译cwd、../兄弟目录及双引号头搜索；头改到平级common时应给什么-I的口头预测待答。",
+          "ended_at": "2026-11-29T16:34:28+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:34:28+08:00",
+          "ended_at": "2026-11-29T16:35:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对当前真实Make依赖和已准备临时lab，记录路径预测正确与下一依赖题。"
+        },
+        {
+          "started_at": "2026-11-29T16:35:05+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生-I../common口头变式正确。说明-I供GCC查头，Make依据目标依赖/时间戳重编；给真实sample-stats.o规则带读，当前统计头改新后哪些.o及链接的预测待答。",
+          "ended_at": "2026-11-29T16:37:10+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:37:10+08:00",
+          "ended_at": "2026-11-29T16:38:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存学生下划线截图，在已就绪临时lab更新统计头注释，普通Make实测4对象重编+9对象链接，运行0。正式项目未改。"
+        },
+        {
+          "started_at": "2026-11-29T16:38:29+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生正确指出4对象及需要链接，反馈实测一致。首讲Make自动变量$@为当前规则目标名；stats-equal.o规则-o $@展开短题待答。",
+          "ended_at": "2026-11-29T16:40:18+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:40:18+08:00",
+          "ended_at": "2026-11-29T16:40:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对当前consume_all/is_fault/summarize_samples原文，准备两输入规模的次数推演。"
+        },
+        {
+          "started_at": "2026-11-29T16:40:39+08:00",
+          "category": "algorithms",
+          "effective_minutes": null,
+          "note": "学生$@对象名预测正确。定义e为开始时事件数、n为本批样本数；消费后RUN且n>0，带读e2/n3对应pop3/step2/fault3。问e3/n5对应次数待答，后续再讲O(e+n)/O(1)。",
+          "ended_at": "2026-11-29T16:43:38+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:43:38+08:00",
+          "ended_at": "2026-11-29T16:43:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对调用次数正确，准备两输入复杂度与辅助空间界限说明，未改源码。"
+        },
+        {
+          "started_at": "2026-11-29T16:43:56+08:00",
+          "category": "algorithms",
+          "effective_minutes": null,
+          "note": "学生4/3/5短答正确；讲顺序两段O(e+n)、固定局部辅助O(1)，输入存储单列。口头变式每个事件都统计整批5项，3事件时is_fault次数待答。",
+          "ended_at": "2026-11-29T16:45:46+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:45:46+08:00",
+          "ended_at": "2026-11-29T16:46:01+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按学生后续15确认答案，准备顺序/嵌套成本及输出保留空间边界反馈。"
+        },
+        {
+          "started_at": "2026-11-29T16:46:01+08:00",
+          "category": "algorithms",
+          "effective_minutes": null,
+          "note": "每事件统计整批5项、3事件为15次正确；对比O(e+n)与O(e*n)。接问保留e份独立报告时额外空间还能否O(1)，待答。",
+          "ended_at": "2026-11-29T16:47:32+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:47:32+08:00",
+          "ended_at": "2026-11-29T16:48:15+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对空间变式正确及正式G0 A01-A03范围，整理复盘断点，不改验收标准。"
+        },
+        {
+          "started_at": "2026-11-29T16:48:15+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "保留e份固定报告为O(e)回答正确；构建成本内容已覆盖，进入复盘。问从六阶段找队列为空但设备仍运行的反例，给q.count/state，待答。",
+          "ended_at": "2026-11-29T16:51:08+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:51:08+08:00",
+          "ended_at": "2026-11-29T16:51:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录队列空/运行状态反例正确，选择今日真实薄弱点作短复盘，不改源码。"
+        },
+        {
+          "started_at": "2026-11-29T16:51:25+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生独立指出第三阶段q0/stateRUN，复盘正确。接给缺sample-stats.h与undefined reference to summarize_samples两条情景错误，判断阶段及-I作用对象，待答。",
+          "ended_at": "2026-11-29T16:53:00+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:53:00+08:00",
+          "ended_at": "2026-11-29T16:53:49+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用已严格生成的临时lab对象复现缺sample-stats.o链接失败，补回同对象链接运行通过，未重编/改项目。"
+        },
+        {
+          "started_at": "2026-11-29T16:53:49+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "A预处理缺头/-I正确，B误判编译需补讲为链接。给现有对象缺实现的实测对照；stats-equal.h已找到却漏stats-equal.o属于A/B哪类的变式待答。",
+          "ended_at": "2026-11-29T16:55:18+08:00"
+        },
+        {
+          "started_at": "2026-11-29T16:55:18+08:00",
+          "ended_at": "2026-11-29T16:55:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录链接缺实现变式补讲后答对，准备完整链路主动回忆，未重测未改代码。"
+        },
+        {
+          "started_at": "2026-11-29T16:55:33+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生答缺实现正确，记补讲后即时判断。当前请自行说明IDLE收到RUN后提交/消费/采样三入口职责与所改对象，待答。 学生给出完整口头链路，有活动证据；长间隔净分钟未确认。",
+          "ended_at": "2026-11-29T17:06:49+08:00"
+        },
+        {
+          "started_at": "2026-11-29T17:06:49+08:00",
+          "ended_at": "2026-11-29T17:07:43+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对口头链路、真实collect实现与正式G0范围，整理写回对象说明和预备扩展。"
+        },
+        {
+          "started_at": "2026-11-29T17:07:43+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "提交/消费/未消费INACTIVE说明正确；精确补讲d和out同地址、*out直接写report，返回枚举给c。额定内容已覆盖但不日终、不虚填300；转原预备双实例共享报告的口头扩展。",
+          "ended_at": "2026-11-29T17:09:13+08:00"
+        },
+        {
+          "started_at": "2026-11-29T17:09:13+08:00",
+          "category": "break",
+          "effective_minutes": 0,
+          "note": "用户明确暂停去吃饭。饭休不计学习，恢复时采真实时钟关闭本段；不是日终。",
+          "ended_at": "2026-11-29T19:58:27+08:00"
+        }
+      ],
+      "note": "D23收课：统计接入与六阶段集成提示后通过；Make、调用次数与成本已覆盖；完整G0与独立延迟迁移未完成。",
+      "paused_at": "2026-11-29T17:09:13+08:00",
+      "pause_reason": "meal",
+      "ended_at": "2026-11-29T19:58:27+08:00",
+      "classroom_interval_upper_minutes": 171.3,
+      "timing_note": "13:26:25开课，17:09:13饭休后未恢复；19:58:27实测日终采时。开课至饭休墙钟222.8分钟，扣台账已采样教师处理51.5分钟，课堂区间上限171.3分钟，仍含未确认等待与未拆分反馈。净有效分钟未确认，与300分钟计划至少差128.7分钟。饭休及行政收尾不计学习。首次停表工具输出被上下文截断，19:58:27为当前可核对采样，不倒推更早时刻。"
     }
   ]
 }
