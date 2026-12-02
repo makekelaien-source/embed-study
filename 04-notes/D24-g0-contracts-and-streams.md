@@ -34,7 +34,7 @@ submit_command已负责分类与入队。新的submit_counted只适配“每次�
 
 接口与新类型见下方完整头文件。学生核心文件已创建为空：
 
-D:/Apostgraduate/opencode/embed-study/03-code_codex/D24-submit-counted.c
+D:/Apostgraduate/opencode/embed-study/03-code_codex/D24-command-stream/D24-submit-counted.c
 
 包含D24-command-stream.h。只写新接口函数体，原有函数由教师链接，不复制旧实现。验收：空队提交RUN成功且计数0；满队提交RUN/STOP分别返回FULL、各增加1，队列各字段与槽位保持；满队提交RUNx仍先判INVALID，不增加满拒数；NULL文本为INVALID且不增数；出队腾空后再提交成功，不误增。失败源与原断言保留，修后按同一验收重跑。submit_counted目标尚未实现、尚未运行。
 
@@ -81,7 +81,7 @@ LineParser由调用者以{0}初始化。length为目前保留的载荷数量，�
 
 学生空白核心：
 
-D:/Apostgraduate/opencode/embed-study/03-code_codex/D24-line-feed.c
+D:/Apostgraduate/opencode/embed-study/03-code_codex/D24-command-stream/D24-line-feed.c
 
 接口每次输入一个字符，最多产生一个帧结果；不等后续输入，不循环等待，不读取串口或stdin。单次状态规则：
 
@@ -97,12 +97,12 @@ D:/Apostgraduate/opencode/embed-study/03-code_codex/D24-line-feed.c
 
 **完整新头文件（教师支架）**
 
-来源：03-code_codex/D24-command-stream.h。
+来源：03-code_codex/D24-command-stream/D24-command-stream.h。
 
 ```c
 #ifndef D24_COMMAND_STREAM_H
 #define D24_COMMAND_STREAM_H
-#include "D22-command-pipeline/submit-command.h"
+#include "../D22-command-pipeline/submit-command.h"
 enum { D24_LINE_PAYLOAD_CAPACITY = 4 };
 enum LineResult { LINE_WAIT, LINE_READY, LINE_REJECTED };
 struct LineParser {
@@ -361,4 +361,4 @@ struct SampleStats summarize_samples(const int samples[], int count)
 
 **教师最小例预检**
 
-真实验证回执：03-code_codex/D24-preflight.json。严格C11编译退出0；运行退出0。预检仅覆盖跨调用上下文演示和新头文件可编译，两个学生核心仍为0字节，未运行目标功能验收。
+真实验证回执：03-code_codex/D24-command-stream/D24-preflight.json。严格C11编译退出0；运行退出0。预检仅覆盖跨调用上下文演示和新头文件可编译，两个学生核心仍为0字节，未运行目标功能验收。

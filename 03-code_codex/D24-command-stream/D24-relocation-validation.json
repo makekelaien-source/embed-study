@@ -1,0 +1,200 @@
+{
+  "kind": "D24_module_relocation",
+  "module_root": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream",
+  "files": [
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream.h",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-command-stream.h",
+      "sha256_before": "6d713a5ecb07521e6b18ed8ba72f31cc99b018c0042e4301672f650936672b43",
+      "sha256_after": "0b71d7f05fb78d5b587270624f5a5e72c525035134072b8ac68156843f8c3266",
+      "content_unchanged": false
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-line-feed.c",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-line-feed.c",
+      "sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-opening-validation.json",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-opening-validation.json",
+      "sha256_before": "2675b94d6be0ce97614cf8ad9420436bfba73ea69a726d98f31b13fd4c4b5bec",
+      "sha256_after": "2675b94d6be0ce97614cf8ad9420436bfba73ea69a726d98f31b13fd4c4b5bec",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-preflight.json",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-preflight.json",
+      "sha256_before": "8a56ea8c369225f631e83fe6b077990a7cda88828699300aa42802cd25b147c2",
+      "sha256_after": "8a56ea8c369225f631e83fe6b077990a7cda88828699300aa42802cd25b147c2",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-report-alias-validation.json",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-report-alias-validation.json",
+      "sha256_before": "741e5abc324a26bebe079441813f0475ad899231a78835cc5808a069c9a7ce28",
+      "sha256_after": "741e5abc324a26bebe079441813f0475ad899231a78835cc5808a069c9a7ce28",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-stream-context-demo.c",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-stream-context-demo.c",
+      "sha256_before": "ff7a33489f88afa1a99f7ced40f6298991e8690278b18916223884a23b2f2a8b",
+      "sha256_after": "ff7a33489f88afa1a99f7ced40f6298991e8690278b18916223884a23b2f2a8b",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-submit-counted.c",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-submit-counted.c",
+      "sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-submit-trace-validation.json",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-submit-trace-validation.json",
+      "sha256_before": "5a34be7b49fcbacb0d65ddc5b6c60ff08226dc060795991f15619949aec06f5f",
+      "sha256_after": "5a34be7b49fcbacb0d65ddc5b6c60ff08226dc060795991f15619949aec06f5f",
+      "content_unchanged": true
+    },
+    {
+      "old_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-test-submit-counted.c",
+      "new_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-test-submit-counted.c",
+      "sha256_before": "1fb0bbfc49de40e51318664b5891fd39eb7425e772f2e3f28aa5c0116f090805",
+      "sha256_after": "1fb0bbfc49de40e51318664b5891fd39eb7425e772f2e3f28aa5c0116f090805",
+      "content_unchanged": true
+    }
+  ],
+  "header_change": "Sibling dependency include changed to ../D22-command-pipeline/submit-command.h",
+  "checks": [
+    {
+      "name": "context_demo",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-stream-context-demo.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-relocation-check-fu71prvc\\context.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "counted_test_object",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-command-stream\\D24-test-submit-counted.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-relocation-check-fu71prvc\\test-counted.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "renamed_submit_object",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "-Dsubmit_command=D24_base_submit_command",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-relocation-check-fu71prvc\\submit-base.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "queue_object",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-relocation-check-fu71prvc\\queue.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "classifier_object",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-relocation-check-fu71prvc\\classifier.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "context_demo_run",
+      "exit_code": 0,
+      "stdout": "D24_CONTEXT_DEMO=PASS chunks=2 bytes=4 last=LF\n",
+      "stderr": ""
+    }
+  ],
+  "historical_receipts_preserved": true,
+  "target_function_tests_run": false,
+  "student_core_sizes": {
+    "D24-submit-counted.c": 0,
+    "D24-line-feed.c": 0
+  },
+  "post_move_verification_attempts": [
+    {
+      "attempt": 1,
+      "exit_code": 1,
+      "error": "AssertionError",
+      "cause": "The loose-file check matched the newly created D24-command-stream directory too.",
+      "failed_expression": "assert not list(code_root.glob(\"D24-*\"))",
+      "files_mutated_by_failure": false
+    },
+    {
+      "attempt": 2,
+      "checks": {
+        "nine_original_files": true,
+        "original_paths_absent": true,
+        "moved_content_hashes_match_receipt": true,
+        "only_header_content_changed": true,
+        "root_has_no_loose_D24_files": true,
+        "correct_relative_include": true,
+        "no_old_active_target_path": true,
+        "all_five_compile_and_demo_checks_passed": true,
+        "student_cores_preserved_blank": true
+      },
+      "exit_code": 0,
+      "correction": "Check only matching files, preserving the original no-loose-files requirement."
+    }
+  ]
+}

@@ -5115,6 +5115,277 @@
       "ended_at": "2026-11-29T19:58:27+08:00",
       "classroom_interval_upper_minutes": 171.3,
       "timing_note": "13:26:25开课，17:09:13饭休后未恢复；19:58:27实测日终采时。开课至饭休墙钟222.8分钟，扣台账已采样教师处理51.5分钟，课堂区间上限171.3分钟，仍含未确认等待与未拆分反馈。净有效分钟未确认，与300分钟计划至少差128.7分钟。饭休及行政收尾不计学习。首次停表工具输出被上下文截断，19:58:27为当前可核对采样，不倒推更早时刻。"
+    },
+    {
+      "session_id": "2026-12-01-l6-contracts-and-streams",
+      "date": "2026-12-01",
+      "lesson": "D24",
+      "started_at": "2026-12-01T17:39:57+08:00",
+      "planned_capacity_minutes": 300,
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "segments": [
+        {
+          "started_at": "2026-12-01T17:39:57+08:00",
+          "ended_at": "2026-12-01T17:41:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取规范、记忆、D23断点与D24教案；独立只读核对计划；严格C11复验教师上下文演示。排除教师处理等待。"
+        },
+        {
+          "started_at": "2026-12-01T17:41:53+08:00",
+          "category": "unobserved_interval",
+          "effective_minutes": null,
+          "note": "D24开场，展示L6周计划及300分钟安排，接D23共享report原未答题；待学生回答，不记已掌握。 跨日未观测区间：12-01开场后未见作答，12-02实钟恢复；不将此跨度计入已确认学习，也不推定全为休息。",
+          "ended_at": "2026-12-02T10:36:43+08:00",
+          "original_category": "testing_review"
+        }
+      ],
+      "note": "D24进行中，连续C。新增队满拒绝计数与增量文本分帧，两个学生核心仍空白；G0未通过。",
+      "continued_in_session_id": "2026-12-02-d24-resume",
+      "ended_at": "2026-12-02T13:15:03+08:00"
+    },
+    {
+      "session_id": "2026-12-02-d24-resume",
+      "date": "2026-12-02",
+      "lesson": "D24",
+      "started_at": "2026-12-02T10:36:43+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "continues_session_id": "2026-12-01-l6-contracts-and-streams",
+      "note": "沿用D24原300分钟计划，不重复核销计划容量；当前共享report题未答。",
+      "segments": [
+        {
+          "started_at": "2026-12-02T10:36:43+08:00",
+          "ended_at": "2026-12-02T10:39:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取规范、记忆和实际依赖，核对计划与预算，保存恢复断点；教师处理排除学时。记录工具首轮执行前语法失败，修正后原条件重跑。"
+        },
+        {
+          "started_at": "2026-12-02T10:39:04+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "恢复D24共享report原未答题，展示已核对的周计划、300分钟容量和相关已有定义；等待学生回答，未记通过。 学生随后询问是否按三月首投修订计划，未回答共享report题；此区间有效分钟仍未确认。",
+          "ended_at": "2026-12-02T10:40:38+08:00"
+        },
+        {
+          "started_at": "2026-12-02T10:40:38+08:00",
+          "ended_at": "2026-12-02T10:40:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按学生问题核对12-01三月首投修订、器材和滚动台账。行政核对排除学时；岗位定位为嵌入式软件/固件并包含板端实操，未自动变更为硬件电路设计方向。"
+        },
+        {
+          "started_at": "2026-12-02T10:40:59+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "说明现课已按三月首投计划接续；原共享report题仍待回答，课程继续，不记通过。 学生接着问软件/硬件岗位如何区分，未答报告题；有效分钟仍未确认。",
+          "ended_at": "2026-12-02T10:42:06+08:00"
+        },
+        {
+          "started_at": "2026-12-02T10:42:06+08:00",
+          "ended_at": "2026-12-02T10:42:58+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对官方STM32硬件开发/软件体系及TI岗位说明，准备本项目软件与硬件分工解释；教师处理排除学时。"
+        },
+        {
+          "started_at": "2026-12-02T10:42:58+08:00",
+          "category": "foundations",
+          "effective_minutes": null,
+          "note": "软件/硬件分工概念解释：电路与程序、固件仍属软件、两方向调试交叉；用STM32终端说明。仅已讲，理解未测，原共享report题仍未答。 学生继续追问原型与专用板的分工，教师说明软硬件从需求阶段配合及现成开发板已承担部分硬件设计；学生说“明白了，继续今天的学习吧”。仅自报理解，不记独立测评通过；净有效分钟仍未确认。",
+          "ended_at": "2026-12-02T10:49:01+08:00"
+        },
+        {
+          "started_at": "2026-12-02T10:49:01+08:00",
+          "ended_at": "2026-12-02T10:49:27+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按继续学习请求采时，核对教学规范和当前依赖，记录软硬件说明断点；只读并行核查下一计数单元测试支架。"
+        },
+        {
+          "started_at": "2026-12-02T10:49:27+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "重呈D24原共享report题，等待学生预测outA->average及原因；未作答，未记通过。答后进入队满拒绝计数，300分钟计划沿用。 学生先问summarize_samples返回什么；随后的回复中断，问题尚未获完整讲解。",
+          "ended_at": "2026-12-02T10:51:28+08:00"
+        },
+        {
+          "started_at": "2026-12-02T10:51:28+08:00",
+          "ended_at": "2026-12-02T10:53:49+08:00",
+          "category": "unobserved_interval",
+          "effective_minutes": null,
+          "note": "教师已读取实际函数定义，答复随后被中断；学生继而回答150，因为第二次B覆盖第一次A。此段教师处理与学生思考无法完整拆分，净分钟不确认。"
+        },
+        {
+          "started_at": "2026-12-02T10:53:49+08:00",
+          "ended_at": "2026-12-02T10:56:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对答案、相关源码与教学规范，严格C11教师实测共享报告及两个数组保持，整理结构体返回值与满拒计数契约；仅教师处理。"
+        },
+        {
+          "started_at": "2026-12-02T10:56:06+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "报告150预测正确，精确化覆盖的是shared报告、两个输入数组保持；补答summarize_samples返回整个SampleStats。进入满拒计数契约首讲，容量3、满拒累计独立于q.count，短预测q.count2/满拒0，顺序RUN、STOP、RUNx待答。学生新核心仍空白，未授目标实现。 学生原答“0 0 2,0 1”；按题面顺序，第二/第三返回与最终占用数未符合契约，原答保留。",
+          "ended_at": "2026-12-02T10:59:24+08:00"
+        },
+        {
+          "started_at": "2026-12-02T10:59:24+08:00",
+          "ended_at": "2026-12-02T10:59:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对契约与原始回答，严格C11实测旧提交函数正常/满队/无效优先三步；不实现新计数函数。"
+        },
+        {
+          "started_at": "2026-12-02T10:59:48+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2逐步补讲q.count 2→3后保持、STOP提交不出队或清空、RUNx无效判定优先；正确返回0/2/1，最终占用3、满拒累计1。短变式：从最终状态取出一项再提交STOP，预测两计数待答。 学生答3、1正确；记H2补讲后即时变式，不升级独立闭环。",
+          "ended_at": "2026-12-02T11:03:07+08:00"
+        },
+        {
+          "started_at": "2026-12-02T11:03:07+08:00",
+          "ended_at": "2026-12-02T11:04:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "确认学生短变式正确，核对已有函数实际定义和空白核心；阅读教师测试支架并严格C11单独编译入口退出0。预检回执首次读取时尚未由并行支路落盘，未据此声明功能通过。"
+        },
+        {
+          "started_at": "2026-12-02T11:04:31+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "正式布置submit_counted新核心：文件已存在且0字节，原样保留；同条题面提供真实依赖、参数/状态/计数契约和验收。学生仅实现新入口，教师负责链接批测。函数尚未实现，等待学生作答。 学生按截图要求沿用D21至D23的主题子目录分类，尚未提交核心代码。",
+          "ended_at": "2026-12-02T11:08:22+08:00"
+        },
+        {
+          "started_at": "2026-12-02T11:08:22+08:00",
+          "ended_at": "2026-12-02T11:11:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按用户指令将9个D24源码/测试/回执归入D24-command-stream子目录，校验原字节、调整头引用与当前教案/记忆；五项严格编译及演示运行通过。行政整理排除学时。 末次核对误将新目录匹配为散落文件，保留失败并修正文件类型筛选，原验收9项全部重跑通过；处理时间继续排除。"
+        },
+        {
+          "started_at": "2026-12-02T11:11:30+08:00",
+          "category": "mainline",
+          "effective_minutes": 12.9667,
+          "note": "继续原submit_counted核心任务，新完整路径03-code_codex/D24-command-stream/D24-submit-counted.c；两个核心仍0字节，功能未测，等待学生实现。 超过10分钟无互动后学生问counts的作用，源码仍0字节；期间是否持续看题或休息待简短核对，不将全段自动计学习或休息。 本次用户明确期间一直做题，确认该学生活动区间；已采样教师处理另扣，不重建未观测的精确处理秒数。",
+          "ended_at": "2026-12-02T11:24:28+08:00",
+          "activity_confirmed_by": "user: 刚才一直在做题",
+          "timing_basis": "user_confirmed_activity_with_sampled_teacher_intervals_excluded",
+          "timing_precision": "estimated_observed_intervals"
+        },
+        {
+          "started_at": "2026-12-02T11:24:28+08:00",
+          "ended_at": "2026-12-02T11:25:26+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对当前目录内SubmitCounts结构体、函数参数及队列定义，准备计数对象/指针解释；未改目标函数。"
+        },
+        {
+          "started_at": "2026-12-02T11:25:26+08:00",
+          "category": "mainline",
+          "effective_minutes": 2.4667,
+          "note": "H2说明counts指向调用者保存的SubmitCounts对象，full_rejections为累计满拒次数，与q.count当前占用不同，返回枚举表示本次提交结果；用stats对象与counts指针例子解释。学生理解与实现待验，长间隔活动待核对。 本次用户明确期间一直做题，确认该学生活动区间；已采样教师处理另扣，不重建未观测的精确处理秒数。",
+          "ended_at": "2026-12-02T11:27:54+08:00",
+          "activity_confirmed_by": "user: 刚才一直在做题",
+          "timing_basis": "user_confirmed_activity_with_sampled_teacher_intervals_excluded",
+          "timing_precision": "estimated_observed_intervals"
+        },
+        {
+          "started_at": "2026-12-02T11:27:54+08:00",
+          "ended_at": "2026-12-02T11:29:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取首稿、教学规范及systematic-debugging技能，原字节保全v1，严格C11复现第7行unused-value编译失败；只读交叉核对后置自增改变局部指针的根因，未代修学生实现。"
+        },
+        {
+          "started_at": "2026-12-02T11:29:21+08:00",
+          "category": "mainline",
+          "effective_minutes": 1.95,
+          "note": "H2反馈*counts++解析为*(counts++)，增加的是局部指针而非full_rejections成员；提供真实结构体定义和成员访问表达式，学生自行修订目标行。严格编译失败、功能未运行，待v2复验。 学生提交成员自增修订稿v2；本段按连续做题及实际修订证据记录约1.95分钟，教师处理另列。",
+          "ended_at": "2026-12-02T11:31:18+08:00",
+          "activity_confirmed_by": "student submitted revised function after continuing exercise",
+          "timing_precision": "estimated_observed_intervals"
+        },
+        {
+          "started_at": "2026-12-02T11:31:18+08:00",
+          "ended_at": "2026-12-02T11:34:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原字节保全v2，严格C11构建并按原验收运行25次混合提交及双实例检查；学生核心NDEBUG再跑同验收均通过。复验上下文演示并准备增量接收首讲，排除教师处理。"
+        },
+        {
+          "started_at": "2026-12-02T11:34:02+08:00",
+          "category": "foundations",
+          "effective_minutes": null,
+          "note": "计数题H2后修订通过，进入分块与帧边界/跨调用上下文首讲；贴实际FeedDemo/observe定义，带走第一块RU，第二块N+LF后的calls/last及保留原因待答。line_feed仍空白，未授目标实现。 学生答4及LF正确，解释第二次继续写结构体；教师精确补充复用调用者同一个对象并保持其生命周期，不记分帧实现通过。",
+          "ended_at": "2026-12-02T11:37:19+08:00"
+        },
+        {
+          "started_at": "2026-12-02T11:37:19+08:00",
+          "ended_at": "2026-12-02T11:40:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对line_feed真实接口、输出及超长恢复契约，读取并独立只读审查教师测试入口/预编译回执；备课回复被中断后继续，未执行或修改学生核心。"
+        },
+        {
+          "started_at": "2026-12-02T11:40:08+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "首讲LineParser三个字段、每次输入一字符的line_feed接口、WAIT/READY/REJECTED及out有效性、LF与字符串终止符、四字符边界和超长丢弃到LF。带走RUN加LF的期望过程；STOP加LF五次调用的返回和首次可提交时机待答。目标核心仍空白，未展示实现。 学生答RUN/RUN/RUN/RUN/STOP及第五次后；out内容跟踪和可提交时机正确，未直接回答返回枚举。",
+          "ended_at": "2026-12-02T11:45:12+08:00"
+        },
+        {
+          "started_at": "2026-12-02T11:45:12+08:00",
+          "ended_at": "2026-12-02T11:46:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对类型、空白核心与教学规则，教师line测试源码哈希匹配预检并严格C11再次预编译0；准备返回枚举/out区别与实现题面，不代写核心。"
+        },
+        {
+          "started_at": "2026-12-02T11:46:07+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "说明五次out内容正确而返回状态应WAIT/WAIT/WAIT/WAIT/READY；正式布置D24-command-stream/D24-line-feed.c，完整给接口、真实类型、字段/状态/输出/边界契约及原验收，学生写新增核心。目标文件0字节，未运行功能。 学生随后问ch下标；超过10分钟的活动区间未确认，不补算净分钟。",
+          "ended_at": "2026-12-02T11:59:16+08:00"
+        },
+        {
+          "started_at": "2026-12-02T11:59:16+08:00",
+          "ended_at": "2026-12-02T12:12:43+08:00",
+          "category": "unobserved_interval",
+          "effective_minutes": null,
+          "note": "ch下标提问后教师读取接口，答复被中断；后续清空text提问前区间活动不明，不将整段当学习或休息。"
+        },
+        {
+          "started_at": "2026-12-02T12:12:43+08:00",
+          "ended_at": "2026-12-02T12:14:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取在写草稿，准备缓冲清空说明，答复被模型速度侧问中断；教师处理排除。"
+        },
+        {
+          "started_at": "2026-12-02T12:14:06+08:00",
+          "ended_at": "2026-12-02T12:15:59+08:00",
+          "category": "administration",
+          "effective_minutes": 0,
+          "note": "回应模型速度问题，只读配置与官方文档，保存未完成课堂断点；不计学习。"
+        },
+        {
+          "started_at": "2026-12-02T12:15:59+08:00",
+          "category": "unobserved_interval",
+          "effective_minutes": null,
+          "note": "12:15:59 后恢复分帧修订、联动、成本、故障定位及 G0 复盘。此跨度混有教师等待与未拆分活动，净分钟未确认。",
+          "ended_at": "2026-12-02T13:15:03+08:00"
+        }
+      ],
+      "confirmed_effective_minutes_lower_bound": 17.3834,
+      "ended_at": "2026-12-02T13:15:03+08:00",
+      "timing_note": "12-01 开场，12-02 10:36:43 恢复，13:15:03 停表。既有约17.4分钟确认，其余未核实；收尾不计学习。"
     }
   ]
 }

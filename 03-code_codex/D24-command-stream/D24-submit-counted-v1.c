@@ -1,0 +1,15 @@
+#include "D24-command-stream.h"
+
+enum SubmitResult submit_counted(struct IntQueue *q, const char *text, struct SubmitCounts *counts){
+    int result = submit_command(q,text);
+    if (result == SUBMIT_FULL)
+    {
+        *counts ++;
+    }
+    else if (result ==SUBMIT_OK)
+    {
+    }else if (result == SUBMIT_INVALID)
+    {
+    }
+    return result ; 
+}

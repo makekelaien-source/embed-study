@@ -1,0 +1,28 @@
+{
+  "kind": "D24_opening_teacher_demo_only",
+  "performed_at": "2026-12-01T17:41:53+08:00",
+  "source": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-stream-context-demo.c",
+  "source_sha256": "ff7a33489f88afa1a99f7ced40f6298991e8690278b18916223884a23b2f2a8b",
+  "compile": {
+    "command": [
+      "D:/embedded/mingw64/bin/gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D24-stream-context-demo.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-open-61t7yje3\\context.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "run": {
+    "exit_code": 0,
+    "stdout": "D24_CONTEXT_DEMO=PASS chunks=2 bytes=4 last=LF\n",
+    "stderr": ""
+  },
+  "student_core_tests_run": false
+}

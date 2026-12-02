@@ -1,0 +1,54 @@
+{
+  "kind": "teacher_shared_report_validation",
+  "performed_at": "2026-12-02T10:53:49+08:00",
+  "student_core_modified": false,
+  "source": "#include \"D22-statistics/collect-samples.h\"\n#include <assert.h>\n#include <stdio.h>\nint main(void)\n{\n    struct SampleStats shared = {0};\n    struct SampleStats *outA = &shared;\n    struct SampleStats *outB = &shared;\n    int samplesA[] = {10, 20};\n    int samplesB[] = {100, 200};\n    enum CollectResult first_rc = collect_samples(RUN, samplesA, 2, outA);\n    float first_average = outA->average;\n    enum CollectResult second_rc = collect_samples(RUN, samplesB, 2, outB);\n    struct SampleStats returned = summarize_samples(samplesB, 2);\n    assert(first_rc == COLLECT_OK && second_rc == COLLECT_OK);\n    assert(first_average == 15.0f);\n    assert(outA->average == 150.0f && outB->average == 150.0f);\n    assert(outA == outB && outA == &shared);\n    assert(samplesA[0] == 10 && samplesA[1] == 20);\n    assert(samplesB[0] == 100 && samplesB[1] == 200);\n    assert(returned.valid_count == 2 && returned.invalid_count == 0);\n    assert(returned.sum == 300 && returned.average == 150.0f);\n    printf(\"D24_REPORT_ALIAS=PASS first=%.0f final_A=%.0f final_B=%.0f arrays_unchanged=1\\n\",\n           (double)first_average, (double)outA->average, (double)outB->average);\n    printf(\"SUMMARIZE_RETURNS=SampleStats valid=%d invalid=%d sum=%d average=%.0f\\n\",\n           returned.valid_count, returned.invalid_count, returned.sum, (double)returned.average);\n    return 0;\n}\n",
+  "source_sha256": "4d7aa49ae5ceb9805443281c933fa074278b6490ba1d3bb0cc766f04b2fce932",
+  "dependencies": [
+    {
+      "path": "03-code_codex/D22-statistics/collect-samples.c",
+      "sha256": "11312e4a48a099acce648f2a814f5d3cb7a5e2775a88d26eb505fa9530936a7b"
+    },
+    {
+      "path": "03-code_codex/D22-statistics/sample-stats.c",
+      "sha256": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2"
+    },
+    {
+      "path": "03-code_codex/D22-statistics/collect-samples.h",
+      "sha256": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833"
+    },
+    {
+      "path": "03-code_codex/D22-statistics/sample-stats.h",
+      "sha256": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0"
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D20-device-state.h",
+      "sha256": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee"
+    }
+  ],
+  "compile": {
+    "command": [
+      "D:/embedded/mingw64/bin/gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-report-4spf41ee\\report-alias.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\collect-samples.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-report-4spf41ee\\report-alias.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "run": {
+    "exit_code": 0,
+    "stdout": "D24_REPORT_ALIAS=PASS first=15 final_A=150 final_B=150 arrays_unchanged=1\nSUMMARIZE_RETURNS=SampleStats valid=2 invalid=0 sum=300 average=150\n",
+    "stderr": ""
+  }
+}

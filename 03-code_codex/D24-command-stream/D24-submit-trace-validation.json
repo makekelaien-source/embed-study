@@ -1,0 +1,48 @@
+{
+  "kind": "teacher_existing_submit_trace",
+  "performed_at": "2026-12-02T10:59:24+08:00",
+  "source": "#include \"D22-command-pipeline/submit-command.h\"\n#include <assert.h>\n#include <stdio.h>\nint main(void)\n{\n    struct IntQueue q = {0};\n    enum QueueResult p1 = queue_push(&q, READY);\n    enum QueueResult p2 = queue_push(&q, START);\n    assert(p1 == QUEUE_OK && p2 == QUEUE_OK && q.count == 2);\n    enum SubmitResult r1 = submit_command(&q, \"RUN\");\n    unsigned int c1 = q.count;\n    struct IntQueue full = q;\n    enum SubmitResult r2 = submit_command(&q, \"STOP\");\n    unsigned int c2 = q.count;\n    enum SubmitResult r3 = submit_command(&q, \"RUNx\");\n    unsigned int c3 = q.count;\n    assert(r1 == SUBMIT_OK && r2 == SUBMIT_FULL && r3 == SUBMIT_INVALID);\n    assert(c1 == 3 && c2 == 3 && c3 == 3);\n    assert(q.head == full.head && q.tail == full.tail && q.count == full.count);\n    for (int i = 0; i < QUEUE_CAPACITY; ++i) { assert(q.slots[i] == full.slots[i]); }\n    printf(\"D24_SUBMIT_TRACE=PASS results=%d,%d,%d counts=%u,%u,%u rejected_queue_unchanged=1\\n\",\n           r1,r2,r3,c1,c2,c3);\n    return 0;\n}\n",
+  "source_sha256": "e49d142083c1e15e7aca7f72a2870e305befba83e6b47c7c1051704c8183013e",
+  "target_function_tests_run": false,
+  "counted_core_modified": false,
+  "dependencies": [
+    {
+      "path": "03-code_codex/D22-command-pipeline/submit-command.c",
+      "sha256": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4"
+    },
+    {
+      "path": "03-code_codex/D21-queue-device/D19-ring-queue.c",
+      "sha256": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b"
+    },
+    {
+      "path": "03-code_codex/shared-command/d12-command-kind.c",
+      "sha256": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780"
+    }
+  ],
+  "compile": {
+    "command": [
+      "D:/embedded/mingw64/bin/gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-submit-trace-s0g79azp\\trace.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+      "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\shared-command\\d12-command-kind.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\D24-submit-trace-s0g79azp\\trace.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "run": {
+    "exit_code": 0,
+    "stdout": "D24_SUBMIT_TRACE=PASS results=0,2,1 counts=3,3,3 rejected_queue_unchanged=1\n",
+    "stderr": ""
+  }
+}
