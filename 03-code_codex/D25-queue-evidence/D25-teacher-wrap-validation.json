@@ -1,0 +1,36 @@
+{
+  "executor": "teacher",
+  "student_input": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "teacher_added_rejection_value": 6,
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-queue-evidence\\D25-teacher-wrap-test.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-queue-evidence\\D25-teacher-wrap-test.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "pop=1\npop=2\nreject6=FULL count=3 head=2 tail=2 preserved=YES\nremaining_pop=3\nremaining_pop=4\nremaining_pop=5\nempty=EMPTY out=73 count=0\nD25_WRAP_FULL=PASS\n",
+  "stderr": "",
+  "sha256": {
+    "03-code_codex\\D25-queue-evidence\\D25-teacher-wrap-test.c": "fe016bf9f1541cbacbd59fc890c3fe8a5e3073a1bc5962ed8a0bc3d805237489",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.h": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266"
+  }
+}

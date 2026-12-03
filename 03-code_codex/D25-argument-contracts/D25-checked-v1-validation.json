@@ -1,0 +1,39 @@
+{
+  "executor": "teacher",
+  "student_core": "user submitted guard conditions and returns; teacher only normalized chat formatting escapes and saved source",
+  "original_acceptance_and_dependencies_unchanged": true,
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+    "-I",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+    "-I",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-checked-test.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-collect-checked.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-checked-test.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "PASS BOOT_valid\nPASS IDLE_valid\nPASS SAFE_valid\nPASS IDLE_empty_array\nPASS RUN_empty_array\nPASS RUN_invalid\nPASS RUN_valid\nPASS RUN_mixed\nPASS RUN_negative_count\nPASS IDLE_negative_count\nPASS RUN_missing_input\nPASS IDLE_missing_input\nPASS RUN_missing_output\nPASS IDLE_both_null_empty\nPASS RUN_empty_null\nPASS IDLE_empty_null\nCHECKED_COLLECT=PASS cases=16\n",
+  "stderr": "",
+  "sha256": {
+    "D25-collect-checked.c": "9bb2bb0e9306e694010d959f9d801be44c008ec9c05f7b30b66ac149a8f44007",
+    "D25-collect-checked-v0.c": "b550f26549bf3375543cca5fd044c7d9a2cbfb7586f2b223382a8e9d4956944c",
+    "D25-collect-checked-v1.c": "9bb2bb0e9306e694010d959f9d801be44c008ec9c05f7b30b66ac149a8f44007",
+    "D25-collect-checked-chat.txt": "cc3e5e6218f42691e43a3b171f3fea3701cf694a81c7b506d564fb8ce3bce957",
+    "D25-collect-checked.h": "d0c7492dff1399517456b767a4080750ccf5b5e91684065d1858189c256ab4e6",
+    "D25-checked-test.c": "f4670393b7b7994088ee92bc9296c4bc5f99e1c5ef0319d9b6e90a771761e25f"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "executor": "teacher",
+  "scope": "diagnosis fixture preflight; no student repair yet",
+  "field_order": [
+    "valid_count",
+    "invalid_count",
+    "sum",
+    "average"
+  ],
+  "runs": [
+    {
+      "version": "baseline",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-cases.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-runner.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+        "-o",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-baseline.exe"
+      ],
+      "build_exit": 0,
+      "build_stdout": "",
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "first_batch PASS got=(2,0,36,18) want=(2,0,36,18)\nsecond_batch PASS got=(1,0,9,9) want=(1,0,9,9)\nempty_batch PASS got=(0,0,0,0) want=(0,0,0,0)\ninvalid_only PASS got=(0,1,0,0) want=(0,1,0,0)\nfailures=0\n",
+      "stderr": ""
+    },
+    {
+      "version": "fault_v1",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-cases.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-runner.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-statistics-fault.c",
+        "-o",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-fault_v1.exe"
+      ],
+      "build_exit": 0,
+      "build_stdout": "",
+      "build_stderr": "",
+      "run_exit": 1,
+      "stdout": "first_batch PASS got=(2,0,36,18) want=(2,0,36,18)\nsecond_batch FAIL got=(3,0,45,15) want=(1,0,9,9)\nempty_batch FAIL got=(3,0,45,15) want=(0,0,0,0)\ninvalid_only FAIL got=(3,1,45,15) want=(0,1,0,0)\nfailures=3\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "03-code_codex\\D25-statistics-diagnosis\\D25-stats-case.h": "6cc40efe7a30ec1714f7835aa94f215c30b89a43968739101c55f0f1d3920942",
+    "03-code_codex\\D25-statistics-diagnosis\\D25-stats-runner.c": "0de3e98f3b10e38f977273a435144553031bcfc80e7b4c31a099befe5add6802",
+    "03-code_codex\\D25-statistics-diagnosis\\D25-stats-cases.c": "f6dba30d316b9e474af3db6fa72b7576c2a72df203cb86f94df4e113b0bcc352",
+    "03-code_codex\\D25-statistics-diagnosis\\D25-statistics-fault-v1.c": "76dc47401700be417631b3115223351a14b056783b2a56431e5fa125060e6fdf",
+    "03-code_codex\\D22-statistics\\sample-stats.h": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "03-code_codex\\D22-statistics\\sample-stats.c": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+    "03-code_codex\\D23-device-statistics\\stats-equal.c": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115"
+  }
+}

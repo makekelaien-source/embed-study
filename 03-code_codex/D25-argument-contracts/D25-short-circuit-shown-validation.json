@@ -1,0 +1,18 @@
+{
+  "executor": "teacher",
+  "purpose": "exact classroom display version, same short-circuit behavior",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-short-circuit-shown.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-short-circuit-shown.exe"
+  ],
+  "build_exit": 0,
+  "run_exit": 0,
+  "stdout": "0\n1\n"
+}

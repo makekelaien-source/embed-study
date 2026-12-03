@@ -1,0 +1,20 @@
+{
+  "executor": "teacher",
+  "scope": "p is either NULL or address of one valid int; not arbitrary pointer validation",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-short-circuit-demo.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-argument-contracts\\D25-short-circuit-demo.exe"
+  ],
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "NULL case: has_positive_first=0\nvalid int case: has_positive_first=1\n",
+  "source_sha256": "9aa21146122937973affc10cd3ab503fa1c428a69cac4033a382e9a0756e3974"
+}

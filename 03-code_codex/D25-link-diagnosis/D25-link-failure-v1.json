@@ -1,0 +1,117 @@
+{
+  "executor": "teacher",
+  "object_builds": [
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-cases.c",
+        "-o",
+        "D25-stats-cases.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-stats-runner.c",
+        "-o",
+        "D25-stats-runner.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis\\D25-statistics-fault.c",
+        "-o",
+        "D25-statistics-fault.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics",
+        "-I",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D25-statistics-diagnosis",
+        "-c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D23-device-statistics\\stats-equal.c",
+        "-o",
+        "stats-equal.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "link_failure": {
+    "command": [
+      "D:/embedded/mingw64/bin/gcc.exe",
+      "D25-stats-cases.o",
+      "D25-stats-runner.o",
+      "D25-statistics-fault.o",
+      "-o",
+      "D25-check.exe"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "D:/embedded/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: D25-stats-runner.o:D25-stats-runner.c:(.text+0xd8): undefined reference to `sample_stats_equal'\ncollect2.exe: error: ld returned 1 exit status\n"
+  },
+  "sha256": {
+    "03-code_codex\\D25-statistics-diagnosis\\D25-stats-cases.c": "f6dba30d316b9e474af3db6fa72b7576c2a72df203cb86f94df4e113b0bcc352",
+    "03-code_codex\\D25-statistics-diagnosis\\D25-stats-runner.c": "0de3e98f3b10e38f977273a435144553031bcfc80e7b4c31a099befe5add6802",
+    "03-code_codex\\D25-statistics-diagnosis\\D25-statistics-fault.c": "efcb7352fb481a31fa56a9976bf08e8aadf6b4536c1defef4d7bce3c6f7f4dd0",
+    "03-code_codex\\D23-device-statistics\\stats-equal.c": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115"
+  },
+  "student_diagnosis": "pending"
+}

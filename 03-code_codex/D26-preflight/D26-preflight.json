@@ -1,0 +1,23 @@
+{
+  "executor": "teacher",
+  "scope": "controlled new return value exposes deliberately obsolete caller policy; not implementation of the target caller or protocol",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-preflight\\D26-caller-policy-demo.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-preflight\\D26-caller-policy-demo.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "status=3 old_caller_sum=0 required_preserved_sum=30\n",
+  "stderr": "",
+  "expected_stdout": "status=3 old_caller_sum=0 required_preserved_sum=30\n",
+  "source_sha256": "4c46bc52ddc2ecd60573e33900676cf2d8c2049bc648a1e59be9be9d17de5f01"
+}
