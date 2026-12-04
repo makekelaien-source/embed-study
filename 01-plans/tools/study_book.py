@@ -41,7 +41,9 @@ def check_cleanup_path(name):
     if parts.parts[0] not in ("03-code_codex", "04-notes"):
         raise ValueError(f"Protected source cannot be cleaned: {name}")
     lesson_makefile = parts.name in ("Makefile", "Makefile-all")
-    if (parts.suffix not in (".c", ".h", ".py", ".md", ".json", ".txt") and not lesson_makefile) or parts.name == "knowledge-corrections.md":
+    day_source = any(re.match(r"D\d+(?:[-_]|$)", part) for part in parts.parts[1:])
+    lesson_make_source = day_source and (parts.suffix == ".mk" or parts.name == "check")
+    if (parts.suffix not in (".c", ".h", ".py", ".md", ".json", ".txt") and not lesson_makefile and not lesson_make_source) or parts.name == "knowledge-corrections.md":
         raise ValueError(f"Shared/non-lesson file cannot be cleaned: {name}")
 
 

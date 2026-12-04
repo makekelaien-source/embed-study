@@ -1,0 +1,24 @@
+{
+  "executor": "teacher",
+  "scope": "D27 preparation only; ordinary PC variable, no STM32 or board validation",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "04-notes\\D27-preflight\\D27-register-image-demo.c",
+    "-o",
+    "04-notes\\D27-preflight\\D27-register-image-demo.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "original=0xA5 mask=0x08 set=0xAD cleared=0xA5 others_kept=1\n",
+  "stderr": "",
+  "expected_stdout": "original=0xA5 mask=0x08 set=0xAD cleared=0xA5 others_kept=1\n",
+  "source_sha256": "c40bcac29f0af70b71a71558db43727c788bde69e290d99a17209367db04b461",
+  "passed": true
+}

@@ -1,0 +1,744 @@
+{
+  "executor": "teacher",
+  "scope": "G0 current PC-stage functional audit; no board/timeout/checksum claim",
+  "timestamp": "2026-12-04T06:31:06.843939+00:00",
+  "sha256": {
+    "03-code_codex/D21-queue-device/consume-all.c": "f12db0d0a6249a2190ab1ea729a5b4721a5c987c5d558bcb4ee5fc0300037081",
+    "03-code_codex/D21-queue-device/D19-ring-queue.c": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+    "03-code_codex/D21-queue-device/D19-ring-queue.h": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266",
+    "03-code_codex/D21-queue-device/D20-device-state.h": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee",
+    "03-code_codex/D21-queue-device/D20-device-step.c": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30",
+    "03-code_codex/D21-queue-device/queue-device-all.h": "09d80d9e1ddc5a04e28150f2c7ab2b6d6f5c59fc817b38182bfbbdc4fbe41d8d",
+    "03-code_codex/D21-queue-device/test-all.c": "96938dd28c61139755db5cf32ce1d81ef2b9a1bda1aaa744511cdb4821efaa79",
+    "03-code_codex/D22-command-pipeline/submit-command.c": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+    "03-code_codex/D22-command-pipeline/submit-command.h": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b",
+    "03-code_codex/D22-command-pipeline/test-submit.c": "21a1897cd8591c6e555e68f49296a6a651a2020f7dfa3bc74dc62c42741bc872",
+    "03-code_codex/D22-statistics/collect-samples.h": "4279913c26ad77bc075a40d07bbb8178859dc4398618753f4a8db41b5fbf9833",
+    "03-code_codex/D22-statistics/sample-stats.c": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+    "03-code_codex/D22-statistics/sample-stats.h": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "03-code_codex/D22-statistics/teacher-stats-check.c": "29f31ff12179b47f0828f29b156bc7891815f94d25324000dbd3cdf91b2a06fa",
+    "03-code_codex/D26-caller-integration/D25-checked-test.c": "f4670393b7b7994088ee92bc9296c4bc5f99e1c5ef0319d9b6e90a771761e25f",
+    "03-code_codex/D26-caller-integration/D25-collect-checked.c": "9bb2bb0e9306e694010d959f9d801be44c008ec9c05f7b30b66ac149a8f44007",
+    "03-code_codex/D26-caller-integration/D25-collect-checked.h": "d0c7492dff1399517456b767a4080750ccf5b5e91684065d1858189c256ab4e6",
+    "03-code_codex/D26-caller-integration/D26-caller.h": "221d246fce6aafdc4b8115b9a705a145bafc13bd5e19353aef67d22ef12ff5cd",
+    "03-code_codex/D26-caller-integration/D26-collect-and-print.c": "0b2e353a8a0ef8037e16e7013b54b9c969500b3a95e5637f8671eb6a34eadea2",
+    "03-code_codex/D26-caller-integration/D26-teacher-driver.c": "24152cb8b6ae3b5adede4701dc9ef6ea3f36c4d5c4da3c3f4949d7379c00d335",
+    "03-code_codex/D26-caller-integration/stats-equal.c": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+    "03-code_codex/D26-caller-integration/stats-equal.h": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+    "03-code_codex/D26-g0-final/D25-teacher-contract-check.c": "5d68cd1f01417fd8c1952be3a7136b4b62dd7982fa4a2b1dc8c72351bf517079",
+    "03-code_codex/D26-g0-final/D25-teacher-wrap-test.c": "fe016bf9f1541cbacbd59fc890c3fe8a5e3073a1bc5962ed8a0bc3d805237489",
+    "03-code_codex/D26-g0-final/D26-advance-one-test.c": "4beb661693cfbe467c8a71a4024bf5497f44c30d21bc4ddf3f744d90369998d7",
+    "03-code_codex/D26-g0-final/D26-advance-one.c": "5a870fedf1ac24b3ff4ec97a02bdc6baf6c447eadae07eb08375eb7a79d3bfbb",
+    "03-code_codex/D26-g0-final/D26-advance-one.h": "628b47a764d506ece5e05d902cee55d1e18f0b50d7df37878d8ed80d1052b8ef",
+    "03-code_codex/D26-g0-final/D26-g0-functional-audit.py": "a892b6811e353e798ad74efa1f36510c2341349758f17bd2bf2bdd4c819be051",
+    "03-code_codex/D26-g0-final/D26-state-and-collect-test.c": "cd8811d17d806bf317ef599cdc7ab145e82c644888f739501e2ac17ddb37c26e",
+    "03-code_codex/D26-stream-replay/D24-command-stream.h": "0b71d7f05fb78d5b587270624f5a5e72c525035134072b8ac68156843f8c3266",
+    "03-code_codex/D26-stream-replay/D24-line-feed.c": "063336fc4a0913168d1d9ef5c0e3d29e7f46184d63aece28f58cfc83106fd731",
+    "03-code_codex/D26-stream-replay/D24-submit-counted.c": "91c5f8b6ab2b32bec2d8d307b20d7f2ce6e4f9d53099728c708960e2d5ae03ac",
+    "03-code_codex/D26-stream-replay/D24-test-submit-counted.c": "1fb0bbfc49de40e51318664b5891fd39eb7425e772f2e3f28aa5c0116f090805",
+    "03-code_codex/D26-stream-replay/D26-chunk-receiver.h": "e1a9db146987eb070b46e43441ff9ddb68503fc931a6baa236146576e2a679f5",
+    "03-code_codex/D26-stream-replay/D26-end-to-end-test.c": "f6c9a47b6ba9556112636967a1d93a9eef2f9a72a6cce2a765ad4cb09609616d",
+    "03-code_codex/D26-stream-replay/D26-test-run-stop.c": "1302e69f62b501c2c113a9039289aec729a8428e087e99dfbc9f9add3d6faec2",
+    "03-code_codex/shared-command/d12-bounded-command.h": "074ed8fe9f40cf812040db409be5caccf21b90e28761207e74e40a6fb6334fd0",
+    "03-code_codex/shared-command/d12-command-kind.c": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+    "03-code_codex/shared-command/d12-command-kind.h": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d",
+    "03-code_codex/shared-command/d12-line-reader.h": "138b7f5707c5a9a8ebc225a070e6aa91bf03c5d2c04485350e840e0d035d3b94",
+    "03-code_codex/shared-command/d12-strict-command.h": "923c053d8958c6b640662468b2eda5a6c3557d297a40753fdd7fbddf920a79fc",
+    "03-code_codex/shared-command/d12-tagged-command.h": "1a7e6cf93533aea028984cfa57c405ab450591fe85d7878528e3998b60e5be7d"
+  },
+  "inputs_unchanged": true,
+  "jobs": [
+    {
+      "name": "statistics",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\teacher-stats-check.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\sample-stats.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-statistics-kp_2ix4a\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-statistics-kp_2ix4a\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "D22_STATS_CHECKS=PASS\n",
+          "stderr": "",
+          "expected_stdout": null,
+          "required_tokens": [
+            "D22_STATS_CHECKS=PASS"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "queue-wrap-full-empty",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-g0-final\\D25-teacher-wrap-test.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-queue-wrap-full-empty-pvl0fpz5\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-queue-wrap-full-empty-pvl0fpz5\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "pop=1\npop=2\nreject6=FULL count=3 head=2 tail=2 preserved=YES\nremaining_pop=3\nremaining_pop=4\nremaining_pop=5\nempty=EMPTY out=73 count=0\nD25_WRAP_FULL=PASS\n",
+          "stderr": "",
+          "expected_stdout": null,
+          "required_tokens": [
+            "D25_WRAP_FULL=PASS"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "state-and-collection",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-g0-final\\D26-state-and-collect-test.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\sample-stats.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\stats-equal.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-state-and-collection-nyb5g66c\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-state-and-collection-nyb5g66c\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "STATE_MATRIX=PASS combinations=20\nBOOT_valid PASS status=2 report=(2,1,30,15)\nIDLE_valid PASS status=2 report=(2,1,30,15)\nSAFE_valid PASS status=2 report=(2,1,30,15)\nIDLE_empty PASS status=2 report=(2,1,30,15)\nRUN_empty PASS status=1 report=(0,0,0,0)\nRUN_invalid PASS status=1 report=(0,1,0,0)\nRUN_valid PASS status=0 report=(1,0,42,42)\nRUN_mixed PASS status=0 report=(2,1,60,30)\nCOLLECT_CONTRACTS=PASS cases=8\n",
+          "stderr": "",
+          "expected_stdout": null,
+          "required_tokens": [
+            "STATE_MATRIX=PASS combinations=20",
+            "COLLECT_CONTRACTS=PASS cases=8"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "arguments",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D25-checked-test.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\sample-stats.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\stats-equal.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-arguments-ywrlw_pe\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-arguments-ywrlw_pe\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "PASS BOOT_valid\nPASS IDLE_valid\nPASS SAFE_valid\nPASS IDLE_empty_array\nPASS RUN_empty_array\nPASS RUN_invalid\nPASS RUN_valid\nPASS RUN_mixed\nPASS RUN_negative_count\nPASS IDLE_negative_count\nPASS RUN_missing_input\nPASS IDLE_missing_input\nPASS RUN_missing_output\nPASS IDLE_both_null_empty\nPASS RUN_empty_null\nPASS IDLE_empty_null\nCHECKED_COLLECT=PASS cases=16\n",
+          "stderr": "",
+          "expected_stdout": null,
+          "required_tokens": [
+            "CHECKED_COLLECT=PASS cases=16"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "framing-final-contract",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D26-test-run-stop.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-framing-final-contract-4utsdjgc\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-framing-final-contract-4utsdjgc\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "D26_LINE_FEED_CHECKS=PASS RUN_STOP_only groups=6\n",
+          "stderr": "",
+          "expected_stdout": "D26_LINE_FEED_CHECKS=PASS RUN_STOP_only groups=6\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "submit-invalid-and-full",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-command-pipeline\\test-submit.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\shared-command\\d12-command-kind.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-submit-invalid-and-full-04a9mhxj\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-submit-invalid-and-full-04a9mhxj\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "D22_SUBMIT_CHECKS=PASS\n",
+          "stderr": "",
+          "expected_stdout": "D22_SUBMIT_CHECKS=PASS\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "counted-submit",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "-Dsubmit_command=D24_base_submit_command",
+            "-c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-counted-submit-j7c__126\\submit-base.o"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D24-test-submit-counted.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D24-submit-counted.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\shared-command\\d12-command-kind.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-counted-submit-j7c__126\\submit-base.o",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-counted-submit-j7c__126\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-counted-submit-j7c__126\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "D24_SUBMIT_COUNTED_CHECKS=PASS original_calls=14 a_calls=5 b_calls=6\n",
+          "stderr": "",
+          "expected_stdout": "D24_SUBMIT_COUNTED_CHECKS=PASS original_calls=14 a_calls=5 b_calls=6\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "queue-state-integration",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\test-all.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\consume-all.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-queue-state-integration-y32c9n30\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-queue-state-integration-y32c9n30\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "QUEUE_DEVICE_ALL_CHECKS=PASS\n",
+          "stderr": "",
+          "expected_stdout": "QUEUE_DEVICE_ALL_CHECKS=PASS\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "caller-contract",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D26-teacher-driver.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D26-collect-and-print.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\sample-stats.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\stats-equal.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "0"
+          ],
+          "exit": 0,
+          "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "1"
+          ],
+          "exit": 0,
+          "stdout": "NO_DATA valid=0 invalid=0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "NO_DATA valid=0 invalid=0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "2"
+          ],
+          "exit": 0,
+          "stdout": "NO_DATA valid=0 invalid=2\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "NO_DATA valid=0 invalid=2\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "3"
+          ],
+          "exit": 0,
+          "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "4"
+          ],
+          "exit": 0,
+          "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "5"
+          ],
+          "exit": 0,
+          "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "6"
+          ],
+          "exit": 0,
+          "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "7"
+          ],
+          "exit": 0,
+          "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "8"
+          ],
+          "exit": 0,
+          "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "9"
+          ],
+          "exit": 0,
+          "stdout": "OK valid=1 invalid=0 sum=0 average=0.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "OK valid=1 invalid=0 sum=0 average=0.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "10"
+          ],
+          "exit": 0,
+          "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-caller-contract-jnwn1vx0\\check.exe",
+            "11"
+          ],
+          "exit": 0,
+          "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "stderr": "",
+          "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "end-to-end",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D26-end-to-end-test.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-stream-replay\\D24-submit-counted.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-command-pipeline\\submit-command.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\shared-command\\d12-command-kind.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\D26-collect-and-print.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics\\sample-stats.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration\\stats-equal.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-end-to-end-hv1ym40h\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-end-to-end-hv1ym40h\\check.exe",
+            "0"
+          ],
+          "exit": 0,
+          "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "stderr": "",
+          "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-end-to-end-hv1ym40h\\check.exe",
+            "1"
+          ],
+          "exit": 0,
+          "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "stderr": "",
+          "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "required_tokens": [],
+          "passed": true
+        },
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-end-to-end-hv1ym40h\\check.exe",
+            "2"
+          ],
+          "exit": 0,
+          "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "stderr": "",
+          "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "final-independent-diagnosis",
+      "builds": [
+        {
+          "command": [
+            "D:/embedded/mingw64/bin/gcc.exe",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-pedantic",
+            "-UNDEBUG",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D22-statistics",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device",
+            "-I",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-caller-integration",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-g0-final\\D26-advance-one-test.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D26-g0-final\\D26-advance-one.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+            "D:\\Apostgraduate\\opencode\\embed-study\\05-projects\\realtime-terminal\\pc-core\\03-code_codex\\D21-queue-device\\D20-device-step.c",
+            "-o",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-final-independent-diagnosis-7y_vgm0j\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "runs": [
+        {
+          "command": [
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\g0-final-independent-diagnosis-7y_vgm0j\\check.exe"
+          ],
+          "exit": 0,
+          "stdout": "ADVANCE_ONE checks=28 failures=0\n",
+          "stderr": "",
+          "expected_stdout": "ADVANCE_ONE checks=28 failures=0\n",
+          "required_tokens": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

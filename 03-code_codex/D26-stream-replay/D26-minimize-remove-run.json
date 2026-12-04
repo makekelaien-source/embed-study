@@ -1,0 +1,45 @@
+{
+  "executor": "teacher",
+  "scope": "first minimization: remove trailing RUN+LF, preserve initial context, two chunk calls and same code",
+  "original_byte_count": 14,
+  "reduced_byte_count": 10,
+  "predicate": "faulty output includes READY STOP, normal output does not",
+  "source_hashes_unchanged": true,
+  "sha256": {
+    "03-code_codex\\D26-stream-replay\\D26-chunk-receiver.c": "2e5d91519f5bb831c7d81ad025269b4126f62f26bf0635176472ef22e3b8bde8",
+    "03-code_codex\\D26-stream-replay\\D26-chunk-main.c": "a92c6608f162704a20db9815490a6d338271548a852a70a1b4f021fb4e8fe2a8",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c": "063336fc4a0913168d1d9ef5c0e3d29e7f46184d63aece28f58cfc83106fd731",
+    "03-code_codex\\D26-stream-replay\\D26-chunk-receiver.h": "e1a9db146987eb070b46e43441ff9ddb68503fc931a6baa236146576e2a679f5",
+    "03-code_codex\\D26-stream-replay\\D24-command-stream.h": "0b71d7f05fb78d5b587270624f5a5e72c525035134072b8ac68156843f8c3266"
+  },
+  "cases": [
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-chunk-diagnosis.exe",
+        "0",
+        "12345",
+        "STOP\n"
+      ],
+      "exit": 0,
+      "stdout": "REJECTED\n",
+      "stderr": "",
+      "expected_stdout": "REJECTED\n",
+      "passed": true
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-chunk-diagnosis.exe",
+        "1",
+        "12345",
+        "STOP\n"
+      ],
+      "exit": 0,
+      "stdout": "READY STOP\n",
+      "stderr": "",
+      "expected_stdout": "READY STOP\n",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "global_minimality_proven": false
+}

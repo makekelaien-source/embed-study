@@ -1,0 +1,112 @@
+{
+  "executor": "teacher",
+  "scope": "real framing->counted enqueue->FIFO pop->state machine->student collect_and_print four steps, three chunkings with fixed consume after all13 bytes",
+  "student_prediction": "RUN/OK/update, IDLE/BAD/keep, IDLE/INACTIVE/keep, RUN/NO_DATA/update",
+  "build_command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I",
+    "03-code_codex/D22-statistics",
+    "03-code_codex\\D26-stream-replay\\D26-end-to-end-test.c",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+    "03-code_codex\\D26-stream-replay\\D24-submit-counted.c",
+    "03-code_codex\\D22-command-pipeline\\submit-command.c",
+    "03-code_codex\\shared-command\\d12-command-kind.c",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+    "03-code_codex\\D21-queue-device\\D20-device-step.c",
+    "03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+    "03-code_codex\\D26-caller-integration\\D26-collect-and-print.c",
+    "03-code_codex\\D22-statistics\\sample-stats.c",
+    "03-code_codex\\D26-caller-integration\\stats-equal.c",
+    "-o",
+    "03-code_codex\\D26-stream-replay\\D26-end-to-end.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "cases": [
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-end-to-end.exe",
+        "0"
+      ],
+      "cuts": [
+        13
+      ],
+      "exit": 0,
+      "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "passed": true
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-end-to-end.exe",
+        "1"
+      ],
+      "cuts": [
+        2,
+        8,
+        3
+      ],
+      "exit": 0,
+      "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "passed": true
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-end-to-end.exe",
+        "2"
+      ],
+      "cuts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "exit": 0,
+      "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "sha256": {
+    "03-code_codex\\D26-stream-replay\\D26-end-to-end-test.c": "f6c9a47b6ba9556112636967a1d93a9eef2f9a72a6cce2a765ad4cb09609616d",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c": "063336fc4a0913168d1d9ef5c0e3d29e7f46184d63aece28f58cfc83106fd731",
+    "03-code_codex\\D26-stream-replay\\D24-submit-counted.c": "91c5f8b6ab2b32bec2d8d307b20d7f2ce6e4f9d53099728c708960e2d5ae03ac",
+    "03-code_codex\\D22-command-pipeline\\submit-command.c": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+    "03-code_codex\\shared-command\\d12-command-kind.c": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+    "03-code_codex\\D21-queue-device\\D20-device-step.c": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30",
+    "03-code_codex\\D26-caller-integration\\D25-collect-checked.c": "9bb2bb0e9306e694010d959f9d801be44c008ec9c05f7b30b66ac149a8f44007",
+    "03-code_codex\\D26-caller-integration\\D26-collect-and-print.c": "0b2e353a8a0ef8037e16e7013b54b9c969500b3a95e5637f8671eb6a34eadea2",
+    "03-code_codex\\D22-statistics\\sample-stats.c": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+    "03-code_codex\\D26-caller-integration\\stats-equal.c": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+    "03-code_codex\\D21-queue-device\\D20-device-state.h": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.h": "8a19d9b705b342aee9e63767b54242115e1133222d6a981dd9cf57e6be0a9266",
+    "03-code_codex\\shared-command\\d12-command-kind.h": "bbb11fff31b598cc6256abb230b1a894ff1d36ccdb46d63767fcf803908fd71d",
+    "03-code_codex\\D22-command-pipeline\\submit-command.h": "2ec850bffbd7953305059b1fedd03741192e3493685c2b6fcf388a6bf609386b",
+    "03-code_codex\\D22-statistics\\sample-stats.h": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "03-code_codex\\D26-caller-integration\\D26-caller.h": "221d246fce6aafdc4b8115b9a705a145bafc13bd5e19353aef67d22ef12ff5cd",
+    "03-code_codex\\D26-caller-integration\\D25-collect-checked.h": "d0c7492dff1399517456b767a4080750ccf5b5e91684065d1858189c256ab4e6",
+    "03-code_codex\\D26-caller-integration\\stats-equal.h": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+    "03-code_codex\\D26-stream-replay\\D24-command-stream.h": "0b71d7f05fb78d5b587270624f5a5e72c525035134072b8ac68156843f8c3266"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "executor": "teacher",
+  "scope": "preserved student submission appended to teacher build file; check.mk remains empty",
+  "command": [
+    "D:/embedded/mingw64/bin/mingw32-make.exe",
+    "-f",
+    "D26-build.mk",
+    "-f",
+    "D26-check.mk",
+    "check"
+  ],
+  "exit": 2,
+  "stdout": "",
+  "stderr": "D26-build.mk:10: *** target pattern contains no '%'.  Stop.\n",
+  "source_sha256": "66414f4861579e610552e1ee28432fdf18df2fb81a49d40b42d1ebb4ff17c676"
+}

@@ -1,0 +1,41 @@
+{
+  "executor": "teacher",
+  "scope": "student proposed whole-line cuts versus whole input, fixed consumption after byte15",
+  "steps": [
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-replay.exe",
+        "RUN\nSTOPX\nSTOP\n",
+        "15",
+        "15"
+      ],
+      "chunks": [
+        15
+      ],
+      "exit": 0,
+      "stdout": "at=4 ready=RUN submit=0\nat=10 rejected\nat=15 ready=STOP submit=0\nat=15 pop_result=0 event=1\nfinal count=1 full=0 rejected=1 parser_length=0 dropping=0\nremaining: 2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-replay.exe",
+        "RUN\nSTOPX\nSTOP\n",
+        "15",
+        "4",
+        "6",
+        "5"
+      ],
+      "chunks": [
+        4,
+        6,
+        5
+      ],
+      "exit": 0,
+      "stdout": "at=4 ready=RUN submit=0\nat=10 rejected\nat=15 ready=STOP submit=0\nat=15 pop_result=0 event=1\nfinal count=1 full=0 rejected=1 parser_length=0 dropping=0\nremaining: 2\n",
+      "stderr": ""
+    }
+  ],
+  "same_trace": true,
+  "all_exit_zero": true,
+  "internal_cut_requirement_met": false
+}

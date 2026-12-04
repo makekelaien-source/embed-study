@@ -1,0 +1,33 @@
+{
+  "executor": "teacher",
+  "scope": "compile only; student schedule predictions pending, neither mode executed",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "03-code_codex\\D26-stream-replay\\D26-consumption-schedule.c",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+    "03-code_codex\\D26-stream-replay\\D24-submit-counted.c",
+    "03-code_codex\\D22-command-pipeline\\submit-command.c",
+    "03-code_codex\\shared-command\\d12-command-kind.c",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+    "03-code_codex\\D21-queue-device\\D20-device-step.c",
+    "-o",
+    "03-code_codex\\D26-stream-replay\\D26-consumption-schedule.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "sha256": {
+    "03-code_codex\\D26-stream-replay\\D26-consumption-schedule.c": "88991ab3e4c1bfe361a091e19fb9eb8f16f1966d8744d07b2cc1b052634f533a",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c": "063336fc4a0913168d1d9ef5c0e3d29e7f46184d63aece28f58cfc83106fd731",
+    "03-code_codex\\D26-stream-replay\\D24-submit-counted.c": "91c5f8b6ab2b32bec2d8d307b20d7f2ce6e4f9d53099728c708960e2d5ae03ac",
+    "03-code_codex\\D22-command-pipeline\\submit-command.c": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+    "03-code_codex\\shared-command\\d12-command-kind.c": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b",
+    "03-code_codex\\D21-queue-device\\D20-device-step.c": "7837d5b9d20b5cfba00b7819a5bbeb2960030e36ed208f56d07bc58013d3cf30"
+  }
+}

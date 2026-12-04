@@ -5719,6 +5719,529 @@
       },
       "ended_at": "2026-12-03T12:08:08+08:00",
       "timing_note": "10:27:59至12:08:08墙钟100.15分钟；休息8分22秒排除，教师处理按采样另列；净有效未知，课堂区间上限不作为净有效。与300分钟至少差约223分钟，不能核销5小时。"
+    },
+    {
+      "session_id": "2026-12-04-d26-interface-integration-and-replay",
+      "date": "2026-12-04",
+      "lesson": "D26",
+      "started_at": "2026-12-04T11:44:30+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-04T11:44:30+08:00",
+          "ended_at": "2026-12-04T11:45:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "开课核对AGENTS、教学规范、日终规则、当前计划及D25证据；教师处理等待排除。"
+        },
+        {
+          "started_at": "2026-12-04T11:45:05+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "D25主动回忆：同一统计函数实现中的普通/static局部报告初始化与跨调用共享，待答；日复习非延迟通过。 学生正确选去static且联系上次累计；再次调用不会进行表述需收准为不重新初始化，函数体仍执行。有效分钟未确认。",
+          "ended_at": "2026-12-04T11:46:21+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:46:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对实际调用端演示源码、记录复习证据并准备新增返回值契约讲解；教师处理排除。",
+          "ended_at": "2026-12-04T11:46:33+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:46:33+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "新增返回值对调用端的影响：四状态输出契约及受控BAD_ARGUMENT旧调用策略示例，待学生预测sum与是否满足保持契约。 学生答sum0/不符合正确；单独!=BAD修复不完整，主动询问return逻辑与print/printf区别。净有效未知。",
+          "ended_at": "2026-12-04T11:51:46+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:51:46+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对实际示例、教学规范，记录原答并准备逻辑表达式/main退出状态及print/printf补讲；教师处理排除。",
+          "ended_at": "2026-12-04T11:51:59+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:51:59+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "补讲main的return/!与&&、演示自检成功含义，以及Python print/C printf区别；理解检查sum30时自检返回值待答。 学生答1正确，补讲后即时理解；净分钟未确认。",
+          "ended_at": "2026-12-04T11:55:28+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:55:28+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录理解检查及调用端契约下一步；处理等待排除。",
+          "ended_at": "2026-12-04T11:55:39+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:55:39+08:00",
+          "ended_at": "2026-12-04T11:57:09+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生答NULL/0和NULL/2均BAD并保持报告；B正确，A需区分输入与输出指针及合法空批。"
+        },
+        {
+          "started_at": "2026-12-04T11:57:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对契约与归档实际检查条件、留存原答及局部补讲；教师等待排除。",
+          "ended_at": "2026-12-04T11:57:27+08:00"
+        },
+        {
+          "started_at": "2026-12-04T11:57:27+08:00",
+          "ended_at": "2026-12-04T11:58:44+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2后解释NULL/0无需读取、NULL/2有读取需求却无地址，方向正确；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T11:58:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "恢复依赖/保留教师构建失败并补-I重跑原16例全过/准备空白学生文件及12路径测试入口/预编译测试入口通过。用户11不当作答或结束，继续任务正文。",
+          "ended_at": "2026-12-04T12:01:09+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:01:09+08:00",
+          "ended_at": "2026-12-04T12:20:33+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生读题写调用端并提交首稿，磁盘源与聊天逻辑一致；较长无互动间隔待确认是否含休息，不整段自动计有效。"
+        },
+        {
+          "started_at": "2026-12-04T12:20:33+08:00",
+          "ended_at": "2026-12-04T12:20:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取磁盘原作、保全v1并按原12组批测：build0，各case exit0但精确stdout未过；原回执保留。"
+        },
+        {
+          "started_at": "2026-12-04T12:20:44+08:00",
+          "ended_at": "2026-12-04T12:22:09+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "教师记录/回复与学生局部修订之间未采发送时刻，无法准确拆分。曾误填未经采样的12:21:00分界，已撤销；保留纠错事实，不据此重建分钟。学生实际自行修正格式，教师等待应排除。"
+        },
+        {
+          "started_at": "2026-12-04T12:22:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按原12组重验v2全部通过，保全v2、原失败和成功回执并留存单元结果；准备回放轨迹概念。",
+          "ended_at": "2026-12-04T12:22:36+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:22:36+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "调用端单元通过范围简报；开始首讲可重放轨迹五要素及固定消费时机，按块末尾消费的切块对照是否隔离变量待答。 学生答每次取一个，只确定数量，消费时机待补；净分钟未知。",
+          "ended_at": "2026-12-04T12:26:41+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:26:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录原答并准备一块/两块消费次数对照；教师处理排除。",
+          "ended_at": "2026-12-04T12:26:49+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:26:49+08:00",
+          "ended_at": "2026-12-04T12:28:08+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生正确答两边统一处理完第9字节再取1，补讲后理解；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:28:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "恢复D24依赖及建立回放/验证9字节同消费对照；误用通用旧契约测试失败保留，核对最终RUN/STOP契约后另存全6组修订套件并完整复验通过；备学生独立15字节切块设计。",
+          "ended_at": "2026-12-04T12:30:03+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:30:03+08:00",
+          "ended_at": "2026-12-04T12:33:09+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生先给命令顺序RUN/STOP、数字2/0和STOPX/STOP代码块；顺序与满拒0正确，2和代码块含义待澄清，尚无完整切块方案；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:33:09+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "保全含歧义首答，准备只补切块方案与数字语义的反馈，不臆测判错，不提前跑目标。 发送前未采时，后续学生澄清混在此区间，无法拆分净分钟；教师处理不计。学生2指第二行正确，剩余队列误含STOPX；全行切块未覆盖内部断点。",
+          "ended_at": "2026-12-04T12:34:37+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:34:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "执行学生4/6/5与15整块对照，均run0轨迹一致；记录队列只剩STOP及待补跨命令切点。",
+          "ended_at": "2026-12-04T12:34:52+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:34:52+08:00",
+          "ended_at": "2026-12-04T12:36:18+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生反馈不明白训练目的。教师题面未先说明故障，不能作为学生失败证据；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:36:18+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对目标与实际逐字节支架，修订为具体故障下测试设计，先补目的讲解，不机械重复切块；教师处理排除。 学生随后回复继续；上条说明发送前未独立采样，教师与阅读间隔无法准确拆分，不重建净分钟。",
+          "ended_at": "2026-12-04T12:38:18+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:38:18+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备显式故障receive_chunk及完整依赖，严格C11构建与4组已讲/基准自检通过，学生STOP双块目标未运行。",
+          "ended_at": "2026-12-04T12:39:17+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:39:17+08:00",
+          "ended_at": "2026-12-04T12:45:24+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生读代码、选择ST/OP+LF并正确预测两模式与丢失ST；课堂发送/阅读未完全拆分，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:45:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按学生原输入重新严格构建并执行两模式，均run0且输出吻合；留证单元并准备dropping错误接受命令的深化，教师处理排除。",
+          "ended_at": "2026-12-04T12:45:48+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:45:48+08:00",
+          "ended_at": "2026-12-04T12:48:34+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生正确给出12345/STOP+LF+RUN+LF切块和两模式合法命令顺序；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:48:34+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按学生输入实跑两模式均符合；读取既有状态机/消费/调用端实现，收口揭错并准备真实端到端联动，教师处理排除。",
+          "ended_at": "2026-12-04T12:49:34+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:49:34+08:00",
+          "ended_at": "2026-12-04T12:50:58+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生查阅四步联动题，请求已教状态机规则；预测未提交，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T12:50:58+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对实际状态机头及函数，提供全转换表与原函数定义，不给四步联动目标答案；教师处理排除。 发送前未另采样，后续学生读表及独立四步预测混在区间，净分钟未确认，不把查资料视为失败。",
+          "ended_at": "2026-12-04T12:56:18+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:56:18+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备并构建整链，三轨迹四步全部通过；植入旧/新同名提供者链接冲突并单独编译/nm取证，保留失败及日志，准备multiple definition首讲。",
+          "ended_at": "2026-12-04T12:58:03+08:00"
+        },
+        {
+          "started_at": "2026-12-04T12:58:03+08:00",
+          "ended_at": "2026-12-04T13:04:23+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生读重复定义规则并答保留新版/不在头文件中链接；前者正确，后者需区分头声明与链接输入；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:04:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按学生新版选择移除旧.c构建输入，三轨迹整链复验全过、源码哈希一致，记录概念纠正；教师处理排除。",
+          "ended_at": "2026-12-04T13:04:49+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:04:49+08:00",
+          "ended_at": "2026-12-04T13:07:33+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生答双.o仍链接时重复定义不会消失，H2补讲后理解；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:07:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "留存构建诊断单元，核对D26预备同主题扩展并准备最小失败回放首讲；教师处理排除。",
+          "ended_at": "2026-12-04T13:08:00+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:08:00+08:00",
+          "ended_at": "2026-12-04T13:13:15+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生指出RUN+LF但保留对象有歧义，继续用实际删减回放说明保留判据；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:13:15+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对原源码SHA一致，执行删除RUN+LF后两模式，正常拒绝/故障误收STOP，原业务差异保留；记录非全局最短。 前次发送末未再采样，后续学生预测混入此区间，净分钟未知，教师处理排除。学生判断1234新例仍误收正确。",
+          "ended_at": "2026-12-04T13:15:12+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:15:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "批量前缀0..5共12次并采块末状态，均通过；准备症状/机制区分的因果深化，教师处理排除。",
+          "ended_at": "2026-12-04T13:15:41+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:15:41+08:00",
+          "ended_at": "2026-12-04T13:17:50+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生正确选12345并解释超长到换行的丢弃边界，教师收准继续读取/丢弃含义；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:17:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D26原计划/正式验收，发现消费时机队满对照未做；建立17字节12+5相同切块两调度入口，仅构建通过，未运行。",
+          "ended_at": "2026-12-04T13:18:51+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:18:51+08:00",
+          "ended_at": "2026-12-04T13:20:15+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生请求展开A/B安排，尚未交预测；题意澄清不记学生失败，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:20:15+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对实验入口并把两实验按收三RUN/取1/收STOP/取完的顺序展开；尚未实跑目标，教师处理排除。 前次末尾未采时，学生后续预测夹在此区间，净分钟未确认；A RUN/1、B IDLE/0均正确，并请求FIFO释义。",
+          "ended_at": "2026-12-04T13:23:04+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:23:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "严格重建并首次实跑原A/B两安排，逐事件结果均符预期，记录单元并补FIFO术语；教师处理排除。",
+          "ended_at": "2026-12-04T13:23:39+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:23:39+08:00",
+          "ended_at": "2026-12-04T13:25:06+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生阅读FIFO讲解后说继续；不自动收课，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:25:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对Make已教知识，读并判断嵌入式框架工作流不适用本PC任务，准备.PHONY最小例，GNU Make4.4.1四步验证均符预期；教师处理排除。",
+          "ended_at": "2026-12-04T13:26:41+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:26:41+08:00",
+          "ended_at": "2026-12-04T13:29:11+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生正确答不重编/仍执行check，首讲后理解；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:29:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备真实Make编译规则/空白学生目标，验证初建/增量/单模式动作探针通过并建立同名文件夹具；学生三模式目标未写，教师处理排除。",
+          "ended_at": "2026-12-04T13:30:39+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:30:39+08:00",
+          "ended_at": "2026-12-04T13:32:22+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生指出check未讲，教师承认目标名介绍不足；不是学生能力失败，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:32:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "构造并运行hello自定义目标最小例通过，保留原题并补目标命名/命令选择/程序路径区别，教师处理排除。",
+          "ended_at": "2026-12-04T13:32:48+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:32:48+08:00",
+          "ended_at": "2026-12-04T13:35:31+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生提交.PHONY属性/实际目标合并首稿，实际追加教师规则；一次首稿，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:35:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全首稿并解析失败取证，验证原教师前缀SHA后机械原字节移至学生文件，复现同一解析失败；只提示结构不代写完整目标。",
+          "ended_at": "2026-12-04T13:36:26+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:36:26+08:00",
+          "ended_at": "2026-12-04T13:37:37+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生第二稿正确列目标依赖，但把0、1、2作为配方程序名且未保留伪声明；两次提交后进行局部补强，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:37:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全v2，运行实际Make失败及同名文件碰撞跳过测试；教师摘要打印编码失败已转义读取回执核对，原始bytes保留，准备程序名/参数H3局部例。",
+          "ended_at": "2026-12-04T13:38:31+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:38:31+08:00",
+          "ended_at": "2026-12-04T13:39:54+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生请求Make从头重讲，题目暂后移不等于课堂暂停；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:39:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读教学规范并保留两稿，准备一份连贯语法例first/show，真实Make构建执行输出FIRST/HELLO通过，整理前置重讲；教师处理排除。",
+          "ended_at": "2026-12-04T13:42:35+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:42:35+08:00",
+          "ended_at": "2026-12-04T13:47:41+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生阅读重讲后明确索要完整mk，理解检查未作答，不升级独立能力，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:47:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按明确请求保全旧稿并写HA完整参考，碰撞重复/增量/故意失败传播/缺程序重建四项原验收全满足，原始目标哈希未因探针改变；教师处理排除。",
+          "ended_at": "2026-12-04T13:48:23+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:48:23+08:00",
+          "ended_at": "2026-12-04T13:50:28+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生对完整参考复述伪目标/依赖/启动模式，前两项方向正确，命令参数层需收准；净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T13:50:28+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对真实Make与测试main参数契约，解释启动路径+参数与程序选模式，不展开未教argv语法，不重复不必要回归。 上一末尾未采时，学生后续自述明白夹在区间，净分钟未知；不单凭自述升级。",
+          "ended_at": "2026-12-04T13:52:45+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:52:45+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "核对实际main内业务状态判定与最终进程退出码，准备Make只看进程结果的衔接检查；教师处理排除。 上次发送前未独立采时，学生后续回答不会/因检测非0夹在区间，净分钟未知。",
+          "ended_at": "2026-12-04T13:54:58+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:54:58+08:00",
+          "ended_at": "2026-12-04T13:55:38+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "留存业务/进程返回值理解检查，压缩当前记忆并保全原检查点到学习日志，准备综合复盘。"
+        },
+        {
+          "started_at": "2026-12-04T13:55:38+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "综合复盘：同字节两回放最终状态不同能否判断解析器错误，应先核对何种运行条件，待答。 学生仅提出可能分块这一排查方向，待教师补对齐消费条件与命令/入队分层证据；净分钟未知。",
+          "ended_at": "2026-12-04T13:59:16+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:59:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取原A/B实际回执，定位两边STOP均被识别、提交FULL/OK不同，准备分层因果复盘；教师处理排除。",
+          "ended_at": "2026-12-04T13:59:52+08:00"
+        },
+        {
+          "started_at": "2026-12-04T13:59:52+08:00",
+          "ended_at": "2026-12-04T14:03:07+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生自述明白，未新增通过证据；随后询问额定完成情况，不视为收课。"
+        },
+        {
+          "started_at": "2026-12-04T14:03:07+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "按用户状态请求核对原七项计划、通过回执/源码哈希与真实计时，非日终不收课。 状态核对后用户至14:14要求完成G0，发送/无互动间隔未确认，不整段计学习或教师工作。",
+          "ended_at": "2026-12-04T14:14:31+08:00"
+        },
+        {
+          "started_at": "2026-12-04T14:14:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按完成G0指令重核阶段范围/已有证据，建11组统一测试，现10组通过、教师故障诊断28中1失败；保留原测试/错误，未签G0。",
+          "ended_at": "2026-12-04T14:22:38+08:00"
+        },
+        {
+          "started_at": "2026-12-04T14:22:38+08:00",
+          "ended_at": "2026-12-04T14:29:51+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生阅读实际依赖并独立提出EMPTY空分支/else if修法、正确解释两路径；发送/阅读未全拆，净分钟未确认。"
+        },
+        {
+          "started_at": "2026-12-04T14:29:51+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "机械应用学生修法，原28检查和11组全过，42份源冻结新目录后11组再次通过，记录14:31:06 G0 PC初验签署；教师构建/冻结/计划与记录不计学习。",
+          "ended_at": "2026-12-04T14:34:38+08:00"
+        },
+        {
+          "started_at": "2026-12-04T14:34:38+08:00",
+          "category": "unobserved_interval",
+          "effective_minutes": null,
+          "note": "G0结论后至用户明确收课的42分24秒无学习观测，不计已确认有效学习，不擅自判断休息。",
+          "ended_at": "2026-12-04T15:17:02+08:00"
+        }
+      ],
+      "last_time_audit": {
+        "sampled_at": "2026-12-04T15:17:02+08:00",
+        "wall_minutes": 212.5,
+        "recorded_teacher_minutes": 36.8,
+        "student_interval_upper_bound_minutes": 175.8,
+        "net_effective_minutes": null,
+        "unobserved_last_interval_minutes": 42.4,
+        "note": "upper bound is not confirmed learning; do not book 300 minutes"
+      },
+      "content_tasks_status": "covered; G0 PC initial acceptance passed; Make HA reference and delayed checks recorded",
+      "milestones": [
+        {
+          "name": "G0_PC_stage_initial_acceptance",
+          "passed_at": "2026-12-04T14:31:06+08:00",
+          "report": "05-projects/realtime-terminal/g0-pc-acceptance.md",
+          "package": "05-projects/realtime-terminal/pc-core",
+          "delayed_retest": "2026-12-09..2026-12-13 pending",
+          "does_not_complete_300_minutes": true
+        }
+      ],
+      "ended_at": "2026-12-04T15:17:02+08:00"
     }
   ]
 }

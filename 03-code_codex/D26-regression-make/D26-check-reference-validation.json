@@ -1,0 +1,76 @@
+{
+  "executor": "teacher reference requested explicitly by student",
+  "scope": "full original check acceptance: collision, repeat/incremental, stop on failure, dependency rebuild",
+  "source": ".PHONY: check\n\ncheck: $(TEST_EXE)\n\t\"$(TEST_EXE)\" 0\n\t\"$(TEST_EXE)\" 1\n\t\"$(TEST_EXE)\" 2\n",
+  "source_sha256": "d05ce07fd53c573a360d55cc5cb010b2907291bc9ff0f0d215be4625e51e348b",
+  "original_preserved_sha256": "7fdbfaa227ce1773258b4b38b915728385ee4ffd9e87c4d602b9a092a5d1e44c",
+  "source_unchanged_by_failure_probe": true,
+  "steps": [
+    {
+      "label": "same-name check file present, first run",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check.mk",
+        "check"
+      ],
+      "exit": 0,
+      "stdout": "\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 0\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 1\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 2\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "pass_marker_count": 3,
+      "passed": true
+    },
+    {
+      "label": "same-name file present, repeated run with unchanged sources",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check.mk",
+        "check"
+      ],
+      "exit": 0,
+      "stdout": "\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 0\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 1\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 2\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "pass_marker_count": 3,
+      "passed": true
+    },
+    {
+      "label": "intentional invalid second mode: stop before third mode",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check-failure-probe.mk",
+        "check"
+      ],
+      "exit": 2,
+      "stdout": "\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 0\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\" 99\n",
+      "stderr": "mingw32-make: *** [D26-check-failure-probe.mk:5: check] Error 2\n",
+      "pass_marker_count": 1,
+      "passed": true
+    },
+    {
+      "label": "missing executable: dependency builds it before all three tests",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check.mk",
+        "check",
+        "TEST_EXE=D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression-rebuild-probe.exe"
+      ],
+      "exit": 0,
+      "stdout": "D:/embedded/mingw64/bin/gcc.exe -I D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D26-end-to-end-test.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D24-line-feed.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D24-submit-counted.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-command-pipeline/submit-command.c D:/Apostgraduate/opencode/embed-study/03-code_codex/shared-command/d12-command-kind.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D21-queue-device/D19-ring-queue.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D21-queue-device/D20-device-step.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/D25-collect-checked.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/D26-collect-and-print.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-statistics/sample-stats.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/stats-equal.c -o \"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression-rebuild-probe.exe\"\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression-rebuild-probe.exe\" 0\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression-rebuild-probe.exe\" 1\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n\"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression-rebuild-probe.exe\" 2\nOK valid=2 invalid=1 sum=60 average=30.0\nBAD_ARGUMENT\nINACTIVE\nNO_DATA valid=0 invalid=0\nD26_END_TO_END=PASS steps=4\n",
+      "stderr": "",
+      "pass_marker_count": 3,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

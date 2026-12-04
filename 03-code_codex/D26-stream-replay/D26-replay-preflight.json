@@ -1,0 +1,83 @@
+{
+  "executor": "teacher",
+  "scope": "restored framing regression and fixed-consumption replay preflight",
+  "steps": [
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+        "03-code_codex\\D26-stream-replay\\D24-test-line-feed.c",
+        "-o",
+        "03-code_codex\\D26-stream-replay\\D26-restored-line.exe"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "03-code_codex\\D26-stream-replay\\D26-replay-driver.c",
+        "03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+        "03-code_codex\\D26-stream-replay\\D24-submit-counted.c",
+        "03-code_codex\\D22-command-pipeline\\submit-command.c",
+        "03-code_codex\\shared-command\\d12-command-kind.c",
+        "03-code_codex\\D21-queue-device\\D19-ring-queue.c",
+        "-o",
+        "03-code_codex\\D26-stream-replay\\D26-replay.exe"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-restored-line.exe"
+      ],
+      "exit": 3221226505,
+      "stdout": "",
+      "stderr": "Assertion failed: actual == expected, file 03-code_codex\\D26-stream-replay\\D24-test-line-feed.c, line 108\n"
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-replay.exe",
+        "RUN\nSTOP\n",
+        "9",
+        "9"
+      ],
+      "exit": 0,
+      "stdout": "at=4 ready=RUN submit=0\nat=9 ready=STOP submit=0\nat=9 pop_result=0 event=1\nfinal count=1 full=0 rejected=0 parser_length=0 dropping=0\nremaining: 2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "03-code_codex\\D26-stream-replay\\D26-replay.exe",
+        "RUN\nSTOP\n",
+        "9",
+        "4",
+        "5"
+      ],
+      "exit": 0,
+      "stdout": "at=4 ready=RUN submit=0\nat=9 ready=STOP submit=0\nat=9 pop_result=0 event=1\nfinal count=1 full=0 rejected=0 parser_length=0 dropping=0\nremaining: 2\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "03-code_codex\\D26-stream-replay\\D26-replay-driver.c": "a6b220c83876a538d56481c5d2822a504a1b7868bcae59e23cb6641860e8a3e9",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c": "063336fc4a0913168d1d9ef5c0e3d29e7f46184d63aece28f58cfc83106fd731",
+    "03-code_codex\\D26-stream-replay\\D24-submit-counted.c": "91c5f8b6ab2b32bec2d8d307b20d7f2ce6e4f9d53099728c708960e2d5ae03ac",
+    "03-code_codex\\D22-command-pipeline\\submit-command.c": "ae5d766e5b5451c4c1323d67c8de35e05f05d00c39c28470bfdf81f31b8553f4",
+    "03-code_codex\\shared-command\\d12-command-kind.c": "7c42c19ca220c9dd1831f01f3e3ee3b25027b96cfbe68f14b5086fccb619c780",
+    "03-code_codex\\D21-queue-device\\D19-ring-queue.c": "241f73760ef3f959fb0a9809e9665a0193d302b1471e61259af208d8d5d2bd3b"
+  }
+}

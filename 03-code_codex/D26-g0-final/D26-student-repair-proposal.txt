@@ -1,0 +1,2 @@
+学生原话：result!= full之前加if(result == empty){}，给result!= FULL前面加else。为空跳过后面的else if判定、不影响return、不改state；非空进入else if。
+教师机械落实为QUEUE_EMPTY及else if的C拼写，保持学生控制结构，未改为另一种实现。此为H0诊断与修法，非学生亲手运行测试/独立编写整个教师支架。

@@ -1,0 +1,14 @@
+{
+  "executor": "teacher",
+  "scope": "custom target name hello demonstration; not student check implementation",
+  "command": [
+    "D:/embedded/mingw64/bin/mingw32-make.exe",
+    "hello"
+  ],
+  "cwd": "03-code_codex\\D26-regression-make\\named-target-demo",
+  "makefile": "hello:\n\t@echo HELLO\n",
+  "exit": 0,
+  "stdout": "HELLO\n",
+  "stderr": "",
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "executor": "teacher",
+  "scope": "same six framing groups with final RUN/STOP-only contract; all original canary/state/output-keep/per-byte/chunk/two-instance checks retained",
+  "reason": "D24 log explicitly records contract change and original generic text-v0 test mismatch",
+  "original_failure": "D26-replay-preflight.json step 3",
+  "original_suite_sha256": "a1dc2735a944ba5b39bf85aa0a78d8b7ac781e460aae3aea82e8bc1b56e8ba3e",
+  "adapted_suite_sha256": "1302e69f62b501c2c113a9039289aec729a8428e087e99dfbc9f9add3d6faec2",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "03-code_codex\\D26-stream-replay\\D24-line-feed.c",
+    "03-code_codex\\D26-stream-replay\\D26-test-run-stop.c",
+    "-o",
+    "03-code_codex\\D26-stream-replay\\D26-test-run-stop.exe"
+  ],
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "D26_LINE_FEED_CHECKS=PASS RUN_STOP_only groups=6\n",
+  "stderr": ""
+}

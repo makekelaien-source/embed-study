@@ -1,0 +1,62 @@
+{
+  "executor": "teacher",
+  "scope": "independent provider compilation and global definitions",
+  "steps": [
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "03-code_codex/D22-statistics/collect-samples.c",
+        "-o",
+        "03-code_codex\\D26-stream-replay\\D26-old-provider.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/nm.exe",
+        "-g",
+        "--defined-only",
+        "03-code_codex\\D26-stream-replay\\D26-old-provider.o"
+      ],
+      "exit": 0,
+      "stdout": "0000000000000000 T collect_samples\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-c",
+        "03-code_codex/D26-caller-integration/D25-collect-checked.c",
+        "-o",
+        "03-code_codex\\D26-stream-replay\\D26-new-provider.o"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:/embedded/mingw64/bin/nm.exe",
+        "-g",
+        "--defined-only",
+        "03-code_codex\\D26-stream-replay\\D26-new-provider.o"
+      ],
+      "exit": 0,
+      "stdout": "0000000000000000 T collect_samples\n",
+      "stderr": ""
+    }
+  ]
+}

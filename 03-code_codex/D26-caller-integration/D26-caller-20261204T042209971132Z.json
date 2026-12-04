@@ -1,0 +1,137 @@
+{
+  "executor": "teacher",
+  "timestamp": "2026-12-04T04:22:09.668314+00:00",
+  "scope": "student caller integration",
+  "sha256": {
+    "03-code_codex\\D26-caller-integration\\D26-collect-and-print.c": "0b2e353a8a0ef8037e16e7013b54b9c969500b3a95e5637f8671eb6a34eadea2",
+    "03-code_codex\\D26-caller-integration\\D26-teacher-driver.c": "24152cb8b6ae3b5adede4701dc9ef6ea3f36c4d5c4da3c3f4949d7379c00d335",
+    "03-code_codex\\D26-caller-integration\\D25-collect-checked.c": "9bb2bb0e9306e694010d959f9d801be44c008ec9c05f7b30b66ac149a8f44007",
+    "03-code_codex\\D26-caller-integration\\stats-equal.c": "8997b85c5403512b749d2452945f1cef6fe061b60a23de733488d778bb180115",
+    "03-code_codex\\D22-statistics\\sample-stats.c": "9ac5b972a80302ba308120a95921c6eede6d2917e14ca7a5be4f72d92c859ad2",
+    "03-code_codex\\D26-caller-integration\\D26-caller.h": "221d246fce6aafdc4b8115b9a705a145bafc13bd5e19353aef67d22ef12ff5cd",
+    "03-code_codex\\D26-caller-integration\\D25-collect-checked.h": "d0c7492dff1399517456b767a4080750ccf5b5e91684065d1858189c256ab4e6",
+    "03-code_codex\\D26-caller-integration\\stats-equal.h": "bb3a1a9816d7af89a7de6c62bca594c6359c8b88fc70511b467249faf0ce2f0b",
+    "03-code_codex\\D26-caller-integration\\D26-teacher-check.py": "89fbcd377b1d7374bd8e20bc4e7126592ec17362d7928b0b7447769c7b3c53dd",
+    "03-code_codex\\D22-statistics\\sample-stats.h": "a8a9a9a605268093389c86c724da90dfabdbbc2c581d589774956d9a7d52bdd0",
+    "03-code_codex\\D21-queue-device\\D20-device-state.h": "be6f2143fb170ca9d9cca7c6d36c77b678e4d4d569cc5121d2d5de0d2b8aecee"
+  },
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-caller-integration\\D26-collect-and-print.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-caller-integration\\D26-teacher-driver.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-caller-integration\\D25-collect-checked.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D26-caller-integration\\stats-equal.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D22-statistics\\sample-stats.c",
+    "-o",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\d26-caller-1mq2lj1y\\caller.exe"
+  ],
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "cases": [
+    {
+      "case": 0,
+      "exit": 0,
+      "stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "OK valid=2 invalid=1 sum=60 average=30.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 1,
+      "exit": 0,
+      "stdout": "NO_DATA valid=0 invalid=0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "NO_DATA valid=0 invalid=0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 2,
+      "exit": 0,
+      "stdout": "NO_DATA valid=0 invalid=2\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "NO_DATA valid=0 invalid=2\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 3,
+      "exit": 0,
+      "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 4,
+      "exit": 0,
+      "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 5,
+      "exit": 0,
+      "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 6,
+      "exit": 0,
+      "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 7,
+      "exit": 0,
+      "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 8,
+      "exit": 0,
+      "stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "BAD_ARGUMENT\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 9,
+      "exit": 0,
+      "stdout": "OK valid=1 invalid=0 sum=0 average=0.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "OK valid=1 invalid=0 sum=0 average=0.0\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 10,
+      "exit": 0,
+      "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    },
+    {
+      "case": 11,
+      "exit": 0,
+      "stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "stderr": "",
+      "expected_stdout": "INACTIVE\nOK valid=2 invalid=1 sum=60 average=30.0\n",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

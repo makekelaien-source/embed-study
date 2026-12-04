@@ -1,0 +1,40 @@
+{
+  "executor": "teacher",
+  "scope": "preserve student v2, diagnose full command and missing phony under original collision requirement",
+  "student_sha256": "7fdbfaa227ce1773258b4b38b915728385ee4ffd9e87c4d602b9a092a5d1e44c",
+  "student_unchanged": true,
+  "steps": [
+    {
+      "label": "original student v2",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check.mk",
+        "check"
+      ],
+      "exit": 2,
+      "stdout": "D:/embedded/mingw64/bin/gcc.exe -I D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-statistics -std=c11 -Wall -Wextra -Werror -pedantic D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D26-end-to-end-test.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D24-line-feed.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-stream-replay/D24-submit-counted.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-command-pipeline/submit-command.c D:/Apostgraduate/opencode/embed-study/03-code_codex/shared-command/d12-command-kind.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D21-queue-device/D19-ring-queue.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D21-queue-device/D20-device-step.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/D25-collect-checked.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/D26-collect-and-print.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D22-statistics/sample-stats.c D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-caller-integration/stats-equal.c -o \"D:/Apostgraduate/opencode/embed-study/03-code_codex/D26-regression-make/D26-regression.exe\"\r\n0、1、2\r\n",
+      "stderr": "process_begin: CreateProcess(NULL, 0、1、2, ...) failed.\r\nmake (e=2): ϵͳ�Ҳ���ָ�����ļ���\r\nmingw32-make: *** [D26-check.mk:2: check] Error 2\r\n",
+      "stdout_b64": "RDovZW1iZWRkZWQvbWluZ3c2NC9iaW4vZ2NjLmV4ZSAtSSBEOi9BcG9zdGdyYWR1YXRlL29wZW5jb2RlL2VtYmVkLXN0dWR5LzAzLWNvZGVfY29kZXgvRDIyLXN0YXRpc3RpY3MgLXN0ZD1jMTEgLVdhbGwgLVdleHRyYSAtV2Vycm9yIC1wZWRhbnRpYyBEOi9BcG9zdGdyYWR1YXRlL29wZW5jb2RlL2VtYmVkLXN0dWR5LzAzLWNvZGVfY29kZXgvRDI2LXN0cmVhbS1yZXBsYXkvRDI2LWVuZC10by1lbmQtdGVzdC5jIEQ6L0Fwb3N0Z3JhZHVhdGUvb3BlbmNvZGUvZW1iZWQtc3R1ZHkvMDMtY29kZV9jb2RleC9EMjYtc3RyZWFtLXJlcGxheS9EMjQtbGluZS1mZWVkLmMgRDovQXBvc3RncmFkdWF0ZS9vcGVuY29kZS9lbWJlZC1zdHVkeS8wMy1jb2RlX2NvZGV4L0QyNi1zdHJlYW0tcmVwbGF5L0QyNC1zdWJtaXQtY291bnRlZC5jIEQ6L0Fwb3N0Z3JhZHVhdGUvb3BlbmNvZGUvZW1iZWQtc3R1ZHkvMDMtY29kZV9jb2RleC9EMjItY29tbWFuZC1waXBlbGluZS9zdWJtaXQtY29tbWFuZC5jIEQ6L0Fwb3N0Z3JhZHVhdGUvb3BlbmNvZGUvZW1iZWQtc3R1ZHkvMDMtY29kZV9jb2RleC9zaGFyZWQtY29tbWFuZC9kMTItY29tbWFuZC1raW5kLmMgRDovQXBvc3RncmFkdWF0ZS9vcGVuY29kZS9lbWJlZC1zdHVkeS8wMy1jb2RlX2NvZGV4L0QyMS1xdWV1ZS1kZXZpY2UvRDE5LXJpbmctcXVldWUuYyBEOi9BcG9zdGdyYWR1YXRlL29wZW5jb2RlL2VtYmVkLXN0dWR5LzAzLWNvZGVfY29kZXgvRDIxLXF1ZXVlLWRldmljZS9EMjAtZGV2aWNlLXN0ZXAuYyBEOi9BcG9zdGdyYWR1YXRlL29wZW5jb2RlL2VtYmVkLXN0dWR5LzAzLWNvZGVfY29kZXgvRDI2LWNhbGxlci1pbnRlZ3JhdGlvbi9EMjUtY29sbGVjdC1jaGVja2VkLmMgRDovQXBvc3RncmFkdWF0ZS9vcGVuY29kZS9lbWJlZC1zdHVkeS8wMy1jb2RlX2NvZGV4L0QyNi1jYWxsZXItaW50ZWdyYXRpb24vRDI2LWNvbGxlY3QtYW5kLXByaW50LmMgRDovQXBvc3RncmFkdWF0ZS9vcGVuY29kZS9lbWJlZC1zdHVkeS8wMy1jb2RlX2NvZGV4L0QyMi1zdGF0aXN0aWNzL3NhbXBsZS1zdGF0cy5jIEQ6L0Fwb3N0Z3JhZHVhdGUvb3BlbmNvZGUvZW1iZWQtc3R1ZHkvMDMtY29kZV9jb2RleC9EMjYtY2FsbGVyLWludGVncmF0aW9uL3N0YXRzLWVxdWFsLmMgLW8gIkQ6L0Fwb3N0Z3JhZHVhdGUvb3BlbmNvZGUvZW1iZWQtc3R1ZHkvMDMtY29kZV9jb2RleC9EMjYtcmVncmVzc2lvbi1tYWtlL0QyNi1yZWdyZXNzaW9uLmV4ZSINCjDjgIEx44CBMg0K",
+      "stderr_b64": "cHJvY2Vzc19iZWdpbjogQ3JlYXRlUHJvY2VzcyhOVUxMLCAw44CBMeOAgTIsIC4uLikgZmFpbGVkLg0KbWFrZSAoZT0yKTogz7XNs9XSsru1vda4tqi1xM7EvP6how0KbWluZ3czMi1tYWtlOiAqKiogW0QyNi1jaGVjay5tazoyOiBjaGVja10gRXJyb3IgMg0K"
+    },
+    {
+      "label": "same-name collision fixture newer than binary",
+      "command": [
+        "D:/embedded/mingw64/bin/mingw32-make.exe",
+        "-f",
+        "D26-build.mk",
+        "-f",
+        "D26-check.mk",
+        "check"
+      ],
+      "exit": 0,
+      "stdout": "mingw32-make: 'check' is up to date.\r\n",
+      "stderr": "",
+      "stdout_b64": "bWluZ3czMi1tYWtlOiAnY2hlY2snIGlzIHVwIHRvIGRhdGUuDQo=",
+      "stderr_b64": ""
+    }
+  ]
+}
