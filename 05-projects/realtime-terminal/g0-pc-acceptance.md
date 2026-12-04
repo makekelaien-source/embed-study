@@ -10,7 +10,7 @@
 
 ## 当场功能证据
 
-当前统一脚本03-code_codex/D26-g0-final/D26-g0-functional-audit.py。严格C11及-Wall/-Wextra/-Werror/-pedantic，测试显式启用断言，实际42份源/头/脚本哈希冻结且运行前后不变。
+当前统一脚本为[冻结包验收入口](pc-core/03-code_codex/D26-g0-final/D26-g0-functional-audit.py)；原日课路径已收入D26学习册，执行复验使用持续项目副本。严格C11及-Wall/-Wextra/-Werror/-pedantic，测试显式启用断言，实际42份源/头/脚本哈希冻结且运行前后不变。
 
 | 子项 | 状态与证据层级 |
 |---|---|
