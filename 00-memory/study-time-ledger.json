@@ -6242,6 +6242,489 @@
         }
       ],
       "ended_at": "2026-12-04T15:17:02+08:00"
+    },
+    {
+      "session_id": "2026-12-05-d27-stm32-bringup",
+      "date": "2026-12-05",
+      "lesson": "D27",
+      "started_at": "2026-12-05T20:47:40+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-05T20:47:40+08:00",
+          "ended_at": "2026-12-05T20:48:19+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取接续规则、计划、D26证据和冻结源码；教师处理排除。初次误读不存在的D20-device-step.h，已按实际include读取D20-device-state.h；未运行功能测试。"
+        },
+        {
+          "started_at": "2026-12-05T20:48:19+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生答：因为q.count=0，进if跳过elif返回result了。分支走向正确；未单独解释残留值的有效性。阅读/发送未全拆，净分钟未知。",
+          "ended_at": "2026-12-05T20:50:44+08:00"
+        },
+        {
+          "started_at": "2026-12-05T20:50:44+08:00",
+          "ended_at": "2026-12-05T20:50:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对实际分支并记录反馈；补充空返回不写out的契约。"
+        },
+        {
+          "started_at": "2026-12-05T20:50:54+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "学生正确答QUEUE_OK，误把局部event=START视为入队，未跟踪queue_pop通过指针覆盖event，误判最终RUN；净时长未确认。",
+          "ended_at": "2026-12-05T20:53:56+08:00"
+        },
+        {
+          "started_at": "2026-12-05T20:53:56+08:00",
+          "ended_at": "2026-12-05T20:54:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原函数并留存错误原话，准备指针输出写回带读；未执行功能测试。"
+        },
+        {
+          "started_at": "2026-12-05T20:54:12+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "教师H2带读START初值被出队STOP覆盖，最终IDLE；未取得补讲后学生理解证据。接续板/探针/线材/IDE现状盘点。 用户自述大意了，未给补讲后新作答；报告所有配件到货、项目完成且一小时测验中。",
+          "ended_at": "2026-12-05T20:55:44+08:00"
+        },
+        {
+          "started_at": "2026-12-05T20:55:44+08:00",
+          "ended_at": "2026-12-05T20:55:57+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对本地接续资料并保存用户新事实，未操作正在测试的设备。"
+        },
+        {
+          "started_at": "2026-12-05T20:55:57+08:00",
+          "category": "mixed_unconfirmed",
+          "effective_minutes": null,
+          "note": "待确认一小时测验性质与当前项目范围；不将硬件自动运行等待直接算学习。",
+          "ended_at": "2026-12-05T20:57:13+08:00"
+        },
+        {
+          "started_at": "2026-12-05T20:57:13+08:00",
+          "ended_at": "2026-12-05T20:57:27+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对ST启动模板，修订分工与备课"
+        },
+        {
+          "started_at": "2026-12-05T20:57:27+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生正确预测复位恢复3、main加一、进入循环为4；误称Flash重新启动、程序随后在SRAM内跑。",
+          "ended_at": "2026-12-05T21:02:08+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:02:08+08:00",
+          "ended_at": "2026-12-05T21:02:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录首答并准备取指与数据访问对照"
+        },
+        {
+          "started_at": "2026-12-05T21:02:17+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "补讲CPU从Flash取指并在SRAM读写count；断点手改变量后复位的原因检查待答。 学生答“4啊，还是3来自SRAM”，主动要求澄清两种存储器。",
+          "ended_at": "2026-12-05T21:03:59+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:03:59+08:00",
+          "ended_at": "2026-12-05T21:04:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "按时间点建立Flash初值和SRAM当前值对照"
+        },
+        {
+          "started_at": "2026-12-05T21:04:08+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "补讲指令位置、初值来源与当前读数；写入方向理解待答。 补讲后正确指认SRAM当前值。",
+          "ended_at": "2026-12-05T21:06:50+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:06:50+08:00",
+          "ended_at": "2026-12-05T21:06:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "归档单元证据并准备构建与烧录的入口"
+        },
+        {
+          "started_at": "2026-12-05T21:06:59+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生正确判断执行旧固件，main入口值误答4；提出Flash是否存.exe。",
+          "ended_at": "2026-12-05T21:10:03+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:10:03+08:00",
+          "ended_at": "2026-12-05T21:10:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "登记作答，准备ELF与板内字节对照"
+        },
+        {
+          "started_at": "2026-12-05T21:10:11+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生正确预判电脑文件重命名后板仍可运行并解释已烧录固件继续使用。",
+          "ended_at": "2026-12-05T21:12:04+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:12:04+08:00",
+          "ended_at": "2026-12-05T21:12:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对GNU ld地址语义，准备简化map示例"
+        },
+        {
+          "started_at": "2026-12-05T21:12:14+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生按Flash、SRAM顺序答3、4，map即时读数正确。",
+          "ended_at": "2026-12-05T21:13:27+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:13:27+08:00",
+          "ended_at": "2026-12-05T21:13:34+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备.data复制和.bss清零对照"
+        },
+        {
+          "started_at": "2026-12-05T21:13:34+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "正确给出1024总量且Flash无需零表；未给净增960，误以为Flash写C声明。",
+          "ended_at": "2026-12-05T21:17:34+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:17:34+08:00",
+          "ended_at": "2026-12-05T21:17:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录原答并准备容量诊断"
+        },
+        {
+          "started_at": "2026-12-05T21:17:42+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生答放不下，列1024-800-64，容量表达式正确。",
+          "ended_at": "2026-12-05T21:18:54+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:18:54+08:00",
+          "ended_at": "2026-12-05T21:19:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存作答并准备unsigned char回顾"
+        },
+        {
+          "started_at": "2026-12-05T21:19:03+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "答能，正确识别250为值；“300能存300个250”混淆下标与数量。",
+          "ended_at": "2026-12-05T21:21:32+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:21:32+08:00",
+          "ended_at": "2026-12-05T21:21:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备声明与单元素写入对照"
+        },
+        {
+          "started_at": "2026-12-05T21:21:40+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "相邻字节预测0、250正确。学生追问250的二进制写法。",
+          "ended_at": "2026-12-05T21:23:16+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:23:16+08:00",
+          "ended_at": "2026-12-05T21:23:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对250的二进制、十六进制和位权和"
+        },
+        {
+          "started_at": "2026-12-05T21:23:23+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "讲解位权与源码字面量，C11的0xFA与C23的0b11111010。",
+          "ended_at": "2026-12-05T21:25:09+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:25:09+08:00",
+          "ended_at": "2026-12-05T21:25:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师PC GCC -g -O0、GDB断点和两次next实测3、4、8"
+        },
+        {
+          "started_at": "2026-12-05T21:25:25+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "学生正确选择断点B以观察加法后、乘法前。",
+          "ended_at": "2026-12-05T21:26:46+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:26:46+08:00",
+          "ended_at": "2026-12-05T21:26:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师PC验证GDB watch count，3到3无报告，随后3→4、4→8"
+        },
+        {
+          "started_at": "2026-12-05T21:26:54+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "学生答A 2 3，本次观察点变式正确。",
+          "ended_at": "2026-12-05T21:28:12+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:28:12+08:00",
+          "ended_at": "2026-12-05T21:28:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对ST GPIO文档并保存调试单元"
+        },
+        {
+          "started_at": "2026-12-05T21:28:23+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生正确指出电势差、低电平点亮与3.3V至GPIO电流方向。追问限流、大电阻和LED极性。",
+          "ended_at": "2026-12-05T21:36:10+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:36:10+08:00",
+          "ended_at": "2026-12-05T21:36:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备固定拓扑推挽高低电平与限流估算"
+        },
+        {
+          "started_at": "2026-12-05T21:36:24+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生追问“大电阻使到达LED的电流为低电平”，电流大小与节点电压仍混淆。",
+          "ended_at": "2026-12-05T21:38:23+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:38:23+08:00",
+          "ended_at": "2026-12-05T21:38:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "固定支路端点换讲法"
+        },
+        {
+          "started_at": "2026-12-05T21:38:33+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生追问极大电阻下A若接近0V是否仍需低输出。",
+          "ended_at": "2026-12-05T21:40:01+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:40:01+08:00",
+          "ended_at": "2026-12-05T21:40:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "区分A点假设与切换GPIO后重新决定的节点电压"
+        },
+        {
+          "started_at": "2026-12-05T21:40:09+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生追问R与A的连线新增接地后是否高亮。",
+          "ended_at": "2026-12-05T21:41:49+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:41:49+08:00",
+          "ended_at": "2026-12-05T21:41:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对新增接地及高有效串联接线两种拓扑"
+        },
+        {
+          "started_at": "2026-12-05T21:41:56+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生表示明白并要求继续，未新增实物接线或独立复测。",
+          "ended_at": "2026-12-05T21:42:46+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:42:46+08:00",
+          "ended_at": "2026-12-05T21:42:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "运行PC镜像示例确认0xA5→0xAD"
+        },
+        {
+          "started_at": "2026-12-05T21:42:56+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生答“0 关了”，正确判断整字覆盖使第7位清零。",
+          "ended_at": "2026-12-05T21:48:23+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:48:23+08:00",
+          "ended_at": "2026-12-05T21:48:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备掩码取反与按位与清位示例"
+        },
+        {
+          "started_at": "2026-12-05T21:48:31+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生答00001000，漏~后的按位与诊断正确。",
+          "ended_at": "2026-12-05T21:49:26+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:49:26+08:00",
+          "ended_at": "2026-12-05T21:49:35+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对ST F4 HAL的BSRR置位和清位实际写法"
+        },
+        {
+          "started_at": "2026-12-05T21:49:35+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生答23，正确。",
+          "ended_at": "2026-12-05T21:51:23+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:51:23+08:00",
+          "ended_at": "2026-12-05T21:51:35+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "创建空白函数文件和32例教师驱动"
+        },
+        {
+          "started_at": "2026-12-05T21:51:35+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生写入草稿并追问旧状态；学生净时长未知。",
+          "ended_at": "2026-12-05T21:59:35+08:00"
+        },
+        {
+          "started_at": "2026-12-05T21:59:35+08:00",
+          "ended_at": "2026-12-05T22:00:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保留草稿与严格构建诊断，补旧ODR前后状态测试，固定查表替身复核两个驱动"
+        },
+        {
+          "started_at": "2026-12-05T22:00:00+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生提交完整v1，严格构建/命令与状态待教师验证。",
+          "ended_at": "2026-12-05T22:04:45+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:04:45+08:00",
+          "ended_at": "2026-12-05T22:05:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "备份v1，严格编译与单独诊断执行原两驱动、32输入全扫描"
+        },
+        {
+          "started_at": "2026-12-05T22:05:02+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生追问level=0置低与BSRR位写0保持的区别。",
+          "ended_at": "2026-12-05T22:06:04+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:06:04+08:00",
+          "ended_at": "2026-12-05T22:06:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录接口歧义，准备同一次调用的对应关系"
+        },
+        {
+          "started_at": "2026-12-05T22:06:04+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生提交v2，删除掩码与level的错误运算，采用高半区位号，保留赋值条件并漏分号。",
+          "ended_at": "2026-12-05T22:07:29+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:07:29+08:00",
+          "ended_at": "2026-12-05T22:07:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存v2，两个原验收驱动按严格C11分别构建"
+        },
+        {
+          "started_at": "2026-12-05T22:07:41+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生自行修订赋值条件和分号，提交v3并追问position值。",
+          "ended_at": "2026-12-05T22:10:12+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:10:12+08:00",
+          "ended_at": "2026-12-05T22:10:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "D27 BSRR v3：学生经反馈自行修订，教师严格C11代测32组命令及4项模拟ODR状态全部通过，0x0088→0x0008→0x0088。pin7返回值即时解释由教师讲解，独立迁移待12月10–14日变式。"
+        },
+        {
+          "started_at": "2026-12-05T22:10:25+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生追问先前二进制1000 0000与1u的关系。",
+          "ended_at": "2026-12-05T22:11:39+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:11:39+08:00",
+          "ended_at": "2026-12-05T22:11:47+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "整理同一数值的写法与移位前后对照"
+        },
+        {
+          "started_at": "2026-12-05T22:11:47+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "补讲u表示无符号，左移改变数值，进制写法不改变数值。",
+          "ended_at": "2026-12-05T22:12:32+08:00"
+        },
+        {
+          "started_at": "2026-12-05T22:12:32+08:00",
+          "ended_at": "2026-12-05T22:12:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师用PC实跑v3，在return position暂停，以GDB三种格式读取同一值"
+        },
+        {
+          "started_at": "2026-12-05T22:12:40+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "源码常量写法、整数运算与GDB显示格式区分。",
+          "ended_at": "2026-12-05T22:13:37+08:00"
+        }
+      ],
+      "content_tasks_status": "PC核心通过；实板构建下载断点、GPIO实测与学生独立故障定位待验。",
+      "ended_at": "2026-12-05T22:13:37+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-05T22:13:37+08:00",
+        "wall_minutes": 85.95,
+        "recorded_teacher_minutes": 6.2,
+        "student_interval_upper_bound_minutes": 79.75,
+        "net_effective_minutes": null
+      }
     }
   ]
 }

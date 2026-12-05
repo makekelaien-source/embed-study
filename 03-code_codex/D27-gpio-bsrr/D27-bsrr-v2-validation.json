@@ -1,0 +1,10 @@
+{
+  "D27-bsrr-test.c": {
+    "exit": 1,
+    "diagnostics": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c: In function 'bsrr_command':\nD:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c:7:15: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]\n    7 |     }else if (level = 0)\n      |               ^~~~~\nD:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c:9:32: error: expected ';' before '}' token\n    9 |         position = 1u<<(pin+16)\n      |                                ^\n      |                                ;\n   10 |     }\n      |     ~                           \ncc1.exe: all warnings being treated as errors\n"
+  },
+  "D27-bsrr-state-test.c": {
+    "exit": 1,
+    "diagnostics": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c: In function 'bsrr_command':\nD:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c:7:15: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]\n    7 |     }else if (level = 0)\n      |               ^~~~~\nD:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D27-gpio-bsrr\\D27-bsrr-command-v2.c:9:32: error: expected ';' before '}' token\n    9 |         position = 1u<<(pin+16)\n      |                                ^\n      |                                ;\n   10 |     }\n      |     ~                           \ncc1.exe: all warnings being treated as errors\n"
+  }
+}

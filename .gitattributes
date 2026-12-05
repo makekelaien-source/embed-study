@@ -853,3 +853,17 @@
 /05-projects/realtime-terminal/pc-core/manifest.json -text
 /02-logs/D26-2026-12-04.md -text
 /02-logs/weekly/L06-summary.md -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-command-v1.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-command-v2.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-command-v3.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-command.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-state-test.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-test.c -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-v1-validation.json -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-v2-validation.json -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-v3-validation.json -text
+/03-code_codex/D27-gpio-bsrr/D27-bsrr-wip-check.json -text
+/04-notes/D27-stm32-bringup.md -text
+/04-notes/D27-preflight/D27-register-image-demo.c -text
+/04-notes/D27-preflight/D27-preflight.json -text
+/02-logs/D27-2026-12-05.md -text
