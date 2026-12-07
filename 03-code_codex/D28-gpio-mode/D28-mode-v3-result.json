@@ -1,0 +1,8 @@
+{
+  "strict_build_exit": 0,
+  "original_run_exit": 1,
+  "original_stderr": "FIXED_FAIL i=0 old=00000000 pin=3 mode=1 got=00000000 want=00000040\n",
+  "diagnostic_exit": 0,
+  "diagnostic_stdout": "old0: 0\nold255: 127\n",
+  "full_550_case_result": "not passed; stopped at first case"
+}

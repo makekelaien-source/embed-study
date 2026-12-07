@@ -6725,6 +6725,230 @@
         "student_interval_upper_bound_minutes": 79.75,
         "net_effective_minutes": null
       }
+    },
+    {
+      "date": "2026-12-06",
+      "lesson": "D28",
+      "started_at": "2026-12-06T18:12:34+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-06T18:12:34+08:00",
+          "ended_at": "2026-12-06T18:12:47+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "开课读取D27断点、L7周计划、D28教案及教学/计时规则；课前处理排除。"
+        },
+        {
+          "started_at": "2026-12-06T18:12:47+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "D28开场展示L7与300分钟计划，BSRR/ODR及低电平点亮短迁移待答；发送前整理时间随下一采样补扣。 学生询问十六进制与二进制分组关系，并指出二进制更直观；教师展开位图并给出本题答案，故不记H0通过。18:12:47至18:24:15包含超过10分钟未确认间隔，净有效未知。",
+          "ended_at": "2026-12-06T18:28:54+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:28:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "读取desktop-continuity、检索专用MCP和工程入口；尚未启动或控制桌面软件，尚未构建烧录。",
+          "ended_at": "2026-12-06T18:29:46+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:29:46+08:00",
+          "ended_at": "2026-12-06T18:30:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录用户报告测试通过、检索已有工程。检索命中其他ESP32项目，不认作STM32课程工程。未操作桌面软件或烧录。"
+        },
+        {
+          "started_at": "2026-12-06T18:30:02+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "确认当前STM32开发软件与工程入口，待学生反馈。",
+          "ended_at": "2026-12-06T18:33:49+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:33:49+08:00",
+          "ended_at": "2026-12-06T18:34:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户请求检查新接STM32；Windows只读设备清单双查询未见STM32/DFU/板载调试器或USB错误。板型待确认，未刷写、复位或操作GUI。"
+        },
+        {
+          "started_at": "2026-12-06T18:34:16+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "等待新板型号/正面丝印，以确认USB与DFU路径；保持课堂active。",
+          "ended_at": "2026-12-06T18:44:02+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:44:02+08:00",
+          "ended_at": "2026-12-06T18:45:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "安装pyOCD0.46.1，依赖检查、修正CLI/UTF8/read32字节数错误；SWD attach成功读CPUID与DEV_ID，核心Running，无擦写复位。教师操作排除。"
+        },
+        {
+          "started_at": "2026-12-06T18:45:17+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "调试链路已验，接续实际STM32工程构建；学生独立实操未验。",
+          "ended_at": "2026-12-06T18:48:27+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:48:27+08:00",
+          "ended_at": "2026-12-06T18:48:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "恢复正式课，核对教学规范与教案、编译器现况和官方启动源码；工具准备排除。"
+        },
+        {
+          "started_at": "2026-12-06T18:48:55+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "首讲启动代码中.data复制/.bss清零，Flash正常启动条件与main入口观察时刻；短预测待答。",
+          "ended_at": "2026-12-06T18:53:48+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:53:48+08:00",
+          "ended_at": "2026-12-06T18:54:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对链接脚本授课前置及ARM工具现状，课前整理排除。"
+        },
+        {
+          "started_at": "2026-12-06T18:54:03+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "链接脚本首讲、构建时安排地址与启动时初始化对应，容量与真实硬件区别短预测待答。",
+          "ended_at": "2026-12-06T18:58:53+08:00"
+        },
+        {
+          "started_at": "2026-12-06T18:58:53+08:00",
+          "ended_at": "2026-12-06T19:04:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用户授权Arm GNU安装，下载/重试/校验/目录结构纠错与原验收复验；gcc GDB及ARM ELF通过，64KB溢出/128KB漏检实证。全部工具等待与教师处理排除，不计学生学习。"
+        },
+        {
+          "started_at": "2026-12-06T19:04:13+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "Arm工具链就绪，接续学生实际工程构建；未布置新增核心，尚未烧录。",
+          "ended_at": "2026-12-06T19:09:31+08:00"
+        },
+        {
+          "started_at": "2026-12-06T19:09:31+08:00",
+          "ended_at": "2026-12-06T19:10:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "官方启动文件下载、最小工程支架准备，临时副本严格构建与nm布局验证通过；等待排除。"
+        },
+        {
+          "started_at": "2026-12-06T19:10:40+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "学生执行首次STM32 build.cmd，识别ELF/map，结果待反馈。 上次发题后无实际作答/停表证据，区间结束未知，跨日间隔不计入已确认学习；按用户要求12月7日重新开始D28。",
+          "end_time_unknown": true
+        },
+        {
+          "started_at": "2026-12-07T12:15:40+08:00",
+          "ended_at": "2026-12-07T12:16:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "重新核对AGENTS/断点/规则/周计划和工程；原工作区build仍不存在，未执行学生任务或访问板子。"
+        },
+        {
+          "started_at": "2026-12-07T12:16:24+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "按用户要求D28重开，展示L7与300分钟安排，第一问区分电脑构建和已烧录固件；待答。",
+          "ended_at": "2026-12-07T12:18:38+08:00"
+        },
+        {
+          "started_at": "2026-12-07T12:18:38+08:00",
+          "ended_at": "2026-12-07T12:18:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对学生产物与nm/map、保存SHA及能力证据，教师处理排除。"
+        },
+        {
+          "started_at": "2026-12-07T12:18:55+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "读size各列并由学生在真实map定位count行，待反馈。",
+          "ended_at": "2026-12-07T12:24:02+08:00"
+        },
+        {
+          "started_at": "2026-12-07T12:24:02+08:00",
+          "ended_at": "2026-12-07T12:26:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "完整原Flash备份、官方Pack准备/解析核对、下载脚本与只读守卫预检；未烧录，工具等待排除。"
+        },
+        {
+          "started_at": "2026-12-07T12:26:11+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "学生执行flash.cmd，观察输入守卫/擦写/读回验证/FLASH_OK，待反馈。",
+          "ended_at": "2026-12-07T12:30:41+08:00"
+        },
+        {
+          "started_at": "2026-12-07T12:30:41+08:00",
+          "ended_at": "2026-12-07T12:31:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对真实下载回执、准备GDB双终端入口并离线验证源码地址及端口；未启动服务器或设板端断点。"
+        },
+        {
+          "started_at": "2026-12-07T12:31:30+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "学生启动pyOCD GDB server及GDB连接，待反馈。",
+          "ended_at": "2026-12-07T12:40:06+08:00"
+        },
+        {
+          "started_at": "2026-12-07T12:40:06+08:00",
+          "category": "tools",
+          "effective_minutes": null,
+          "note": "实板next/display链5/0→9/0→9/3完成；detach/quit待学生执行，接GPIO输出/HAL。此前区间含未拆分教师反馈，不直接累加净分钟。",
+          "ended_at": "2026-12-07T13:09:27+08:00"
+        },
+        {
+          "started_at": "2026-12-07T13:09:27+08:00",
+          "ended_at": "2026-12-07T13:10:58+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "根据学生要求组织完整架构讲解、核对官方资料并保存讲义；处理等待排除。"
+        },
+        {
+          "started_at": "2026-12-07T13:10:58+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "STM32整体原理讲解，GPIO概念局部补强；模式核心暂缓，后续中断/DMA/RTOS仅作预览，不记独立通过。 后续涉及课堂、项目策划、工具等待及中断，未逐段可靠计时。",
+          "ended_at": "2026-12-07T21:28:48+08:00"
+        }
+      ],
+      "restart_events": [
+        {
+          "requested_date": "2026-12-07",
+          "sampled_at": "2026-12-07T12:15:40+08:00",
+          "note": "用户明确重新开始D28；保留此前记录与工程，不晋升D29，不把旧内容/教师测试重复计通过。",
+          "planned_effective_minutes": 300
+        }
+      ],
+      "active_session_started_at": "2026-12-07T12:15:40+08:00",
+      "ended_at": "2026-12-07T21:28:48+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-07T21:28:48+08:00",
+        "restart_day_wall_minutes": 553.13,
+        "net_effective_minutes": null,
+        "note": "12月6日跨日结束未采样；12月7日重开至停表仅为墙钟。休息、教师工作与学习区间未能完整分离，300分钟为预算。"
+      },
+      "content_tasks_status": "学生实板观察三次按松及严格PC边沿测试完成；板端EXTI/消抖与自动模式尚待验证。"
     }
   ]
 }

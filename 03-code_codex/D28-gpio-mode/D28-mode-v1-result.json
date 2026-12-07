@@ -1,0 +1,14 @@
+{
+  "source": "chat-v1",
+  "strict_build_exit": 1,
+  "strict_stderr": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D28-gpio-mode\\D28-gpio-set-mode-chat-v1.c: In function 'gpio_set_mode':\nD:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D28-gpio-mode\\D28-gpio-set-mode-chat-v1.c:5:14: error: unused variable 'placed' [-Werror=unused-variable]\n    5 |     uint32_t placed = mode << low_bit;\n      |              ^~~~~~\ncc1.exe: all warnings being treated as errors\n",
+  "functional_tests": "not run: strict build failed",
+  "manual_expression_check": {
+    "pin": 3,
+    "low_bit": 6,
+    "mask": 192,
+    "old_moder_input": 255,
+    "expression_~mask_&_low_bit": 6
+  },
+  "invalid_shift_risk": "pin16 calculates a 32-bit shift before validation"
+}

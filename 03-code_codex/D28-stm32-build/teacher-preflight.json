@@ -1,0 +1,18 @@
+{
+  "teacher_only": true,
+  "build_exit": 0,
+  "stdout": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n    552\t      4\t      4\t    560\t    230\tbuild/D28-firmware.elf\nBUILD_OK\n",
+  "stderr": "",
+  "nm": "08000000 R g_pfnVectors\n08000194 T main\n080001b0 T SystemInit\n080001c8 T __libc_init_array\n080001d4 W Reset_Handler\n080001e6 t CopyDataInit\n080001ec t LoopCopyDataInit\n080001fa t FillZerobss\n080001fe t LoopFillZerobss\n08000224 W ADC_IRQHandler\n08000224 W BusFault_Handler\n08000224 W DebugMon_Handler\n08000224 T Default_Handler\n08000224 W DMA1_Stream0_IRQHandler\n08000224 W DMA1_Stream1_IRQHandler\n08000224 W DMA1_Stream2_IRQHandler\n08000224 W DMA1_Stream3_IRQHandler\n08000224 W DMA1_Stream4_IRQHandler\n08000224 W DMA1_Stream5_IRQHandler\n08000224 W DMA1_Stream6_IRQHandler\n08000224 W DMA1_Stream7_IRQHandler\n08000224 W DMA2_Stream0_IRQHandler\n08000224 W DMA2_Stream1_IRQHandler\n08000224 W DMA2_Stream2_IRQHandler\n08000224 W DMA2_Stream3_IRQHandler\n08000224 W DMA2_Stream4_IRQHandler\n08000224 W DMA2_Stream5_IRQHandler\n08000224 W DMA2_Stream6_IRQHandler\n08000224 W DMA2_Stream7_IRQHandler\n08000224 W EXTI0_IRQHandler\n08000224 W EXTI1_IRQHandler\n08000224 W EXTI15_10_IRQHandler\n08000224 W EXTI2_IRQHandler\n08000224 W EXTI3_IRQHandler\n08000224 W EXTI4_IRQHandler\n08000224 W EXTI9_5_IRQHandler\n08000224 W FLASH_IRQHandler\n08000224 W FPU_IRQHandler\n08000224 W HardFault_Handler\n08000224 W I2C1_ER_IRQHandler\n08000224 W I2C1_EV_IRQHandler\n08000224 W I2C2_ER_IRQHandler\n08000224 W I2C2_EV_IRQHandler\n08000224 W I2C3_ER_IRQHandler\n08000224 W I2C3_EV_IRQHandler\n08000224 t Infinite_Loop\n08000224 W MemManage_Handler\n08000224 W NMI_Handler\n08000224 W OTG_FS_IRQHandler\n08000224 W OTG_FS_WKUP_IRQHandler\n08000224 W PendSV_Handler\n08000224 W PVD_IRQHandler\n08000224 W RCC_IRQHandler\n08000224 W RTC_Alarm_IRQHandler\n08000224 W RTC_WKUP_IRQHandler\n08000224 W SDIO_IRQHandler\n08000224 W SPI1_IRQHandler\n08000224 W SPI2_IRQHandler\n08000224 W SPI3_IRQHandler\n08000224 W SPI4_IRQHandler\n08000224 W SVC_Handler\n08000224 W SysTick_Handler\n08000224 W TAMP_STAMP_IRQHandler\n08000224 W TIM1_BRK_TIM9_IRQHandler\n08000224 W TIM1_CC_IRQHandler\n08000224 W TIM1_TRG_COM_TIM11_IRQHandler\n08000224 W TIM1_UP_TIM10_IRQHandler\n08000224 W TIM2_IRQHandler\n08000224 W TIM3_IRQHandler\n08000224 W TIM4_IRQHandler\n08000224 W TIM5_IRQHandler\n08000224 W UsageFault_Handler\n08000224 W USART1_IRQHandler\n08000224 W USART2_IRQHandler\n08000224 W USART6_IRQHandler\n08000224 W WWDG_IRQHandler\n08000228 A _sidata\n20000000 D _sdata\n20000000 D count\n20000004 D _edata\n20000004 B _sbss\n20000004 B faults\n20000008 B _ebss\n20010000 R _estack\n",
+  "preflight_dir": "C:\\Users\\Admin\\AppData\\Local\\Temp\\D28-stm32-build-preflight-d4ltt1if\\project",
+  "input_sha256": {
+    "build.cmd": "a7c7948e463e2373a7b6e53aa0eaac6b59bd1e8d16089203bea5bbca4651ca35",
+    "main.c": "f1cf226e3b7c7a594c5ae53db9328962ae2e434fcec1907cdaed5b96a2e45ec0",
+    "README.md": "dc43e853476e917c5d04552ef0d9ace4bef12f3841a0955f357eb8f4a3091592",
+    "startup_stm32f401xc.s": "12cbbd227340a912d215f5398ff743aa8454b0cffdc947f9de70b6c992baa5a6",
+    "stm32f401cc.ld": "2d0e2eb4019b778d7b1f59f9e0c2a4a96fec2fd5ae303aaf289cb148178404e4",
+    "system_minimal.c": "514272ccabf231e5efc6b36df8988fa45ee67a9215bc31cade628efa530926e9"
+  },
+  "elf_sha256": "c342fc246a8424eef0fd4985eaa15c5875291480862aa4a90b43288ff34945e3",
+  "physical_run": "not tested"
+}

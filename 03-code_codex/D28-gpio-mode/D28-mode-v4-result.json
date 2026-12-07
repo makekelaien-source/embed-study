@@ -1,0 +1,11 @@
+{
+  "version": "chat-v4",
+  "strict_build_exit": 0,
+  "run_exit": 0,
+  "stdout": "GPIO_MODE_CHECKS=PASS cases=550\n",
+  "stderr": "",
+  "arm_compile_exit": 0,
+  "source_sha256": "eb6a7b1148277135c8f12753f9d98f1477e040ef99938a8000c1b4f445c4f6fd",
+  "tests_sha256": "3b5f0c71768259aea406b0d3b98cfd525dce7c1c2895e9b7a776cb6cdfe0ea63",
+  "evidence": "student revision after H3 hints; teacher ran tests; not GPIO hardware validation"
+}

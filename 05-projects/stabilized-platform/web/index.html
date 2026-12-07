@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102c2c">
+  <title>双轴云台实验台 · Motion Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="simulator.js"></script>
+  <script defer src="rig.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+ <symbol id="labicon" viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v5H3zM14 15h7v5h-7z"/></symbol>
+ <symbol id="testsicon" viewBox="0 0 24 24"><path d="M9 3h7v4H9zM8 5H5v16h14V5h-2M8 13l2 2 5-5"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M3 4c4-1 6-1 9 1 3-2 5-2 9-1v15c-3-1-6-1-9 1-3-2-6-2-9-1zM12 5v15"/></symbol>
+ <symbol id="reseticon" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1 6"/></symbol>
+ <symbol id="adjust" viewBox="0 0 24 24"><path d="M3 6h8m5 0h5M3 12h2m5 0h11M3 18h11m5 0h2"/><circle cx="13.5" cy="6" r="2.5"/><circle cx="7.5" cy="12" r="2.5"/><circle cx="16.5" cy="18" r="2.5"/></symbol>
+ <symbol id="wave" viewBox="0 0 24 24"><path d="M2 13h5l3-8 4 15 3-9 2 2h3"/></symbol>
+ <symbol id="pauseicon" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+ <symbol id="playicon" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+ <symbol id="downloadicon" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v5h16v-5"/></symbol>
+ <symbol id="viewicon" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="3"/></symbol>
+ <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+</svg>
+<header class="topbar"><div class="top-inner">
+ <a href="#bench" class="brand" aria-label="Motion Lab 实验台"><span class="brand-mark"><svg><use href="#cube"/></svg></span>Motion<span class="brand-light">Lab</span></a>
+ <nav aria-label="主导航"><a href="#bench" data-tab="bench"><svg><use href="#labicon"/></svg>实验台</a><a href="#cases" data-tab="cases"><svg><use href="#testsicon"/></svg>验收用例</a><a href="#guide" data-tab="guide"><svg><use href="#book"/></svg>实验手册</a></nav>
+ <span class="device"><svg><use href="#chip"/></svg>STM32F401</span>
+</div></header>
+<main>
+ <section id="bench" class="tabpage">
+  <div class="page-title"><div><h1>双轴云台实验台</h1><p>调节俯仰与横滚，观察手动控制和自动稳平的姿态变化。</p></div><div class="actions"><span id="run-state" class="badge"><i></i>仿真运行中</span><button id="reset-all" class="btn"><svg><use href="#reseticon"/></svg>复位实验</button></div></div>
+  <div class="workspace">
+   <article class="card rig-card">
+    <div class="cardhead"><h2><svg><use href="#cube"/></svg>云台视图</h2><div class="view-tools"><span>3D</span><button id="camera-reset" class="iconbtn" title="恢复默认视角" aria-label="恢复默认视角"><svg><use href="#viewicon"/></svg></button></div></div>
+    <div class="viewport"><canvas id="rig-canvas" aria-label="双轴云台三维示意。拖动旋转视角"></canvas><div class="view-mode"><i></i><span id="mode-in-view">双轴手动</span></div><div class="view-foot"><span class="view-note">拖动旋转视角</span><span>俯仰 / 横滚</span></div></div>
+    <div id="metrics" class="metrics"></div>
+   </article>
+   <aside class="card controls"><div class="cardhead"><h2><svg><use href="#adjust"/></svg>控制面板</h2></div>
+    <div class="control-body"><h3>工作模式</h3><div class="mode-buttons" aria-label="工作模式"><button data-mode="single">单轴</button><button data-mode="dual">双轴手动</button><button data-mode="auto">自动稳平</button></div>
+     <div class="slider-section"><h3>旋钮目标</h3><div id="knobs"></div></div>
+     <div class="slider-section"><div class="sectionline"><h3>底座扰动</h3><button id="tilt" class="textbtn">右倾 10°</button></div><div id="base"></div></div>
+     <div class="sensor"><label for="imu">IMU 数据更新</label><input id="imu" type="checkbox" role="switch" checked></div>
+     <div id="fault-message" class="fault" hidden><span>传感器超时，输出已锁存。</span><button id="restart" class="textbtn">重新使能</button></div>
+    </div>
+   </aside>
+  </div>
+  <article class="card trend"><div class="cardhead"><h2><svg><use href="#wave"/></svg>托盘姿态曲线</h2><div class="charttools"><span class="legend pitch">俯仰</span><span class="legend roll">横滚</span><button id="pause" class="iconbtn" aria-label="暂停仿真" title="暂停仿真"><svg><use href="#pauseicon"/></svg></button><button id="export" class="iconbtn" aria-label="导出最近的仿真数据 CSV" title="导出最近的仿真数据 CSV"><svg><use href="#downloadicon"/></svg></button></div></div>
+   <div class="plotwrap"><canvas id="plot" aria-label="最近 12 秒的托盘俯仰和横滚角度曲线"></canvas></div>
+   <div class="trend-foot"><span>时间窗口 12 s</span><span id="elapsed">t = 0.0 s</span></div>
+  </article>
+ </section>
+ <section id="cases" class="tabpage" hidden>
+  <div class="page-title"><div><h1>验收用例</h1><p>用独立的仿真实例检查轴向、切换和超时行为；运行结果只适用于网页模型。</p></div><button id="run-tests" class="primary"><svg><use href="#playicon"/></svg>运行全部用例</button></div>
+  <div id="test-summary" class="test-summary" role="status">等待运行</div><article class="card caselist" id="test-list"></article>
+  <a class="doclink" href="../test-vectors.csv" download>下载纸面输入表（CSV） ↗</a>
+ </section>
+ <section id="guide" class="tabpage" hidden>
+  <div class="page-title"><div><h1>实验手册</h1><p>同一套机构，分别观察指令、反馈和外部扰动。</p></div></div>
+  <div class="guidegrid">
+   <article class="card manual"><h2>从一次右倾看懂稳平</h2>
+    <ol><li><strong>从双轴手动开始</strong><p>把两只旋钮调回 0°，点「右倾 10°」。关节指令保持原位，托盘随底座倾斜。</p></li>
+    <li><strong>切换自动稳平</strong><p>控制目标变为水平，舵机沿相反方向补偿。观察托盘横滚角和关节指令的区别。</p></li>
+    <li><strong>模拟反馈中断</strong><p>关闭 IMU 数据更新。自动模式下样本超时会锁存故障。恢复数据后，点击「重新使能」。</p></li></ol>
+    <a href="#bench" class="primary">进入实验台 →</a>
+   </article>
+   <article class="card manual"><h2>角度怎样读</h2><dl><dt>俯仰 / Pitch</dt><dd>托盘前缘上扬为正。</dd><dt>横滚 / Roll</dt><dd>托盘右缘上扬为正。</dd><dt>舵机指令与 IMU</dt><dd>舵机指令表示关节相对机架的目标；IMU 读数来自托盘。数据中断时读数会停在上一帧。</dd><dt>模型边界</dt><dd>小角度教学模型近似叠加底座和关节角，未建模间隙、载荷、振动和真实传感器噪声。仿真假定关闭输出后关节停在当前位置。</dd></dl>
+    <div><a class="doclink" href="../tilt-reference.pdf" target="_blank" rel="noopener">打开实物静态测角卡（PDF） ↗</a></div>
+    <div><a class="doclink" href="../materials.html" target="_blank" rel="noopener">打开材料与采购清单 ↗</a></div></article>
+  </div>
+ </section>
+ <footer><span><span class="tiny-dot"></span>离线教学仿真</span><span>双轴姿态交互与稳平台</span></footer>
+</main>
+</body></html>
