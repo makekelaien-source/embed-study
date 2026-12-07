@@ -1,9 +1,0 @@
-{
-  "teacher_test_compile_exit": 0,
-  "intentional_wrong_fixture_build_exit": 0,
-  "intentional_wrong_fixture_run_exit": 1,
-  "expected_failure": "FIXED_FAIL i=0 old=00000000 pin=3 mode=1 got=00000000 want=00000040\n",
-  "student_target_bytes": 0,
-  "student_function_result": "not implemented or tested",
-  "planned_cases": 550
-}

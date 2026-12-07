@@ -1,8 +1,0 @@
-{
-  "source": "chat-v2",
-  "strict_build_exit": 0,
-  "build_stderr": "",
-  "run_exit": 1,
-  "stdout": "",
-  "stderr": "FIXED_FAIL i=0 old=00000000 pin=3 mode=1 got=ffffff7f want=00000040\n"
-}
