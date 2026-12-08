@@ -1,6 +1,7 @@
 """Teacher offline close/restore checks; no target connection."""
 from pathlib import Path
 import hashlib
+import base64
 import json
 import subprocess
 import sys
@@ -23,7 +24,12 @@ board=root/"03-code_codex/D29-volatile-board"
 m=json.loads((board/"build-manifest.json").read_text())
 for name,entry in m["variants"].items():
     assert hashlib.sha256((board/name/"main.c").read_bytes()).hexdigest()==entry["source_sha256"]
-    assert hashlib.sha256((board/name/"firmware.bin").read_bytes()).hexdigest()==entry["binary_sha256"]
+    binary=board/name/"firmware.bin"
+    if not binary.exists():
+        encoded=Path(str(binary)+".base64.txt")
+        with binary.open("xb") as output:
+            output.write(base64.b64decode(encoded.read_bytes(),validate=False))
+    assert hashlib.sha256(binary.read_bytes()).hexdigest()==entry["binary_sha256"]
 for name in ["plain-software-irq.json","volatile-software-irq.json","physical-watch-reconnect.json"]:
     assert json.loads((board/"evidence"/name).read_text())["passed"]
 print("D29_CLOSE_CHECKS_OK")

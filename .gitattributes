@@ -1004,3 +1004,11 @@
 /04-notes/D30-tick-difference-demo.c -text
 /04-notes/D30-tick-preflight.json -text
 /04-notes/D30-timebase-and-periodic-work.md -text
+
+/03-code_codex/D29-volatile-board/plain/firmware.bin.base64.txt -text
+
+/03-code_codex/D29-volatile-board/plain/firmware.elf.base64.txt -text
+
+/03-code_codex/D29-volatile-board/volatile/firmware.bin.base64.txt -text
+
+/03-code_codex/D29-volatile-board/volatile/firmware.elf.base64.txt -text
