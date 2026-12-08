@@ -1,0 +1,3 @@
+# Goal
+Demonstrate on the identified STM32F401CC that an EXTI-updated irq_count can differ from the main-loop seen_count without volatile under the verified O2 build, then follows it with volatile. Teacher-provided code, not student implementation evidence.
+Success: verified image readback, RUNNING/ready, increasing loop_count, CSV records for both variants after physical button actions. Only sector0 may be modified; preserve and verify its original bytes before flash. Do not attach/halt/flash while powered actuators or the actual board connection state are unknown. Stop on identity, readback, recovery-hash or transport mismatch. Restore original sector0 with the prepared restore action when required.

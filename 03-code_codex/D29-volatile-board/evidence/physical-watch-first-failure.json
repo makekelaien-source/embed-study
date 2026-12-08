@@ -1,0 +1,9 @@
+{
+  "phase": "physical KEY 60-second watch",
+  "exit_code": 1,
+  "error": "pyocd.core.exceptions.TransferError: SWD/JTAG communication failure (No ACK); check USB cable, reduce debugger clock",
+  "preserved_csv": "volatile-watch-20261208-215622.csv",
+  "known_before_failure": "two full press-release cycles captured; PA0 1/0/1/0/1, irq_count and seen_count 3/4/5/6/7",
+  "final_state_at_failure": "unknown, needs bounded reconnect",
+  "not_claimed": "full60s observation completed or final target healthy"
+}

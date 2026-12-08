@@ -1,0 +1,6 @@
+{
+  "build_exit": 1,
+  "build_output": "03-code_codex\\D29-exti\\D29-exti-handler.c: In function 'EXTI0_IRQHANDAler':\n03-code_codex\\D29-exti\\D29-exti-handler.c:8:22: error: assignment to 'unsigned int' from 'void (*)(void)' makes integer from pointer without a cast [-Wint-conversion]\n    8 |         simulated_pr = exti0_acknowledge;\n      |                      ^\n03-code_codex\\D29-exti\\D29-exti-handler.c:11:9: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]\n   11 |     if (simulated_pr = 8)\n      |         ^~~~~~~~~~~~\n03-code_codex\\D29-exti\\D29-exti-handler.c:13:9: error: statement with no effect [-Werror=unused-value]\n   13 |         exti0_pending;\n      |         ^~~~~~~~~~~~~\n03-code_codex\\D29-exti\\D29-exti-handler.c:4:9: error: variable 'count' set but not used [-Werror=unused-but-set-variable=]\n    4 |     int count = 0;\n      |         ^~~~~\ncc1.exe: all warnings being treated as errors\n",
+  "functional_run": "not run: build failed",
+  "source_sha256": "cfaf14f98dc04e97d9812050d5fe1abef1b211a47452b9a5d4ebf231ffaf4eb2"
+}

@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-08T21:52:04+08:00",
+  "backup_path": "D:\\embedded\\backups\\D29-sector0-20261208-215204.bin",
+  "backup_sha256": "11aebc447f304251ee31e0bed7fe623a81162e725190a3735f195a68fdee0386",
+  "current_sector_sha256": "11aebc447f304251ee31e0bed7fe623a81162e725190a3735f195a68fdee0386",
+  "state_before": "RUNNING",
+  "state_after": "RUNNING",
+  "device_id": "0x16423",
+  "flash_kb": 256,
+  "flash_written": false,
+  "saved_bytes": 16384,
+  "restore_scope": "first 16 KiB only; only sector 0 will be erased by demo"
+}

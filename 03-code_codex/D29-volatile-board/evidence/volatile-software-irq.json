@@ -1,0 +1,84 @@
+{
+  "time": "2026-12-08T21:54:15+08:00",
+  "variant": "volatile",
+  "trigger": "three EXTI_SWIER0 software requests on real MCU",
+  "debugger_halted": false,
+  "SRAM_counter_written_by_debugger": false,
+  "samples": [
+    {
+      "pulse": 0,
+      "host_seconds": 0.766,
+      "state": "RUNNING",
+      "PA0": 1,
+      "irq_count": 0,
+      "seen_count": 0,
+      "loop_count": 11394030,
+      "ready": 1,
+      "PR0": 0
+    },
+    {
+      "pulse": 1,
+      "host_seconds": 1.016,
+      "state": "RUNNING",
+      "PA0": 1,
+      "irq_count": 1,
+      "seen_count": 1,
+      "loop_count": 11843129,
+      "ready": 1,
+      "PR0": 0
+    },
+    {
+      "pulse": 2,
+      "host_seconds": 1.266,
+      "state": "RUNNING",
+      "PA0": 1,
+      "irq_count": 2,
+      "seen_count": 2,
+      "loop_count": 12292429,
+      "ready": 1,
+      "PR0": 0
+    },
+    {
+      "pulse": 3,
+      "host_seconds": 1.516,
+      "state": "RUNNING",
+      "PA0": 1,
+      "irq_count": 3,
+      "seen_count": 3,
+      "loop_count": 12741652,
+      "ready": 1,
+      "PR0": 0
+    }
+  ],
+  "checks": [
+    {
+      "pulse": 1,
+      "exactly_one_irq": true,
+      "expected_main_read": true,
+      "main_loop_progress": true,
+      "running": true,
+      "request_acknowledged": true,
+      "key_remained_released": true
+    },
+    {
+      "pulse": 2,
+      "exactly_one_irq": true,
+      "expected_main_read": true,
+      "main_loop_progress": true,
+      "running": true,
+      "request_acknowledged": true,
+      "key_remained_released": true
+    },
+    {
+      "pulse": 3,
+      "exactly_one_irq": true,
+      "expected_main_read": true,
+      "main_loop_progress": true,
+      "running": true,
+      "request_acknowledged": true,
+      "key_remained_released": true
+    }
+  ],
+  "passed": true,
+  "final_state": "RUNNING"
+}

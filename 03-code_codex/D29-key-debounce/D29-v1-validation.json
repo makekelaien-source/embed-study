@@ -1,0 +1,10 @@
+{
+  "source_sha256": "37a36a802f3d0f31143420cff65017aabec863f80ce3fb0de677ffb02527c54d",
+  "original_build_exit": 1,
+  "original_build_output": "D:/embedded/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:\\Users\\Admin\\AppData\\Local\\Temp\\cchfqdJE.o:D29-test-key-stable.c:(.text+0x85): undefined reference to `key_stable_level'\ncollect2.exe: error: ld returned 1 exit status\n",
+  "diagnostic_only_change": "compile-time alias ket_stable_level=key_stable_level; student body unchanged; -I allows original angle include",
+  "diagnostic_build_exit": 0,
+  "diagnostic_build_output": "",
+  "diagnostic_run_exit": 1,
+  "diagnostic_run_output": "exact t=3 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nexact t=8 raw=1 got=0 expected=0 stable=0 candidate=1 since=8\nexact t=13 raw=1 got=0 expected=1 stable=0 candidate=1 since=13\nexact t=20 raw=1 got=0 expected=1 stable=0 candidate=1 since=20\nlate t=3 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nlate t=8 raw=1 got=0 expected=0 stable=0 candidate=1 since=8\nlate t=16 raw=1 got=0 expected=1 stable=0 candidate=1 since=16\nbounce t=2 raw=1 got=0 expected=0 stable=0 candidate=1 since=2\nbounce t=5 raw=0 got=0 expected=0 stable=0 candidate=1 since=2\nbounce t=7 raw=1 got=0 expected=0 stable=0 candidate=1 since=7\nbounce t=15 raw=1 got=0 expected=0 stable=0 candidate=1 since=15\nbounce t=19 raw=1 got=0 expected=1 stable=0 candidate=1 since=19\npress t=4 raw=0 got=1 expected=1 stable=1 candidate=0 since=4\npress t=13 raw=0 got=1 expected=1 stable=1 candidate=0 since=13\npress t=14 raw=0 got=1 expected=0 stable=1 candidate=0 since=14\nFAILED_CHECKS=5 TOTAL_CHECKS=15\n"
+}

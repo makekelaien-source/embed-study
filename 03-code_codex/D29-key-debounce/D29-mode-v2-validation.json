@@ -1,0 +1,7 @@
+{
+  "build_exit": 0,
+  "build_output": "",
+  "run_exit": 0,
+  "run_output": "t=0 raw=1 stable=1 previous=1 mode=0 expected=0 PASS\nt=1 raw=0 stable=1 previous=1 mode=0 expected=0 PASS\nt=11 raw=0 stable=0 previous=0 mode=0 expected=0 PASS\nt=12 raw=1 stable=0 previous=0 mode=0 expected=0 PASS\nt=15 raw=0 stable=0 previous=0 mode=0 expected=0 PASS\nt=20 raw=1 stable=0 previous=0 mode=0 expected=0 PASS\nt=29 raw=1 stable=0 previous=0 mode=0 expected=0 PASS\nt=30 raw=1 stable=1 previous=1 mode=1 expected=1 PASS\nt=45 raw=1 stable=1 previous=1 mode=1 expected=1 PASS\nt=60 raw=0 stable=1 previous=1 mode=1 expected=1 PASS\nt=70 raw=0 stable=0 previous=0 mode=1 expected=1 PASS\nt=75 raw=1 stable=0 previous=0 mode=1 expected=1 PASS\nt=85 raw=1 stable=1 previous=1 mode=0 expected=0 PASS\nt=100 raw=1 stable=1 previous=1 mode=0 expected=0 PASS\nFAILED_ROWS=0 TOTAL_ROWS=14\n",
+  "source_sha256": "ca09b13ce1b020a0a74f7e457ed8fbdf8023ead96e64de74d0735bbe5a6a11db"
+}

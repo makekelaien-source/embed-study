@@ -1,0 +1,82 @@
+{
+  "plain.c -O0": {
+    "exit": 0,
+    "output": "",
+    "command": [
+      "D:/embedded/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-O0",
+      "-S",
+      "04-notes\\D29-volatile-comparison\\plain.c",
+      "-o",
+      "04-notes\\D29-volatile-comparison\\plain-O0.s"
+    ],
+    "function_assembly": "wait_notice:\n\t@ args = 0, pretend = 0, frame = 0\n\t@ frame_needed = 1, uses_anonymous_args = 0\n\t@ link register save eliminated.\n\tpush\t{r7}\n\tadd\tr7, sp, #0\n\tnop\n.L2:\n\tldr\tr3, .L3\n\tldr\tr3, [r3]\n\tcmp\tr3, #0\n\tbeq\t.L2\n\tnop\n\tnop\n\tmov\tsp, r7\n\t@ sp needed\n\tpop\t{r7}\n\tbx\tlr\n.L4:\n\t.align\t2\n.L3:\n\t.word\tnotice\n"
+  },
+  "plain.c -O2": {
+    "exit": 0,
+    "output": "",
+    "command": [
+      "D:/embedded/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-O2",
+      "-S",
+      "04-notes\\D29-volatile-comparison\\plain.c",
+      "-o",
+      "04-notes\\D29-volatile-comparison\\plain-O2.s"
+    ],
+    "function_assembly": "wait_notice:\n\t@ args = 0, pretend = 0, frame = 0\n\t@ frame_needed = 0, uses_anonymous_args = 0\n\t@ link register save eliminated.\n\tldr\tr3, .L5\n\tldr\tr3, [r3]\n\tcbz\tr3, .L3\n\tbx\tlr\n.L3:\n\tb\t.L3\n.L6:\n\t.align\t2\n.L5:\n\t.word\t.LANCHOR0\n"
+  },
+  "volatile.c -O0": {
+    "exit": 0,
+    "output": "",
+    "command": [
+      "D:/embedded/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-O0",
+      "-S",
+      "04-notes\\D29-volatile-comparison\\volatile.c",
+      "-o",
+      "04-notes\\D29-volatile-comparison\\volatile-O0.s"
+    ],
+    "function_assembly": "wait_notice:\n\t@ args = 0, pretend = 0, frame = 0\n\t@ frame_needed = 1, uses_anonymous_args = 0\n\t@ link register save eliminated.\n\tpush\t{r7}\n\tadd\tr7, sp, #0\n\tnop\n.L2:\n\tldr\tr3, .L3\n\tldr\tr3, [r3]\n\tcmp\tr3, #0\n\tbeq\t.L2\n\tnop\n\tnop\n\tmov\tsp, r7\n\t@ sp needed\n\tpop\t{r7}\n\tbx\tlr\n.L4:\n\t.align\t2\n.L3:\n\t.word\tnotice\n"
+  },
+  "volatile.c -O2": {
+    "exit": 0,
+    "output": "",
+    "command": [
+      "D:/embedded/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-O2",
+      "-S",
+      "04-notes\\D29-volatile-comparison\\volatile.c",
+      "-o",
+      "04-notes\\D29-volatile-comparison\\volatile-O2.s"
+    ],
+    "function_assembly": "wait_notice:\n\t@ args = 0, pretend = 0, frame = 0\n\t@ frame_needed = 0, uses_anonymous_args = 0\n\t@ link register save eliminated.\n\tldr\tr2, .L6\n.L2:\n\tldr\tr3, [r2]\n\tcmp\tr3, #0\n\tbeq\t.L2\n\tbx\tlr\n.L7:\n\t.align\t2\n.L6:\n\t.word\t.LANCHOR0\n"
+  }
+}

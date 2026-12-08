@@ -6949,6 +6949,353 @@
         "note": "12月6日跨日结束未采样；12月7日重开至停表仅为墙钟。休息、教师工作与学习区间未能完整分离，300分钟为预算。"
       },
       "content_tasks_status": "学生实板观察三次按松及严格PC边沿测试完成；板端EXTI/消抖与自动模式尚待验证。"
+    },
+    {
+      "date": "2026-12-08",
+      "lesson": "D29",
+      "started_at": "2026-12-08T18:58:34+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-08T18:58:34+08:00",
+          "ended_at": "2026-12-08T18:59:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对AGENTS、教学规范、日终规则、计划及D28原始学习册；教师处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T18:59:07+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "D28主动回忆：旧松开事件函数，previous初值0，连续输入0,1,0,1,1；待学生预测。",
+          "ended_at": "2026-12-08T19:00:59+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:00:59+08:00",
+          "ended_at": "2026-12-08T19:01:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复习反馈、规则核对与首讲准备；教师处理采样估算排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:01:17+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "稳定电平消抖首讲及10ms门槛理解题，待答。 学生17及13两次误答，教师补讲；区间含未单列教师回复，净有效未知。",
+          "ended_at": "2026-12-08T19:04:26+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:04:26+08:00",
+          "ended_at": "2026-12-08T19:04:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存两次误答与时间线补强，处理等待排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:04:39+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "时间线解释：13ms已到期却尚未检查，16ms才更新；待学生解释。",
+          "ended_at": "2026-12-08T19:06:14+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:06:14+08:00",
+          "ended_at": "2026-12-08T19:06:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对接口，准备空白核心与教师状态头文件，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:06:33+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生实现key_stable_level新增核心；待提交。 收到学生v1，按代码反馈，区间净有效未确认。",
+          "ended_at": "2026-12-08T19:16:26+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:16:26+08:00",
+          "ended_at": "2026-12-08T19:17:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "技能核对、保全学生v1、严格链接和仅符号别名诊断、原四组测试，教师处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:17:03+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "H2反馈候选判定与确认顺序，学生修订待提交。",
+          "ended_at": "2026-12-08T19:20:11+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:20:11+08:00",
+          "ended_at": "2026-12-08T19:20:35+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全v2、原四组复验和追加覆盖缺口验证，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:20:35+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "久置首次变化时间线反馈；学生v3待提交。",
+          "ended_at": "2026-12-08T19:22:06+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:22:06+08:00",
+          "ended_at": "2026-12-08T19:22:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全v3及两套相同验收，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:22:21+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "OR条件局部补强与代码执行顺序修订，待学生提交。",
+          "ended_at": "2026-12-08T19:24:16+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:24:16+08:00",
+          "ended_at": "2026-12-08T19:25:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "v4严格构建、原验收及候选反复撤销/双向状态测试、单元记录；处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:25:10+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "消抖v4提示后PC通过，接稳定电平与事件分层，待学生解释持续松开是否重复切换。 期间包括两轮分层解释，净有效未知。",
+          "ended_at": "2026-12-08T19:32:19+08:00"
+        },
+        {
+          "started_at": "2026-12-08T19:32:19+08:00",
+          "ended_at": "2026-12-08T19:32:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "恢复旧函数、创建模式接口/空白核心/14轮测试并对象预编译，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T19:32:50+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生新增key_mode_step组合核心待提交。 含超过10分钟长间隔及未采样概念补讲，是否独立写题待核对，净有效未知。",
+          "ended_at": "2026-12-08T20:24:41+08:00"
+        },
+        {
+          "started_at": "2026-12-08T20:24:41+08:00",
+          "ended_at": "2026-12-08T20:24:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全模式v1及严格编译诊断，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T20:24:59+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "模式v1编译错误与无条件覆盖反馈，待学生修订及长间隔说明。",
+          "ended_at": "2026-12-08T20:26:00+08:00"
+        },
+        {
+          "started_at": "2026-12-08T20:26:00+08:00",
+          "ended_at": "2026-12-08T20:26:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全模式v2、原14轮严格复验与单元证据记录，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T20:26:16+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "模式组合PC通过，核对返回模式保存，准备接EXTI理论。",
+          "ended_at": "2026-12-08T20:27:48+08:00"
+        },
+        {
+          "started_at": "2026-12-08T20:27:48+08:00",
+          "ended_at": "2026-12-08T20:28:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "首讲前核对ST官方HAL与F401启动向量、备课记录；处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T20:28:48+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "EXTI/NVIC/中断返回机制首讲，原始边沿不等于稳定松开；理解题待答。 中间包括未采样的上轮短答及较长互动间隔，净有效未知；此前长间隔说明仍待确认，不重复催问。",
+          "ended_at": "2026-12-08T20:42:52+08:00"
+        },
+        {
+          "started_at": "2026-12-08T20:42:52+08:00",
+          "ended_at": "2026-12-08T20:43:19+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对ST挂起位读取/应答宏和准备W1C首讲，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T20:43:19+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "EXTI挂起位/输入电平区分及写1清除首讲，待学生预测IDR/PR。 学生答IDR/PR为1/0正确；本轮处理起点未独立采样，净分钟未确认。",
+          "ended_at": "2026-12-08T20:46:47+08:00"
+        },
+        {
+          "started_at": "2026-12-08T20:46:47+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "W1C命令掩码与读改写副作用讲解，待预测只清第3位掩码。 多轮进制与W1C解释未逐轮采样，学习/教师反馈净分钟不能完整分离。",
+          "ended_at": "2026-12-08T21:03:57+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:03:57+08:00",
+          "ended_at": "2026-12-08T21:05:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对GCC文档、教师最小示例严格C11 Cortex-M4 O2汇编预检与记录，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T21:05:04+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "volatile首讲与中断通知等待最小例，理解题待答。",
+          "ended_at": "2026-12-08T21:14:25+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:14:25+08:00",
+          "ended_at": "2026-12-08T21:15:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "创建EXTI空白核心与模型/测试支架并对象预检，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T21:15:00+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "学生实现最小EXTI请求应答与计数核心；待提交。 收到v1；超过10分钟间隔净学习未确认，未重复催问。",
+          "ended_at": "2026-12-08T21:26:48+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:26:48+08:00",
+          "ended_at": "2026-12-08T21:27:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保全EXTI v1及严格编译诊断，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T21:27:05+08:00",
+          "category": "mainline",
+          "effective_minutes": null,
+          "note": "函数调用/条件返回值/全局计数局部补强，待学生修订。 用户指出教学目标偏移，任务暂缓；不计volatile未掌握。",
+          "ended_at": "2026-12-08T21:31:32+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:31:32+08:00",
+          "ended_at": "2026-12-08T21:31:57+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师纠错、保全原稿、直接修正函数名、原严格编译复验及记录偏好，排除学习。"
+        },
+        {
+          "started_at": "2026-12-08T21:32:53+08:00",
+          "ended_at": "2026-12-08T21:33:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "只差volatile两源核对、四组严格C11 ARM汇编实测与教学纠正演示准备，排除学习。"
+        },
+        {
+          "started_at": "2026-12-08T21:33:44+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "同一程序有/无volatile的真实编译对照讲解，理解题待答。 学生正确答不重读及应读notice，含未采样短反馈，净时长未知。",
+          "ended_at": "2026-12-08T21:37:34+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:37:34+08:00",
+          "ended_at": "2026-12-08T21:37:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "自增实际ARM汇编预检及读取/加/写穿插演示准备，处理排除。"
+        },
+        {
+          "started_at": "2026-12-08T21:37:59+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "volatile非原子操作首讲，待学生解释丢计数原因。 后续包含多轮未逐条采样的解释与教师反馈，净有效不能完整分离；本次单元留证非日终。",
+          "ended_at": "2026-12-08T21:46:39+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:47:04+08:00",
+          "ended_at": "2026-12-08T21:51:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "实板演示离线固件及恢复/观察工具准备、探针枚举；未连接目标，待物理负载状态。"
+        },
+        {
+          "started_at": "2026-12-08T21:51:52+08:00",
+          "ended_at": "2026-12-08T21:55:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "首扇区备份、两份固件烧录/读回、教师API纠错与真实EXTI软件请求实测；教师操作等待排除。"
+        },
+        {
+          "started_at": "2026-12-08T21:55:10+08:00",
+          "category": "fundamentals",
+          "effective_minutes": null,
+          "note": "展示真实volatile对照结果，学生理解反馈待收。",
+          "ended_at": "2026-12-08T21:56:22+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:56:22+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "真实KEY采样准备及学生按松动作待执行；教师启动等待单列估算，不预记实测或有效分钟。 本人两轮按松有证据，但起始观察等待与实际操作未分开，净学习分钟未知。",
+          "ended_at": "2026-12-08T21:57:13+08:00"
+        },
+        {
+          "started_at": "2026-12-08T21:57:13+08:00",
+          "ended_at": "2026-12-08T22:00:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对KEY记录、保留NoACK、重连确认与60秒补采样、更新记录，教师处理等待排除。"
+        },
+        {
+          "started_at": "2026-12-08T22:00:10+08:00",
+          "category": "testing_review",
+          "effective_minutes": null,
+          "note": "报告真实KEY及volatile读取结果，准备接原学生消抖/模式板端集成。",
+          "ended_at": "2026-12-08T22:08:37+08:00"
+        }
+      ],
+      "content_tasks_status": "按用户调整结束D29；实板模式切换不列今日必补，保留项目集成待验；Linux由教师核验不计学习。",
+      "latest_status_check": {
+        "sampled_at": "2026-12-08T22:05:16+08:00",
+        "content_complete": false,
+        "planned_minutes": 300,
+        "wall_minutes": 186.7,
+        "effective_minutes": null,
+        "done": [
+          "前日边沿复习及候选/稳定电平时间线讲解",
+          "学生消抖v4 PC原18项返回及9轮状态通过（有提示）",
+          "学生模式组合v2 PC14轮通过（有提示）",
+          "EXTI/PR/W1C/volatile讲解与教师软件IRQ实板对照",
+          "学生本人KEY两轮，教师采样见中断计数和主循环读值一致"
+        ],
+        "remaining": [
+          "板上毫秒时间来源首讲及计时支架接入",
+          "复用学生消抖/模式核心进行真实按键板端模式切换，长按/长松/快速按松及注入抖动区分",
+          "原定综合诊断、时间源与阻塞边界检查和简短复盘；原始IRQ与确认松开事件对照"
+        ],
+        "note": "用户仅核对额定任务，不是日终；不据此停课或新增D号。扩展回绕/双键不作为当前必补。旧IRQ题因教师教学匹配问题暂缓，不能列作学生必须机械返工的剩余额定任务。"
+      },
+      "ended_at": "2026-12-08T22:08:37+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-08T22:08:37+08:00",
+        "wall_minutes": 190.05,
+        "net_effective_minutes": null,
+        "note": "实际起止有采样，教师处理/工具与未确认间隔不能完整分离；未记300分钟完成。日终及Linux教师工作不计学习。"
+      }
     }
   ]
 }

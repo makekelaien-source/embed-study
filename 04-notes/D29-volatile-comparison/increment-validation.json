@@ -1,0 +1,6 @@
+{
+  "compile_exit": 0,
+  "output": "",
+  "assembly": "\t.cpu cortex-m4\n\t.arch armv7e-m\n\t.fpu softvfp\n\t.eabi_attribute 20, 1\n\t.eabi_attribute 21, 1\n\t.eabi_attribute 23, 3\n\t.eabi_attribute 24, 1\n\t.eabi_attribute 25, 1\n\t.eabi_attribute 26, 1\n\t.eabi_attribute 30, 2\n\t.eabi_attribute 34, 1\n\t.eabi_attribute 18, 4\n\t.file\t\"increment.c\"\n\t.text\n\t.align\t1\n\t.p2align 2,,3\n\t.global\tincrease_count\n\t.syntax unified\n\t.thumb\n\t.thumb_func\n\t.type\tincrease_count, %function\nincrease_count:\n\t@ args = 0, pretend = 0, frame = 0\n\t@ frame_needed = 0, uses_anonymous_args = 0\n\t@ link register save eliminated.\n\tldr\tr2, .L3\n\tldr\tr3, [r2]\n\tadds\tr3, r3, #1\n\tstr\tr3, [r2]\n\tbx\tlr\n.L4:\n\t.align\t2\n.L3:\n\t.word\t.LANCHOR0\n\t.size\tincrease_count, .-increase_count\n\t.global\tcount\n\t.bss\n\t.align\t2\n\t.set\t.LANCHOR0,. + 0\n\t.type\tcount, %object\n\t.size\tcount, 4\ncount:\n\t.space\t4\n\t.ident\t\"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203\"\n",
+  "scope": "compile-only demonstration, no board execution"
+}

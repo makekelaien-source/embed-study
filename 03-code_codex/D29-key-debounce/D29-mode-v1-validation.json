@@ -1,0 +1,6 @@
+{
+  "build_exit": 1,
+  "build_output": "03-code_codex\\D29-key-debounce\\D29-key-mode.c: In function 'key_mode_step':\n03-code_codex\\D29-key-debounce\\D29-key-mode.c:10:22: error: lvalue required as left operand of assignment\n   10 |         if (mode + 1 = 1)\n      |                      ^\n",
+  "functional_run": "not run: build failed",
+  "source_sha256": "eccb487759de91a22e341ffba017275d92b4ef43f6c42e1899e72e85aff14932"
+}

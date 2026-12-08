@@ -1,0 +1,111 @@
+{
+  "teacher_demo": true,
+  "source_diff": "--- plain/main.c\n+++ volatile/main.c\n@@ -13,7 +13,7 @@\n #define NVIC_ISER0 REG32(0xe000e100u)\n #define NVIC_ICPR0 REG32(0xe000e280u)\n \n-uint32_t irq_count = 0u;\n+volatile uint32_t irq_count = 0u;\n volatile uint32_t seen_count = 0u;\n volatile uint32_t loop_count = 0u;\n volatile uint32_t demo_ready = 0u;\n",
+  "restored_support": [
+    {
+      "source": "03-code_codex/D28-stm32-build/startup_stm32f401xc.s",
+      "sha256": "12cbbd227340a912d215f5398ff743aa8454b0cffdc947f9de70b6c992baa5a6",
+      "snapshot": "59b1f6c55d6eaa56a3d78653547741b1a23afcec"
+    },
+    {
+      "source": "03-code_codex/D28-stm32-build/stm32f401cc.ld",
+      "sha256": "2d0e2eb4019b778d7b1f59f9e0c2a4a96fec2fd5ae303aaf289cb148178404e4",
+      "snapshot": "59b1f6c55d6eaa56a3d78653547741b1a23afcec"
+    },
+    {
+      "source": "03-code_codex/D28-stm32-build/system_minimal.c",
+      "sha256": "514272ccabf231e5efc6b36df8988fa45ee67a9215bc31cade628efa530926e9",
+      "snapshot": "59b1f6c55d6eaa56a3d78653547741b1a23afcec"
+    }
+  ],
+  "variants": {
+    "plain": {
+      "build_exit": 0,
+      "command": [
+        "D:\\embedded\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-mcpu=cortex-m4",
+        "-mthumb",
+        "-O2",
+        "-g3",
+        "-ffreestanding",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-nostdlib",
+        "-Wl,--gc-sections",
+        "-Wl,-Map=D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\plain\\firmware.map",
+        "-T",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\stm32f401cc.ld",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\startup_stm32f401xc.s",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\system_minimal.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\plain\\main.c",
+        "-o",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\plain\\firmware.elf"
+      ],
+      "binary_bytes": 744,
+      "binary_sha256": "f88a6034b4bbd1f5dc37d871da376cbb0fb8a62684d6c52a6b8e7b146c58d7a2",
+      "symbols": {
+        "irq_count": 536870924,
+        "seen_count": 536870920,
+        "loop_count": 536870916,
+        "demo_ready": 536870912,
+        "main": 134218272,
+        "EXTI0_IRQHandler": 134218236
+      },
+      "binary_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\plain\\firmware.bin",
+      "elf_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\plain\\firmware.elf",
+      "source_sha256": "9ac8f15c88e8562a2443d5722b655c71c492cc74ec1765d3ef5fcc01701ff045"
+    },
+    "volatile": {
+      "build_exit": 0,
+      "command": [
+        "D:\\embedded\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-mcpu=cortex-m4",
+        "-mthumb",
+        "-O2",
+        "-g3",
+        "-ffreestanding",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-nostdlib",
+        "-Wl,--gc-sections",
+        "-Wl,-Map=D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\volatile\\firmware.map",
+        "-T",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\stm32f401cc.ld",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\startup_stm32f401xc.s",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\system_minimal.c",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\volatile\\main.c",
+        "-o",
+        "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\volatile\\firmware.elf"
+      ],
+      "binary_bytes": 744,
+      "binary_sha256": "9902a55df116b8d8d69c496203bbf4168f2539855a2d28d201ec4b7bd34b155b",
+      "symbols": {
+        "irq_count": 536870924,
+        "seen_count": 536870920,
+        "loop_count": 536870916,
+        "demo_ready": 536870912,
+        "main": 134218272,
+        "EXTI0_IRQHandler": 134218236
+      },
+      "binary_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\volatile\\firmware.bin",
+      "elf_path": "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\volatile\\firmware.elf",
+      "source_sha256": "bb93384b294427322b03c96a219f1faee5606fb9bdb78897264d74fbf6d833fb"
+    }
+  },
+  "probe_uid": "07000001004200164300000d56314e36a5a5a5a597969908",
+  "target": "stm32f401ccux",
+  "pack": "D:/embedded/packs/Keil.STM32F4xx_DFP.3.1.1.pack",
+  "pack_sha256": "345231106fe697df24bbe9133aeeec1b0383d7891c4adf4f47bbb8b478e9f2f0",
+  "hardware_status": "Both controlled software IRQ comparisons passed; subsequent physical KEY two cycles captured; first50k watch failed,10k reconnect and full60s watch passed; final volatile RUNNING ready1 count7/7. Debounce/mode integration not yet measured.",
+  "result_report": "README.md"
+}

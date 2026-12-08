@@ -1,0 +1,21 @@
+{
+  "role": "teacher preflight; not taught, not student evidence",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-O2",
+    "04-notes\\D30-tick-difference-demo.c",
+    "-o",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-preflight-au35353j\\tick-demo.exe"
+  ],
+  "build_exit": 0,
+  "build_output": "",
+  "run_exit": 0,
+  "stdout": "case1 elapsed=9\ncase2 elapsed=10\ncase3 elapsed=11\n",
+  "stderr": "",
+  "source_sha256": "d2e60656e5e452a76bc35a09f9e63cc1bce12f8273666eec178f9c759c3e3dac"
+}

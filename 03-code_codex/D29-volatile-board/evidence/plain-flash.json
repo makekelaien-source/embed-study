@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-12-08T21:52:04+08:00",
+  "backup_path": "D:\\embedded\\backups\\D29-sector0-20261208-215204.bin",
+  "backup_sha256": "11aebc447f304251ee31e0bed7fe623a81162e725190a3735f195a68fdee0386",
+  "current_sector_sha256": "421c30ced7b673723ccb1064fe28abefe57332dc5ab811a90c94f588baeeeda2",
+  "state_before": "RUNNING",
+  "state_after": "RUNNING",
+  "device_id": "0x16423",
+  "flash_kb": 256,
+  "flash_written": true,
+  "saved_bytes": 16384,
+  "restore_scope": "first 16 KiB only; only sector 0 will be erased by demo",
+  "variant": "plain",
+  "flashed_at": "2026-12-08T21:53:40+08:00",
+  "running_state": "RUNNING",
+  "demo_ready": 1,
+  "first_start_attempt": "failed: nonexistent reset_and_run API",
+  "recovery": "exact sector reverified, supported reset_and_halt/resume used",
+  "state_before_retry": "RUNNING"
+}

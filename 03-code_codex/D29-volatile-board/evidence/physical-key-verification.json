@@ -1,0 +1,64 @@
+{
+  "trigger": "user physically pressed/released onboard KEY twice, reported completion",
+  "csv": "03-code_codex\\D29-volatile-board\\evidence\\volatile-watch-20261208-215622.csv",
+  "captured_rows": 239,
+  "host_duration_seconds": 43.031,
+  "stable_phases": [
+    {
+      "host_seconds": "0.000",
+      "PA0": "1",
+      "irq_count": "3",
+      "seen_count": "3",
+      "loop_count": "240055536",
+      "ready": "1"
+    },
+    {
+      "host_seconds": "36.344",
+      "PA0": "0",
+      "irq_count": "4",
+      "seen_count": "4",
+      "loop_count": "304833577",
+      "ready": "1"
+    },
+    {
+      "host_seconds": "39.047",
+      "PA0": "1",
+      "irq_count": "5",
+      "seen_count": "5",
+      "loop_count": "309672582",
+      "ready": "1"
+    },
+    {
+      "host_seconds": "40.859",
+      "PA0": "0",
+      "irq_count": "6",
+      "seen_count": "6",
+      "loop_count": "312896096",
+      "ready": "1"
+    },
+    {
+      "host_seconds": "42.859",
+      "PA0": "1",
+      "irq_count": "7",
+      "seen_count": "7",
+      "loop_count": "316448890",
+      "ready": "1"
+    }
+  ],
+  "all_recorded_seen_equals_irq": true,
+  "all_recorded_ready": true,
+  "main_loop_progress": true,
+  "physical_sequence_captured": true,
+  "full_initial_60s_watch": "failed with NoACK after43.031s, not claimed passed",
+  "retry_status": "completed 60-second observation command at10kHz, exit0, FINAL_STATE RUNNING",
+  "not_proven": "debounce, one event per action, exact latency; pin/counter reads are not simultaneous",
+  "retry_csv": "03-code_codex\\D29-volatile-board\\evidence\\volatile-watch-20261208-215811.csv",
+  "retry_rows": 230,
+  "retry_last_sample_seconds": 59.828,
+  "retry_loop_progress": [
+    437868777,
+    544529566
+  ],
+  "final_state": "RUNNING",
+  "limitation": "original50kHz watch failed; one later10kHz60s success does not establish root cause or long-term SWD reliability"
+}

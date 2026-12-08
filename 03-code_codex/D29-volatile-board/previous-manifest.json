@@ -1,0 +1,12 @@
+{
+  "firmware": "build/D28-firmware.bin",
+  "firmware_sha256": "52c74253c8f96e6a782bfea8d11a024ca2910668dd0b52e3c4d873a08c9f120f",
+  "backup": "D:\\embedded\\backups\\D28-original-flash-20261207-122421.bin",
+  "backup_sha256": "13c3a871bc0d31c9689180ae801546f92db2f22a195508382eecec256ebba740",
+  "pack": "D:/embedded/packs/Keil.STM32F4xx_DFP.3.1.1.pack",
+  "pack_sha256": "345231106fe697df24bbe9133aeeec1b0383d7891c4adf4f47bbb8b478e9f2f0",
+  "target": "stm32f401ccux",
+  "base": 134217728,
+  "flash_bytes": 262144,
+  "probe_uid": "07000001004200164300000d56314e36a5a5a5a597969908"
+}

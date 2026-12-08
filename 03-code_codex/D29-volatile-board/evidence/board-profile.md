@@ -1,0 +1,2 @@
+# Board profile
+Historical verified target: Youxin STM32F401CCU6 core board, DEV_ID0x423, Flash256KiB/SRAM64KiB; D28 KEY is PA0, released1/pressed0 with pullup. Current target connection/loads not yet verified. Probe: MuseLab CMSIS-DAP, exact UID stored in build-manifest.json; do not interpret probe metadata NUCLEO-F103RB as target identity. pyOCD0.46.1; Arm GNU15.2.Rel1; device Pack and target inherited from verified D28 manifest and checked offline. No target observation yet in this D29 hardware run.

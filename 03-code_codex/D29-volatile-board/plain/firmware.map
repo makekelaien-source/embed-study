@@ -1,0 +1,248 @@
+
+Discarded input sections
+
+ .text          0x00000000       0x14 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .data          0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .bss           0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .group         0x00000000        0xc C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .group         0x00000000        0xc C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .text          0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .data          0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .bss           0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .comment       0x00000000       0x46 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .group         0x00000000        0xc C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .group         0x00000000        0xc C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .text          0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .data          0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .bss           0x00000000        0x0 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .debug_macro   0x00000000      0xad2 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .debug_macro   0x00000000      0x34e C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+ .comment       0x00000000       0x46 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+LOAD C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+LOAD C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x20010000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000      0x194
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x194 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+                0x08000000                g_pfnVectors
+
+.text           0x08000194      0x154
+ *(.text*)
+ .text.Reset_Handler
+                0x08000194       0x50 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+                0x08000194                Reset_Handler
+ .text.Default_Handler
+                0x080001e4        0x2 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+                0x080001e4                RTC_Alarm_IRQHandler
+                0x080001e4                EXTI2_IRQHandler
+                0x080001e4                DebugMon_Handler
+                0x080001e4                SPI4_IRQHandler
+                0x080001e4                TIM1_CC_IRQHandler
+                0x080001e4                DMA2_Stream5_IRQHandler
+                0x080001e4                HardFault_Handler
+                0x080001e4                DMA1_Stream5_IRQHandler
+                0x080001e4                SysTick_Handler
+                0x080001e4                PVD_IRQHandler
+                0x080001e4                SDIO_IRQHandler
+                0x080001e4                TAMP_STAMP_IRQHandler
+                0x080001e4                PendSV_Handler
+                0x080001e4                NMI_Handler
+                0x080001e4                EXTI3_IRQHandler
+                0x080001e4                TIM1_UP_TIM10_IRQHandler
+                0x080001e4                I2C3_ER_IRQHandler
+                0x080001e4                I2C2_EV_IRQHandler
+                0x080001e4                DMA1_Stream2_IRQHandler
+                0x080001e4                FPU_IRQHandler
+                0x080001e4                UsageFault_Handler
+                0x080001e4                DMA2_Stream2_IRQHandler
+                0x080001e4                SPI1_IRQHandler
+                0x080001e4                TIM1_BRK_TIM9_IRQHandler
+                0x080001e4                DMA2_Stream3_IRQHandler
+                0x080001e4                USART6_IRQHandler
+                0x080001e4                DMA2_Stream0_IRQHandler
+                0x080001e4                TIM4_IRQHandler
+                0x080001e4                I2C1_EV_IRQHandler
+                0x080001e4                DMA1_Stream6_IRQHandler
+                0x080001e4                DMA1_Stream1_IRQHandler
+                0x080001e4                TIM3_IRQHandler
+                0x080001e4                RCC_IRQHandler
+                0x080001e4                Default_Handler
+                0x080001e4                EXTI15_10_IRQHandler
+                0x080001e4                ADC_IRQHandler
+                0x080001e4                DMA1_Stream7_IRQHandler
+                0x080001e4                TIM5_IRQHandler
+                0x080001e4                DMA2_Stream7_IRQHandler
+                0x080001e4                I2C3_EV_IRQHandler
+                0x080001e4                EXTI9_5_IRQHandler
+                0x080001e4                RTC_WKUP_IRQHandler
+                0x080001e4                SPI2_IRQHandler
+                0x080001e4                MemManage_Handler
+                0x080001e4                DMA1_Stream0_IRQHandler
+                0x080001e4                SVC_Handler
+                0x080001e4                EXTI4_IRQHandler
+                0x080001e4                WWDG_IRQHandler
+                0x080001e4                TIM2_IRQHandler
+                0x080001e4                OTG_FS_WKUP_IRQHandler
+                0x080001e4                TIM1_TRG_COM_TIM11_IRQHandler
+                0x080001e4                EXTI1_IRQHandler
+                0x080001e4                USART2_IRQHandler
+                0x080001e4                I2C2_ER_IRQHandler
+                0x080001e4                DMA2_Stream1_IRQHandler
+                0x080001e4                FLASH_IRQHandler
+                0x080001e4                DMA2_Stream4_IRQHandler
+                0x080001e4                BusFault_Handler
+                0x080001e4                USART1_IRQHandler
+                0x080001e4                OTG_FS_IRQHandler
+                0x080001e4                SPI3_IRQHandler
+                0x080001e4                DMA1_Stream4_IRQHandler
+                0x080001e4                I2C1_ER_IRQHandler
+                0x080001e4                DMA2_Stream6_IRQHandler
+                0x080001e4                DMA1_Stream3_IRQHandler
+ *fill*         0x080001e6        0x2 
+ .text.SystemInit
+                0x080001e8       0x10 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+                0x080001e8                SystemInit
+ .text.__libc_init_array
+                0x080001f8        0x4 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+                0x080001f8                __libc_init_array
+ .text.EXTI0_IRQHandler
+                0x080001fc       0x24 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x080001fc                EXTI0_IRQHandler
+ .text.startup.main
+                0x08000220       0xc8 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x08000220                main
+ *(.rodata*)
+                0x080002e8                        . = ALIGN (0x4)
+
+.glue_7         0x080002e8        0x0
+ .glue_7        0x080002e8        0x0 linker stubs
+
+.glue_7t        0x080002e8        0x0
+ .glue_7t       0x080002e8        0x0 linker stubs
+
+.vfp11_veneer   0x080002e8        0x0
+ .vfp11_veneer  0x080002e8        0x0 linker stubs
+
+.v4_bx          0x080002e8        0x0
+ .v4_bx         0x080002e8        0x0 linker stubs
+
+.iplt           0x080002e8        0x0
+ .iplt          0x080002e8        0x0 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+
+.rel.dyn        0x080002e8        0x0
+ .rel.iplt      0x080002e8        0x0 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+
+.data           0x20000000        0x0 load address 0x080002e8
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+                0x080002e8                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x080002e8
+ .igot.plt      0x20000000        0x0 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+
+.bss            0x20000000       0x10 load address 0x080002e8
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sbss = .
+ *(.bss*)
+ .bss.demo_ready
+                0x20000000        0x4 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x20000000                demo_ready
+ .bss.loop_count
+                0x20000004        0x4 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x20000004                loop_count
+ .bss.seen_count
+                0x20000008        0x4 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x20000008                seen_count
+ .bss.irq_count
+                0x2000000c        0x4 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                0x2000000c                irq_count
+ *(COMMON)
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        _ebss = .
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+                0x00000001                        ASSERT ((_ebss <= (_estack - 0x1000)), Keep at least 4KB for stack)
+OUTPUT(D:\Apostgraduate\opencode\embed-study\03-code_codex\D29-volatile-board\plain\firmware.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .ARM.attributes
+                0x00000021       0x2e C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .ARM.attributes
+                0x0000004f       0x2e C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_line     0x00000000      0x39a
+ .debug_line    0x00000000       0x7a C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .debug_line    0x0000007a      0x12f C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_line    0x000001a9      0x1f1 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_line_str
+                0x00000000       0x8b
+ .debug_line_str
+                0x00000000       0x8b C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+
+.debug_info     0x00000000      0x1bb
+ .debug_info    0x00000000       0x30 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .debug_info    0x00000030       0x9d C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_info    0x000000cd       0xee C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_abbrev   0x00000000      0x104
+ .debug_abbrev  0x00000000       0x24 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .debug_abbrev  0x00000024       0x56 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_abbrev  0x0000007a       0x8a C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_aranges  0x00000000       0x78
+ .debug_aranges
+                0x00000000       0x28 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .debug_aranges
+                0x00000028       0x28 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_aranges
+                0x00000050       0x28 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_str      0x00000000     0x3a95
+ .debug_str     0x00000000     0x3a95 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+                                 0xa7 (size before relaxing)
+ .debug_str     0x00003a95        0x0 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+                               0x3966 (size before relaxing)
+ .debug_str     0x00003a95        0x0 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+                               0x3afa (size before relaxing)
+
+.debug_rnglists
+                0x00000000       0x4c
+ .debug_rnglists
+                0x00000000       0x19 C:\Users\Admin\AppData\Local\Temp\cc9eY5Bq.o
+ .debug_rnglists
+                0x00000019       0x19 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_rnglists
+                0x00000032       0x1a C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_macro    0x00000000      0xeb0
+ .debug_macro   0x00000000       0x24 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_macro   0x00000024      0xad2 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_macro   0x00000af6      0x34e C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_macro   0x00000e44       0x6c C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o
+
+.debug_frame    0x00000000       0x68
+ .debug_frame   0x00000000       0x30 C:\Users\Admin\AppData\Local\Temp\ccjBlISi.o
+ .debug_frame   0x00000030       0x38 C:\Users\Admin\AppData\Local\Temp\ccuKIM9L.o

@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-08T21:57:51+08:00",
+  "recovery": "one attach reconnect at10kHz, no halt/reset/flash/counter writes",
+  "image_match": true,
+  "device_id": "0x16423",
+  "flash_kb": 256,
+  "state": "RUNNING",
+  "PA0": 1,
+  "values_before": {
+    "ready": 1,
+    "loop_count": 395811716,
+    "seen_count": 7,
+    "irq_count": 7
+  },
+  "values_after": {
+    "ready": 1,
+    "loop_count": 396419552,
+    "seen_count": 7,
+    "irq_count": 7
+  },
+  "CFSR": 0,
+  "passed": true
+}

@@ -1,0 +1,7 @@
+{
+  "phase": "plain flash, full sector readback already matched, start check failed",
+  "error": "AttributeError: 'CoreSightTarget' object has no attribute 'reset_and_run'",
+  "cause": "teacher used a nonexistent pyOCD0.46.1 API",
+  "correction": "verified reset_and_halt() and resume() APIs; keep original artifact; recheck exact full-sector image before starting",
+  "functional_result": "not yet accepted"
+}

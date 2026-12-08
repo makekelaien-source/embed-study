@@ -1,0 +1,21 @@
+{
+  "original_four": {
+    "build_exit": 0,
+    "build_output": "",
+    "run_exit": 0,
+    "output": "exact t=3 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nexact t=8 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nexact t=13 raw=1 got=1 expected=1 stable=1 candidate=1 since=3\nexact t=20 raw=1 got=1 expected=1 stable=1 candidate=1 since=3\nlate t=3 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nlate t=8 raw=1 got=0 expected=0 stable=0 candidate=1 since=3\nlate t=16 raw=1 got=1 expected=1 stable=1 candidate=1 since=3\nbounce t=2 raw=1 got=0 expected=0 stable=0 candidate=1 since=2\nbounce t=5 raw=0 got=0 expected=0 stable=0 candidate=0 since=5\nbounce t=7 raw=1 got=0 expected=0 stable=0 candidate=1 since=7\nbounce t=15 raw=1 got=0 expected=0 stable=0 candidate=1 since=7\nbounce t=19 raw=1 got=1 expected=1 stable=1 candidate=1 since=7\npress t=4 raw=0 got=1 expected=1 stable=1 candidate=0 since=4\npress t=13 raw=0 got=1 expected=1 stable=1 candidate=0 since=4\npress t=14 raw=0 got=0 expected=0 stable=0 candidate=0 since=4\nFAILED_CHECKS=0 TOTAL_CHECKS=15\n"
+  },
+  "late_change": {
+    "build_exit": 0,
+    "build_output": "",
+    "run_exit": 0,
+    "output": "t=100 raw=1 got=0 expected=0 stable=0 candidate=1 since=100\nt=109 raw=1 got=0 expected=0 stable=0 candidate=1 since=100\nt=110 raw=1 got=1 expected=1 stable=1 candidate=1 since=100\nFAILED_CHECKS=0 TOTAL_CHECKS=3\n"
+  },
+  "candidate_state": {
+    "build_exit": 0,
+    "build_output": "",
+    "run_exit": 0,
+    "output": "t=0 got=0 stable=0 candidate=0 since=0 PASS\nt=100 got=0 stable=0 candidate=1 since=100 PASS\nt=109 got=0 stable=0 candidate=1 since=100 PASS\nt=110 got=0 stable=0 candidate=0 since=110 PASS\nt=115 got=0 stable=0 candidate=1 since=115 PASS\nt=124 got=0 stable=0 candidate=1 since=115 PASS\nt=125 got=1 stable=1 candidate=1 since=115 PASS\nt=130 got=1 stable=1 candidate=0 since=130 PASS\nt=140 got=0 stable=0 candidate=0 since=130 PASS\nFAILED_STATE_ROWS=0 TOTAL_STATE_ROWS=9\n"
+  },
+  "source_sha256": "bc4948ce7d637f7ab6ed9758183490479b0477a42934026ca1160355c3a197ab"
+}
