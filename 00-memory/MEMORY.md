@@ -819,3 +819,7 @@ volatile初讲纠正后的收口：学生能指出普通优化版循环不再读
 ## D29 22:08:37正式收课与Linux断点
 
 用户决定实板模式切换不作今日必补，只本人按键的验证增量不足；PC学生核心保留，板端集成后续按项目需要验，不冒充通过、不删900h预算。D29停止计时，墙钟190.05分钟、净有效未知；Linux和日终教师工作排除。Linux当前未跑通：BIOS虚拟化True，但Windows WSL/VirtualMachinePlatform组件均禁用、没有发行版，HypervisorPresent=False；已有机器人无线/有线SSH都超时。下一步须按用户全局“新增软件另行确认”取得启用WSL并安装Ubuntu的确认，可能需重启。未实际启用/安装/重启。核验04-notes/D29-linux-environment.md，日终同步状态以本机回执为准。下一实际学习日D30按L8连续C备课，不把Linux环境核验当学生学习。
+
+## Linux安装最新断点（2026-12-08T22:31:09+08:00，D29已收课后行政工作）
+
+用户已明确授权安装，不要再要求同一安装授权。Ubuntu .wsl已下载到D:/embedded/downloads，SHA校验正确；DISM已启用WSL和VirtualMachinePlatform，两个exit3010且读回Enabled，等待用户重启。未重启、未注册Ubuntu，不得称Linux已跑通。状态D:/embedded/wsl-setup/state.json；重启后用已准备的continue-install.ps1续装，目标Ubuntu-24.04、目录D:/WSL/Ubuntu-24.04，然后实际检查Linux/C/Python。首次PowerShell接口初始化失败已保留并用原生DISM补验，详见04-notes/D29-linux-environment.md。D29学习册及备份不改，安装不计学生学习，不晋升D30。
