@@ -1,0 +1,51 @@
+{
+  "built_at": "2026-12-09T13:46:04.002495+08:00",
+  "command": [
+    "D:\\embedded\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-mcpu=cortex-m4",
+    "-mthumb",
+    "-O2",
+    "-g3",
+    "-ffreestanding",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-nostdlib",
+    "-Wl,--gc-sections",
+    "-Wl,-Map=D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-timer-board\\firmware.map",
+    "-T",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\stm32f401cc.ld",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\startup_stm32f401xc.s",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\system_minimal.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-timer-board-main.c",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-periodic-take.c",
+    "-o",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-timer-board\\firmware.elf"
+  ],
+  "build_exit": 0,
+  "source_hashes": {
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\startup_stm32f401xc.s": "12cbbd227340a912d215f5398ff743aa8454b0cffdc947f9de70b6c992baa5a6",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D29-volatile-board\\support\\system_minimal.c": "514272ccabf231e5efc6b36df8988fa45ee67a9215bc31cade628efa530926e9",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-timer-board-main.c": "f17a2610519f9cadda670724fbca2a02c9e7e0e8cd9ec277b8cc4f19f2440eea",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-periodic-take.c": "4d17904dbee0ea71ed5de8cf0e2396ca05904df6134505b9d830c6059557995b",
+    "D:\\Apostgraduate\\opencode\\embed-study\\03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6"
+  },
+  "binary_sha256": "1b44b5fd29a95fc36d121172309f6a9dc504fd9ee321e2014423f26362ad7b56",
+  "binary_bytes": 924,
+  "symbols": {
+    "milliseconds": 536870964,
+    "demo_ready": 536870960,
+    "clock_error": 536870956,
+    "loop_count": 536870952,
+    "observation": 536870912,
+    "SysTick_Handler": 134218236,
+    "periodic_take": 134218632
+  },
+  "probe_uid": "07000001004200164300000d56314e36a5a5a5a597969908",
+  "pack_sha256": "345231106fe697df24bbe9133aeeec1b0383d7891c4adf4f47bbb8b478e9f2f0",
+  "scope": "internal TIM3 channels; GPIO routing not configured; no external waveform proof"
+}

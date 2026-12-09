@@ -1,0 +1,4 @@
+{
+  "action": "watch",
+  "error": "RuntimeError('Unable to obtain coherent observation')"
+}

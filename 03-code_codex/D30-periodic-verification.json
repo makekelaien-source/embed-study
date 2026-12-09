@@ -1,0 +1,29 @@
+{
+  "role": "teacher verification of unchanged student core",
+  "sampled_at": "2026-12-09T12:26:24+08:00",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-O2",
+    "03-code_codex\\D30-periodic-take.c",
+    "03-code_codex\\D30-periodic-test.c",
+    "-o",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-periodic-afdg8oh4\\test.exe"
+  ],
+  "sha256": {
+    "03-code_codex\\D30-periodic-take.c": "4d17904dbee0ea71ed5de8cf0e2396ca05904df6134505b9d830c6059557995b",
+    "03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6",
+    "03-code_codex\\D30-periodic-test.c": "c611070222ce06b885698e69dc18a395d850229b4555cb4b039284cf31509cca"
+  },
+  "build_exit": 0,
+  "build_stdout": "",
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "step=1 result=0 a_last=0 b_last=0 PASS\nstep=2 result=0 a_last=0 b_last=0 PASS\nstep=3 result=1 a_last=10 b_last=0 PASS\nstep=4 result=0 a_last=10 b_last=0 PASS\nstep=5 result=1 a_last=10 b_last=20 PASS\nstep=6 result=1 a_last=35 b_last=20 PASS\nstep=7 result=0 a_last=35 b_last=20 PASS\nstep=8 result=0 a_last=35 b_last=20 PASS\nstep=9 result=1 a_last=35 b_last=40 PASS\n9 steps, 45 value checks, failures=0\n",
+  "stderr": "",
+  "scope": "original nine interleaved calls, both object states and periods; no wrap or hardware test"
+}

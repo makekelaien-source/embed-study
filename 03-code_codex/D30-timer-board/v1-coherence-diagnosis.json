@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "first": 2018,
+      "embedded_seq": 2018,
+      "last": 2020,
+      "read_seconds": 0.125,
+      "published_ms": 100900
+    },
+    {
+      "first": 2020,
+      "embedded_seq": 2020,
+      "last": 2022,
+      "read_seconds": 0.125,
+      "published_ms": 101000
+    },
+    {
+      "first": 2022,
+      "embedded_seq": 2024,
+      "last": 2024,
+      "read_seconds": 0.125,
+      "published_ms": 101200
+    }
+  ],
+  "state": "RUNNING",
+  "publication_period_ms": 100
+}

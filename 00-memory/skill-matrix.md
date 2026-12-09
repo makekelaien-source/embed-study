@@ -782,3 +782,21 @@ D29 volatile板端教师演示：同源仅volatile差异、真实软件触发EXT
 2026-12-08 D29最新：学生本人按KEY两轮并报告完成，CSV捕捉PA0=1/0/1/0/1，对应稳定观测irq_count与seen_count均3/4/5/6/7，真实输入→EXTI→中断计数→主循环读取路径有证据。首次60秒观察在43秒后SWD NoACK exit1，保留CSV和错误；10kHz单次attach重连核对镜像一致、RUNNING、ready1、CFSR0及循环计数增长，未复位重烧或修改计数。随后完整60秒10kHz同流程采样exit0且FINAL_STATE RUNNING，原失败不倒改，链路根因未判定。软件演示代码及采样教师提供，按松本人操作，不升级独立驱动设计或实板消抖通过；原PC消抖/模式函数仍待上板集成。最终volatile演示版运行、计数7/7、恢复点保留。详见03-code_codex/D29-volatile-board/README.md与evidence/physical-key-verification.json。未收课、净有效分钟未知。
 
 2026-12-09 Linux环境：教师安装并以普通用户box验证WSL2/Ubuntu24.04.5，GCC/Make原C用例、GDB断点、Python/venv及互操作通过；学生只完成个人账户设置，不记已学Linux命令或独立掌握工具链。已知WSL启动服务警告原样留证，环境可用不等于系统所有服务零警告。
+
+
+D30 periodic_take H0 first implementation: teacher strict C11 build/run exit0; original 9 interleaved calls and 45 value checks passed. Evidence: 03-code_codex/D30-periodic-verification.json. Student source unchanged. Wrap/hardware untested; delayed transfer 2026-12-14 through 2026-12-18. Next: explain late-check failure if >= becomes ==. Active; net effective time unconfirmed.
+
+
+D30 wrap checkpoint: student predicted not due correctly but counted last4294967291-to-zero as6 instead of5; corrected elapsed at now3 is8ms. Unchanged student core passed original9 calls and additional12 wrap/period-endpoint calls, strict C11 build/run0. Evidence: 03-code_codex/D30-periodic-boundary-verification.json. Teacher execution only; independent wrap reasoning pending. Next compare last=now versus last+=period, no rewrite required.
+
+
+D30 hardware checkpoint: student confirmed DAP/USB/onboard KEY only. Teacher linked unchanged periodic_take with SysTick/TIM3 scaffold; v1 observation failed because125ms read exceeds100ms publication, raw evidence and v1 retained. Teacher snapshot hold/ack correction v2 rebuilt/flashed/read back, 8 coherent samples and original14 checks passed, final RUNNING/CFSR0. Student500/750ms tasks advanced; no GPIO routing/external waveform/servo or hardware rollover proof. Evidence 03-code_codex/D30-timer-board/watch.json. Backup D:/embedded/backups/D30-sector0-20261209-134709.bin. Teacher operations excluded from study time; D30 active. Next distinguish command update period and hardware PWM period.
+
+
+D30应用层最新断点：学生pwm_app_step v3经H2状态/数组补讲与H3接口局部示范后自行修订，教师严格C11编译/链接/运行exit0；原9轮连续调用及54值检查全过，含1500ms同时到期、2400ms晚检查及2401ms保持。当前periodic_take新增学生注释，教师用当前源重跑原9轮和回绕12轮全部通过。证据03-code_codex/D30-pwm-app-v3-verification.json。v1/v2失败保留，记提示后完成，不记H0；新app实板集成尚未执行，旧板上仍运行教师v2内部演示。12月14–18日等价独立复测；未收课、有效分钟未知。
+
+
+D30 Linux：学生本人进入Ubuntu、pwd及绝对cd成功，ls经字母l/数字1纠正后执行成功；之后自行组合cd study-books/..等相对路径抵达同级02-logs，pwd与ls为证。本次基础导航迁移正确，非延迟复测闭环。head首讲输出待收，权限/管道未授。
+
+
+D30 closed 2026-12-09T15:48:54+08:00. Wall241.42min, effective unknown, not300min. C periodic H0/PC+internal-board evidence; app v3 prompted54 checks passed; Linux navigation/head actual, permissions final command output pending. D31 continues Linux300min: 04-notes/D31-linux-files-permissions-and-streams.md. C recap/design deferred; externalPWM untested. Sync status only from local daily-close receipt.

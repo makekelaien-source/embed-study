@@ -1,0 +1,89 @@
+{
+  "role": "teacher tests of unchanged student app v3 and current student periodic core",
+  "core_note": "Student added a trailing comment to periodic_take; current source freshly rebuilt, prior board manifests refer to earlier exact bytes",
+  "reports": [
+    {
+      "name": "app-original-nine",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-O2",
+        "03-code_codex\\D30-periodic-take.c",
+        "03-code_codex\\D30-pwm-app-step.c",
+        "03-code_codex\\D30-pwm-app-test.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-app-v3-n97vhrbc\\app-original-nine.exe"
+      ],
+      "sha256": {
+        "03-code_codex\\D30-periodic-take.c": "cb9d6f18b20a90821d44241873ce6c56821cf30d04b3be987cccac32162962d2",
+        "03-code_codex\\D30-pwm-app-step.c": "5e8da6a8dacf4a8b24425b6021dc0cebe6ec0bed0c8071b520a7cec3f4c90b9b",
+        "03-code_codex\\D30-pwm-app-test.c": "3c35868e3822822b6d6ce49b92fb27b93120b5fcee3f9f1f595ccd32ca204007",
+        "03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6",
+        "03-code_codex\\D30-pwm-app.h": "b9199dd88724ac8503f985a4da5a8bba41b369334aece5b31a88bcfa483243d4"
+      },
+      "build_exit": 0,
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "step=1 now=499 pulses=1000/1750 last=0/0 PASS\nstep=2 now=500 pulses=1500/1750 last=500/0 PASS\nstep=3 now=749 pulses=1500/1750 last=500/0 PASS\nstep=4 now=750 pulses=1500/1250 last=500/750 PASS\nstep=5 now=1000 pulses=1000/1250 last=1000/750 PASS\nstep=6 now=1500 pulses=1500/1750 last=1500/1500 PASS\nstep=7 now=1501 pulses=1500/1750 last=1500/1500 PASS\nstep=8 now=2400 pulses=1000/1250 last=2400/2400 PASS\nstep=9 now=2401 pulses=1000/1250 last=2400/2400 PASS\n9 steps, 54 value checks, failures=0\n",
+      "stderr": ""
+    },
+    {
+      "name": "periodic-original-nine",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-O2",
+        "03-code_codex\\D30-periodic-take.c",
+        "03-code_codex\\D30-periodic-test.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-app-v3-n97vhrbc\\periodic-original-nine.exe"
+      ],
+      "sha256": {
+        "03-code_codex\\D30-periodic-take.c": "cb9d6f18b20a90821d44241873ce6c56821cf30d04b3be987cccac32162962d2",
+        "03-code_codex\\D30-periodic-test.c": "c611070222ce06b885698e69dc18a395d850229b4555cb4b039284cf31509cca",
+        "03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6",
+        "03-code_codex\\D30-pwm-app.h": "b9199dd88724ac8503f985a4da5a8bba41b369334aece5b31a88bcfa483243d4"
+      },
+      "build_exit": 0,
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "step=1 result=0 a_last=0 b_last=0 PASS\nstep=2 result=0 a_last=0 b_last=0 PASS\nstep=3 result=1 a_last=10 b_last=0 PASS\nstep=4 result=0 a_last=10 b_last=0 PASS\nstep=5 result=1 a_last=10 b_last=20 PASS\nstep=6 result=1 a_last=35 b_last=20 PASS\nstep=7 result=0 a_last=35 b_last=20 PASS\nstep=8 result=0 a_last=35 b_last=20 PASS\nstep=9 result=1 a_last=35 b_last=40 PASS\n9 steps, 45 value checks, failures=0\n",
+      "stderr": ""
+    },
+    {
+      "name": "periodic-wrap-twelve",
+      "command": [
+        "D:/embedded/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-O2",
+        "03-code_codex\\D30-periodic-take.c",
+        "03-code_codex\\D30-periodic-wrap-test.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-app-v3-n97vhrbc\\periodic-wrap-twelve.exe"
+      ],
+      "sha256": {
+        "03-code_codex\\D30-periodic-take.c": "cb9d6f18b20a90821d44241873ce6c56821cf30d04b3be987cccac32162962d2",
+        "03-code_codex\\D30-periodic-wrap-test.c": "8b2b228f99fac33bc39bb6988eafca3c16da895852dd2a2552b65ec71c5ff981",
+        "03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6",
+        "03-code_codex\\D30-pwm-app.h": "b9199dd88724ac8503f985a4da5a8bba41b369334aece5b31a88bcfa483243d4"
+      },
+      "build_exit": 0,
+      "build_stderr": "",
+      "run_exit": 0,
+      "stdout": "step=1 job=0 now=4294967295 result=0 last=4294967291 PASS\nstep=2 job=0 now=3 result=0 last=4294967291 PASS\nstep=3 job=0 now=4 result=0 last=4294967291 PASS\nstep=4 job=0 now=5 result=1 last=5 PASS\nstep=5 job=0 now=6 result=0 last=5 PASS\nstep=6 job=0 now=25 result=1 last=25 PASS\nstep=7 job=1 now=0 result=0 last=0 PASS\nstep=8 job=1 now=1 result=1 last=1 PASS\nstep=9 job=1 now=1 result=0 last=1 PASS\nstep=10 job=2 now=100076 result=0 last=77 PASS\nstep=11 job=2 now=100077 result=1 last=100077 PASS\nstep=12 job=2 now=100077 result=0 last=100077 PASS\n12 steps, failures=0\n",
+      "stderr": ""
+    }
+  ]
+}

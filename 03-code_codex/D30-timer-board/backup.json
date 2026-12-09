@@ -1,0 +1,10 @@
+{
+  "device_id": "0x16423",
+  "flash_kb": 256,
+  "state_before": "RUNNING",
+  "state_after": "RUNNING",
+  "backup_path": "D:\\embedded\\backups\\D30-sector0-20261209-134709.bin",
+  "backup_sha256": "a56c992cf8d5b78fd2b25c6ff58d3600a16713129b37ee934c101c4410e3a491",
+  "saved_bytes": 16384,
+  "flash_written": false
+}

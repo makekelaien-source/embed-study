@@ -1,0 +1,26 @@
+{
+  "role": "teacher reference requested by student, HA; not independent student implementation",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-O2",
+    "03-code_codex\\D30-pulse-channel-width.c",
+    "03-code_codex\\D30-pulse-channel-width-test.c",
+    "-o",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\D30-width-vl2uvlvk\\test.exe"
+  ],
+  "sha256": {
+    "03-code_codex\\D30-pulse-channel-width.c": "62ba6670da27ff63dd72e1f11eaab47a37b300ccbd3b3a3880e6aea545c10c62",
+    "03-code_codex\\D30-pulse-channel-width-test.c": "709500999b8eab7330c892ca82510a2955afa69c596990b429cc16390fc40247",
+    "03-code_codex\\D30-pulse-channel.h": "5238c55994f4996c785078848e719985b414416f5e04bc9617debdb731c0588c",
+    "03-code_codex\\D30-periodic-types.h": "77181c7850a5da4209d680501edfcd47b508116f044744aa32d36159782296b6"
+  },
+  "build_exit": 0,
+  "build_stderr": "",
+  "run_exit": 0,
+  "stdout": "channel=0 phase=0 width_us=1000 PASS\nchannel=0 phase=1 width_us=1500 PASS\nchannel=1 phase=0 width_us=1750 PASS\nchannel=1 phase=1 width_us=1250 PASS\n"
+}

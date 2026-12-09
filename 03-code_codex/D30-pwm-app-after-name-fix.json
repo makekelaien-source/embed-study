@@ -1,0 +1,16 @@
+{
+  "role": "teacher spelling-only change, core still student v1",
+  "command": [
+    "D:/embedded/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-fsyntax-only",
+    "03-code_codex\\D30-pwm-app-step.c"
+  ],
+  "build_exit": 1,
+  "stderr": "03-code_codex\\D30-pwm-app-step.c: In function 'pwm_app_step':\n03-code_codex\\D30-pwm-app-step.c:6:34: error: passing argument 1 of 'periodic_take' makes pointer from integer without a cast [-Wint-conversion]\n    6 |     int a = periodic_take(jobs[0].last_ms,now_ms);\n      |                           ~~~~~~~^~~~~~~~\n      |                                  |\n      |                                  uint32_t {aka unsigned int}\nIn file included from 03-code_codex\\D30-pwm-app.h:4,\n                 from 03-code_codex\\D30-pwm-app-step.c:1:\n03-code_codex\\D30-periodic-types.h:12:40: note: expected 'struct periodic_job *' but argument is of type 'uint32_t' {aka 'unsigned int'}\n   12 | int periodic_take(struct periodic_job *job, uint32_t now_ms);\n      |                   ~~~~~~~~~~~~~~~~~~~~~^~~\n03-code_codex\\D30-pwm-app-step.c:7:34: error: passing argument 1 of 'periodic_take' makes pointer from integer without a cast [-Wint-conversion]\n    7 |     int b = periodic_take(jobs[1].last_ms,now_ms);\n      |                           ~~~~~~~^~~~~~~~\n      |                                  |\n      |                                  uint32_t {aka unsigned int}\n03-code_codex\\D30-periodic-types.h:12:40: note: expected 'struct periodic_job *' but argument is of type 'uint32_t' {aka 'unsigned int'}\n   12 | int periodic_take(struct periodic_job *job, uint32_t now_ms);\n      |                   ~~~~~~~~~~~~~~~~~~~~~^~~\n03-code_codex\\D30-pwm-app-step.c:8:11: error: suggest parentheses around comparison in operand of '&' [-Werror=parentheses]\n    8 |     if (a == 1 & now_ms % 1000 !=0)\n      |         ~~^~~~\n03-code_codex\\D30-pwm-app-step.c:11:17: error: suggest parentheses around comparison in operand of '&' [-Werror=parentheses]\n   11 |     }else if (a == 1 & now_ms % 1000 ==0)\n      |               ~~^~~~\n03-code_codex\\D30-pwm-app-step.c:16:11: error: suggest parentheses around comparison in operand of '&' [-Werror=parentheses]\n   16 |     if (b == 1 & now_ms % 1500 !=0)\n      |         ~~^~~~\n03-code_codex\\D30-pwm-app-step.c:19:17: error: suggest parentheses around comparison in operand of '&' [-Werror=parentheses]\n   19 |     }else if (b == 1 & now_ms % 1500 ==0)\n      |               ~~^~~~\ncc1.exe: all warnings being treated as errors\n",
+  "run_exit": null
+}

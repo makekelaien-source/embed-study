@@ -831,3 +831,28 @@ Ubuntu-24.04已装D:/WSL/Ubuntu-24.04，WSL2实际启动Linux6.18.40.1、Ubuntu2
 ## Linux环境已可用于课程（2026-12-09T11:43:44+08:00，教师配置）
 
 Ubuntu-24.04已装D:/WSL/Ubuntu-24.04，WSL2、Ubuntu24.04.5、内核6.18.40.1。学生已自行创建普通账户box/uid1000且默认进入。GCC13.3/Make4.3严格C11原18返回+9状态+14模式全过，GDB15.1命中key_mode_step并读mode，Python3.12.3及venv/pip24过，HOME可写、D盘源码可访问、Windows互操作通过、dpkg审计无未配置包。阿里HTTPS源保留Ubuntu签名；Tuna403和监督进程360秒超时（底层APT仍正常继续）均保留。已知WSL3.0.1 systemd-binfmt启动警告未掩盖/未修复，上游41783，实际核心开发/互操作测试正常；NAT localhost代理提示保留。入口wsl -d Ubuntu-24.04；详见04-notes/D29-linux-environment.md、D29-linux-validation.json，原始证据D:/embedded/wsl-setup。此为行政安装，不计学习、不晋升D30，D29已收课学习册不改。
+
+## D30 当前课堂（2026-12-09）
+
+11:47:29采时开课，入口02-logs/D30-2026-12-09.md，连续C/裸机进入L8时间源与周期任务。学生正确判断普通快照不随volatile共享变量自动变化，教师纠正volatile并非赋予读写权限、中断通常返回被打断处；随后独立口答主循环忙20ms但中断正常服务时毫秒计数持续增加。本次能解释，不记独立时基配置/板测。接假设8MHz定时器输入、PSC=7、ARR=999的1ms推导，待答ARR=1999时周期与软件计数单位。目标periodic_take尚未发布，无学生新代码；未收课，有效分钟未确认。
+
+
+D30 periodic_take H0 first implementation: teacher strict C11 build/run exit0; original 9 interleaved calls and 45 value checks passed. Evidence: 03-code_codex/D30-periodic-verification.json. Student source unchanged. Wrap/hardware untested; delayed transfer 2026-12-14 through 2026-12-18. Next: explain late-check failure if >= becomes ==. Active; net effective time unconfirmed.
+
+
+D30 wrap checkpoint: student predicted not due correctly but counted last4294967291-to-zero as6 instead of5; corrected elapsed at now3 is8ms. Unchanged student core passed original9 calls and additional12 wrap/period-endpoint calls, strict C11 build/run0. Evidence: 03-code_codex/D30-periodic-boundary-verification.json. Teacher execution only; independent wrap reasoning pending. Next compare last=now versus last+=period, no rewrite required.
+
+
+D30 hardware checkpoint: student confirmed DAP/USB/onboard KEY only. Teacher linked unchanged periodic_take with SysTick/TIM3 scaffold; v1 observation failed because125ms read exceeds100ms publication, raw evidence and v1 retained. Teacher snapshot hold/ack correction v2 rebuilt/flashed/read back, 8 coherent samples and original14 checks passed, final RUNNING/CFSR0. Student500/750ms tasks advanced; no GPIO routing/external waveform/servo or hardware rollover proof. Evidence 03-code_codex/D30-timer-board/watch.json. Backup D:/embedded/backups/D30-sector0-20261209-134709.bin. Teacher operations excluded from study time; D30 active. Next distinguish command update period and hardware PWM period.
+
+
+D30应用层最新断点：学生pwm_app_step v3经H2状态/数组补讲与H3接口局部示范后自行修订，教师严格C11编译/链接/运行exit0；原9轮连续调用及54值检查全过，含1500ms同时到期、2400ms晚检查及2401ms保持。当前periodic_take新增学生注释，教师用当前源重跑原9轮和回绕12轮全部通过。证据03-code_codex/D30-pwm-app-v3-verification.json。v1/v2失败保留，记提示后完成，不记H0；新app实板集成尚未执行，旧板上仍运行教师v2内部演示。12月14–18日等价独立复测；未收课、有效分钟未知。
+
+
+D30 15:21用户明确要求切到Linux。C剩余参数设计/选例与短复盘延期保留；本日后续连续Linux，不再追加C新题。按L7 Linux shell/路径/权限起步，入口04-notes/D30-linux-shell-and-paths.md，首个45分钟容量，actual未确认。WSL教师检查box/Bash/家目录及D盘项目挂载可用；Codex终端仅queued未附着，学生先在自己PowerShell执行wsl -d Ubuntu-24.04，再在Bash运行pwd并回传。当前待首项输出，未记Linux独立掌握；未收课。
+
+
+D30 Linux进展：本人进入WSL并pwd确认/mnt/c/Users/Admin，cd绝对路径进入03-code_codex；经1s/ls纠正后ls成功。随后用子目录和..分步相对路径进入同级02-logs，pwd与ls实际正确，本次基础导航迁移通过。当前首讲head -n 5读取当日学习册，学生输出待收；权限/管道尚未授，未收课。
+
+
+D30 closed 2026-12-09T15:48:54+08:00. Wall241.42min, effective unknown, not300min. C periodic H0/PC+internal-board evidence; app v3 prompted54 checks passed; Linux navigation/head actual, permissions final command output pending. D31 continues Linux300min: 04-notes/D31-linux-files-permissions-and-streams.md. C recap/design deferred; externalPWM untested. Sync status only from local daily-close receipt.
