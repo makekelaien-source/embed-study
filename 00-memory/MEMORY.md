@@ -823,3 +823,11 @@ volatile初讲纠正后的收口：学生能指出普通优化版循环不再读
 ## Linux安装最新断点（2026-12-08T22:31:09+08:00，D29已收课后行政工作）
 
 用户已明确授权安装，不要再要求同一安装授权。Ubuntu .wsl已下载到D:/embedded/downloads，SHA校验正确；DISM已启用WSL和VirtualMachinePlatform，两个exit3010且读回Enabled，等待用户重启。未重启、未注册Ubuntu，不得称Linux已跑通。状态D:/embedded/wsl-setup/state.json；重启后用已准备的continue-install.ps1续装，目标Ubuntu-24.04、目录D:/WSL/Ubuntu-24.04，然后实际检查Linux/C/Python。首次PowerShell接口初始化失败已保留并用原生DISM补验，详见04-notes/D29-linux-environment.md。D29学习册及备份不改，安装不计学生学习，不晋升D30。
+
+## Linux当前安装断点（2026-12-09，D29收课后行政）
+
+Ubuntu-24.04已装D:/WSL/Ubuntu-24.04，WSL2实际启动Linux6.18.40.1、Ubuntu24.04.5；软件源Tuna403已保留失败，改Aliyun签名索引已成功。工具链90.3MB尚在下载，最近58.9MB；监督脚本360秒超时但原Windows wsl.exe PID39640/Linux apt-get仍运行，不能另起APT；先查D:/embedded/wsl-setup/configure-tools.log的LINUX_TOOLCHAIN_INSTALL_OK及进程。用户首次普通账户UID1000未设置，标准入口wsl -d Ubuntu-24.04会执行UbuntuOOBE，密码用户自己输入。之后教师核对defaultuser/安装状态并运行verification/verify.sh做C/Make/GDB/Python/venv实测，尚未执行。状态D:/embedded/wsl-setup/state.json，已授权安装勿再问同意，不计学习/不晋升D30。
+
+## Linux环境已可用于课程（2026-12-09T11:43:44+08:00，教师配置）
+
+Ubuntu-24.04已装D:/WSL/Ubuntu-24.04，WSL2、Ubuntu24.04.5、内核6.18.40.1。学生已自行创建普通账户box/uid1000且默认进入。GCC13.3/Make4.3严格C11原18返回+9状态+14模式全过，GDB15.1命中key_mode_step并读mode，Python3.12.3及venv/pip24过，HOME可写、D盘源码可访问、Windows互操作通过、dpkg审计无未配置包。阿里HTTPS源保留Ubuntu签名；Tuna403和监督进程360秒超时（底层APT仍正常继续）均保留。已知WSL3.0.1 systemd-binfmt启动警告未掩盖/未修复，上游41783，实际核心开发/互操作测试正常；NAT localhost代理提示保留。入口wsl -d Ubuntu-24.04；详见04-notes/D29-linux-environment.md、D29-linux-validation.json，原始证据D:/embedded/wsl-setup。此为行政安装，不计学习、不晋升D30，D29已收课学习册不改。

@@ -1,0 +1,53 @@
+{
+  "verified_at": "2026-12-09T11:43:44+08:00",
+  "distro": "Ubuntu-24.04",
+  "wsl_version": 2,
+  "release": "Ubuntu24.04.5LTS",
+  "kernel": "6.18.40.1-microsoft-standard-WSL2",
+  "install_path": "D:/WSL/Ubuntu-24.04",
+  "user": "box",
+  "uid": 1000,
+  "tools": {
+    "gcc": "13.3.0",
+    "make": "4.3",
+    "gdb": "15.1",
+    "python": "3.12.3",
+    "venv_pip": "24.0"
+  },
+  "validation": {
+    "strict_C11_return_checks": 18,
+    "strict_C11_state_rows": 9,
+    "mode_rows": 14,
+    "GdbBreakpointHit": true,
+    "PythonVenv": true,
+    "NormalUserHomeWritable": true,
+    "WindowsInterop": true,
+    "DpkgAuditEmpty": true
+  },
+  "verification_exit": 0,
+  "source_files": {
+    "D29-key-mode.c": "80885dbe3519af742e9fe07cdc8ac32f7a5c0309fde9a3cd96554e0fcedf49fc",
+    "D29-key-released.c": "1b8afdf58f5790cf0e6cc1faf35d53cc4d29590680a4d51fd9057e51904807f6",
+    "D29-key-stable.c": "bc4948ce7d637f7ab6ed9758183490479b0477a42934026ca1160355c3a197ab",
+    "D29-test-candidate-state.c": "a59f53c1febcbfabc86321471338838546c5d13d737ce3fc794baff3e738c285",
+    "D29-test-key-stable.c": "642572f59d1de87e3e5e1a949cf468d93bba71401d3589f43b84c1d9a8a84b6e",
+    "D29-test-late-change.c": "8557493b1b691d05c5bf238f81c1cf56de51afe1930fd7dcb803812804cf4af6",
+    "D29-test-mode.c": "0bdebb31430fa5d23a97592cf72284cea2840c349c5b6fb51d3d8fd2e137fa17",
+    "key_filter.h": "c1c2ac0280f29225d1d111891d23246f2972dd72f6539027fd53a1350a8392df",
+    "key_mode.h": "fbab6a1deee1f3e22d6dca19a8d60f19fd9f7d43cd13b131768e5a7ab35bf07c"
+  },
+  "known_warnings": [
+    {
+      "unit": "systemd-binfmt.service",
+      "status": "failed during WSL boot, retained",
+      "upstream": "https://github.com/microsoft/WSL/issues/41783",
+      "impact_observed": "C/Make/GDB/Python/venv, writable home and Windows interop all passed; did not disable/mask service or remove failure evidence."
+    },
+    {
+      "message": "WSL NAT cannot mirror localhost Windows proxy",
+      "impact_observed": "Aliyun APT direct HTTPS worked; Windows-proxy access inside WSL not claimed."
+    }
+  ],
+  "evidence_location": "D:/embedded/wsl-setup",
+  "scope": "Teacher environment configuration; no new learning day or independent student skill claimed."
+}

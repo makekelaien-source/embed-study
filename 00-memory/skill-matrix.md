@@ -780,3 +780,5 @@ D29 volatile：学生即时正确指出优化循环不重读及应观察notice�
 D29 volatile板端教师演示：同源仅volatile差异、真实软件触发EXTI，plain共享计数增加但主循环观察值停0，volatile观察值跟随0/1/2/3，两版主循环均运行；镜像及中断路径实测通过。全部由教师执行，不升级学生独立烧录/实现或物理按键验收；原API错误和复验均保留。
 
 2026-12-08 D29最新：学生本人按KEY两轮并报告完成，CSV捕捉PA0=1/0/1/0/1，对应稳定观测irq_count与seen_count均3/4/5/6/7，真实输入→EXTI→中断计数→主循环读取路径有证据。首次60秒观察在43秒后SWD NoACK exit1，保留CSV和错误；10kHz单次attach重连核对镜像一致、RUNNING、ready1、CFSR0及循环计数增长，未复位重烧或修改计数。随后完整60秒10kHz同流程采样exit0且FINAL_STATE RUNNING，原失败不倒改，链路根因未判定。软件演示代码及采样教师提供，按松本人操作，不升级独立驱动设计或实板消抖通过；原PC消抖/模式函数仍待上板集成。最终volatile演示版运行、计数7/7、恢复点保留。详见03-code_codex/D29-volatile-board/README.md与evidence/physical-key-verification.json。未收课、净有效分钟未知。
+
+2026-12-09 Linux环境：教师安装并以普通用户box验证WSL2/Ubuntu24.04.5，GCC/Make原C用例、GDB断点、Python/venv及互操作通过；学生只完成个人账户设置，不记已学Linux命令或独立掌握工具链。已知WSL启动服务警告原样留证，环境可用不等于系统所有服务零警告。
