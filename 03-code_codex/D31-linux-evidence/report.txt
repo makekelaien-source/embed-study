@@ -1,3 +1,0 @@
-      2 ERROR
-      1 OK
-      3 WARN
