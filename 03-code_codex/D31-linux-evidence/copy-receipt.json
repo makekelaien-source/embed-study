@@ -1,0 +1,38 @@
+{
+  "lesson": "D31",
+  "method": "Read-only byte copies from Ubuntu WSL after content matched classroom artifacts.",
+  "files": [
+    {
+      "source": "/home/box/d31-permissions/d31-events-NrA0iE",
+      "local": "events.txt",
+      "bytes": 30,
+      "sha256": "b27e0eeaf5aa62f61362424996afb39ad35a5666091f57a31cfbb1c41802e2e9"
+    },
+    {
+      "source": "/home/box/d31-permissions/d31-summary.txt",
+      "local": "report.txt",
+      "bytes": 38,
+      "sha256": "67cce36747047b0a4faacbe00352681999edcae1d588c3545371f11092a8ea69"
+    },
+    {
+      "source": "/home/box/d31-permissions/location.txt",
+      "local": "location.txt",
+      "bytes": 36,
+      "sha256": "e28777eb3d4a44fec2abd4b4e8e61c790e75fe96e5ca2e73b429a0f9ffca72a0"
+    },
+    {
+      "source": "/home/box/d31-permissions/message.txt",
+      "local": "message.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/box/d31-permissions/motor log.ext",
+      "local": "empty-motor-log.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "directory_only": "/home/box/d31-permissions/motor log.txt",
+  "directory_note": "Observed as directory; no recursive copy."
+}

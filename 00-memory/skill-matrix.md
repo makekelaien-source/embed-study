@@ -800,3 +800,16 @@ D30 Linux：学生本人进入Ubuntu、pwd及绝对cd成功，ls经字母l/数�
 
 
 D30 closed 2026-12-09T15:48:54+08:00. Wall241.42min, effective unknown, not300min. C periodic H0/PC+internal-board evidence; app v3 prompted54 checks passed; Linux navigation/head actual, permissions final command output pending. D31 continues Linux300min: 04-notes/D31-linux-files-permissions-and-streams.md. C recap/design deferred; externalPWM untested. Sync status only from local daily-close receipt.
+
+
+D31 Linux：所属组变式经补讲答读；按给定命令在 Ubuntu 查看 /etc/hostname 的 -rw-r--r--、root root 并读取一行，学生终端回传。能在该例实际查看，尚待独立迁移；id -Gn 未回传。
+
+D31 本人按给定命令回传组名单及家目录长格式；学生自述理解分组，尚未延迟复测。
+
+D31 权限实验已收到本人两次权限串：按题 g-x，自行尝试 g+x 恢复。已纠正短文件名并核对。进入文件操作，练习 touch 与名字中的空格。
+
+D31 本人在家目录核对移动改名结果。文件操作块已有 touch、cp、mv 终端证据；cd.. 经本人修正。已转入标准输出 stdout 与 > 重定向，待本人在 /home/box 将 pwd 写到 d31-permissions/location.txt 并读取。
+
+D31 本人回传汇总报告 2 ERROR、1 OK、3 WARN。教师以 box 独立读取现存六行原始输入、按类别计数，与磁盘上的三行报告逐项一致。按已教管道和所选 > 生成并读回的综合任务通过本次验收。
+
+D31 于14:01:40明确停表。课堂跨度129.9分钟，仅扣可明确分段的教师操作后上限128.2分钟，实际有效时长未知，未记300分钟。七项内容覆盖；原始日志6行与报告（2 ERROR、1 OK、3 WARN）一致。学生独立组合统计、按讲解区分部分搜索结果，综合报告按给定支架读回。最终主动回忆正确指出缺失文件，教师补全“数量未知”；单条重定向与管道状态经补讲，12月15–19日等价迁移待验。

@@ -1059,3 +1059,11 @@
 /04-notes/D30-linux-shell-and-paths.md -text
 /04-notes/D31-linux-files-permissions-and-streams.md -text
 /04-notes/D31-linux-preflight.json -text
+/02-logs/D31-2026-12-10.md -text
+/03-code_codex/D31-linux-evidence/copy-receipt.json -text
+/03-code_codex/D31-linux-evidence/empty-motor-log.txt -text
+/03-code_codex/D31-linux-evidence/events.txt -text
+/03-code_codex/D31-linux-evidence/location.txt -text
+/03-code_codex/D31-linux-evidence/message.txt -text
+/03-code_codex/D31-linux-evidence/report.txt -text
+/03-code_codex/D31-linux-evidence/verify.py -text

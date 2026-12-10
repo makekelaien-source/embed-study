@@ -856,3 +856,20 @@ D30 Linux进展：本人进入WSL并pwd确认/mnt/c/Users/Admin，cd绝对路径
 
 
 D30 closed 2026-12-09T15:48:54+08:00. Wall241.42min, effective unknown, not300min. C periodic H0/PC+internal-board evidence; app v3 prompted54 checks passed; Linux navigation/head actual, permissions final command output pending. D31 continues Linux300min: 04-notes/D31-linux-files-permissions-and-streams.md. C recap/design deferred; externalPWM untested. Sync status only from local daily-close receipt.
+
+
+D31 进行中（2026-12-10）：从 L7 权限接 L8 Linux 文件与数据流。普通文件读权限与所属组经补讲，学生本人 ls -l /etc/hostname 与 head -n 1 成功。下一步 id -Gn 核对 box 的组；有效分钟未确认。
+
+D31 最新：学生回传 id -Gn 组名与 ls -ld /home/box 的 drwxr-x---、box/box；正在按要求复习 D30–D31 Linux，汇总见当日学习册「Linux 阶段复习」。
+
+D31 权限实验已收到本人两次权限串：按题 g-x，自行尝试 g+x 恢复。已纠正短文件名并核对。进入文件操作，练习 touch 与名字中的空格。
+
+D31 本人在家目录核对移动改名结果。文件操作块已有 touch、cp、mv 终端证据；cd.. 经本人修正。已转入标准输出 stdout 与 > 重定向，待本人在 /home/box 将 pwd 写到 d31-permissions/location.txt 并读取。
+
+D31 本人回传汇总报告 2 ERROR、1 OK、3 WARN。教师以 box 独立读取现存六行原始输入、按类别计数，与磁盘上的三行报告逐项一致。按已教管道和所选 > 生成并读回的综合任务通过本次验收。
+
+D31 13:54:39 核对：七项计划内容均已覆盖，三行报告已对原始六行核验。覆盖与追加验收条件由教师给出、学生选择 >；管道与重定向状态区别经补讲，延迟独立迁移待12月15–19日。课堂墙钟约122.9分钟，净有效未确认，未达300分钟；仅查进度，未收课。
+
+D31 于14:01:40明确停表。课堂跨度129.9分钟，仅扣可明确分段的教师操作后上限128.2分钟，实际有效时长未知，未记300分钟。七项内容覆盖；原始日志6行与报告（2 ERROR、1 OK、3 WARN）一致。学生独立组合统计、按讲解区分部分搜索结果，综合报告按给定支架读回。最终主动回忆正确指出缺失文件，教师补全“数量未知”；单条重定向与管道状态经补讲，12月15–19日等价迁移待验。
+
+下一学习日 D32 连续 Linux，300 分钟处理“输入失败时保留上一份有效报告”。讲义：04-notes/D32-linux-reliable-reports.md；教师已核验默认管道状态0、pipefail 状态2、无匹配状态1及保留原报告。
