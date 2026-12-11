@@ -1,0 +1,54 @@
+{
+  "role": "teacher execution of student source",
+  "source_sha256": "fa48dc435e26045be773cdd8cfeda32739bd314a54816ca34183d60116469d8d",
+  "source": "# 教师准备：复用已讲的搜索、状态保存及计数命令。\n# 本文件是交给 Bash 逐行执行的命令文本。\ncd /home/box/d32-reports\n\ngrep DEBUG events > matches\nstatus=$?\n\nif test \"$status\" -eq 2\nthen\n    echo read-error\nelse\n    wc -l < matches > draft\n    status2=$?\n    if test \"$status2\" -eq 0\n    then\n    mv draft report\n    fi\nfi\n",
+  "cases": [
+    {
+      "name": "matches",
+      "expected_report": "2\n",
+      "actual_report": "2\n",
+      "input_preserved": true,
+      "passed": true,
+      "script_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "scaffold_change": "Only cd target replaced with isolated directory"
+    },
+    {
+      "name": "no_matches",
+      "expected_report": "0\n",
+      "actual_report": "0\n",
+      "input_preserved": true,
+      "passed": true,
+      "script_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "scaffold_change": "Only cd target replaced with isolated directory"
+    },
+    {
+      "name": "missing_input",
+      "expected_report": "last-good\n",
+      "actual_report": "last-good\n",
+      "input_preserved": true,
+      "passed": true,
+      "script_exit": 0,
+      "stdout": "read-error\n",
+      "stderr": "grep: events: No such file or directory\n",
+      "scaffold_change": "Only cd target replaced with isolated directory"
+    },
+    {
+      "name": "count_output_error",
+      "expected_report": "last-good\n",
+      "actual_report": "last-good\n",
+      "input_preserved": true,
+      "passed": true,
+      "script_exit": 0,
+      "stdout": "",
+      "stderr": "bash: line 12: draft: Is a directory\n",
+      "scaffold_change": "Only cd target replaced with isolated directory"
+    }
+  ],
+  "all_passed": true,
+  "verification_exit": 0,
+  "wsl_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

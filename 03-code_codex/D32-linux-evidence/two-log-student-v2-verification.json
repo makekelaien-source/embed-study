@@ -1,0 +1,85 @@
+{
+  "role": "teacher verification, not student-run tests",
+  "source_sha256": "f9dba7f582d9832b4f2b17257c18f77ac38eae7438942d7cddd09412efb95617",
+  "source": "# 教师准备：新题工作目录与学生上一题已通过的发布部分。\ncd /home/box/d32-two-logs\n\n# STUDENT BEGIN\ngrep WARN node-a.log node-b.log > matches 2> errors\nstatus=$?\n# STUDENT END\n\nif test \"$status\" -eq 2\nthen\n    echo read-error\n    exit 2\nelse\n    wc -l < matches > draft\n    status2=$?\n    if test \"$status2\" -eq 0\n    then\n    mv draft report\n    else\n    echo count-error\n    exit 3\n    fi\nfi\n",
+  "scaffold_change": "Only cd target changed to isolated temporary directory",
+  "cases": [
+    {
+      "name": "normal",
+      "passed": true,
+      "runs": [
+        {
+          "passed": true,
+          "matches": "node-a.log:WARN motor-hot\nnode-a.log:WARN motor-slow\nnode-b.log:WARN sensor-gap\n",
+          "errors": "",
+          "report": "3\n",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "inputs_preserved": true
+        }
+      ]
+    },
+    {
+      "name": "no_match",
+      "passed": true,
+      "runs": [
+        {
+          "passed": true,
+          "matches": "",
+          "errors": "",
+          "report": "0\n",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "inputs_preserved": true
+        }
+      ]
+    },
+    {
+      "name": "missing_b",
+      "passed": true,
+      "runs": [
+        {
+          "passed": true,
+          "matches": "node-a.log:WARN motor-hot\nnode-a.log:WARN motor-slow\n",
+          "errors": "grep: node-b.log: No such file or directory\n",
+          "report": "last-good\n",
+          "exit": 2,
+          "stdout": "read-error\n",
+          "stderr": "",
+          "inputs_preserved": true
+        }
+      ]
+    },
+    {
+      "name": "repeat_overwrites",
+      "passed": true,
+      "runs": [
+        {
+          "passed": true,
+          "matches": "node-a.log:WARN motor-hot\nnode-a.log:WARN motor-slow\nnode-b.log:WARN sensor-gap\n",
+          "errors": "",
+          "report": "3\n",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "inputs_preserved": true
+        },
+        {
+          "passed": true,
+          "matches": "node-a.log:WARN motor-hot\nnode-a.log:WARN motor-slow\nnode-b.log:WARN sensor-gap\n",
+          "errors": "",
+          "report": "3\n",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "inputs_preserved": true
+        }
+      ]
+    }
+  ],
+  "all_passed": true,
+  "verification_exit": 0,
+  "wsl_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

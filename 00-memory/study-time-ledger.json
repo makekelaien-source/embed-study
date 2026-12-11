@@ -7867,6 +7867,145 @@
         "student_interval_upper_bound_minutes": 128.167,
         "note": "Additional teacher work/administration/intervals not fully separated. No later-day teaching or close work counted."
       }
+    },
+    {
+      "date": "2026-12-11",
+      "lesson": "D32",
+      "started_at": "2026-12-11T17:44:01+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-11T17:44:01+08:00",
+          "ended_at": "2026-12-11T17:44:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D31断点、D32讲义、计划、教学规范和教师纠错；教师准备排除。"
+        },
+        {
+          "started_at": "2026-12-11T17:44:52+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "D31主动回忆首问待答；未记能力通过。",
+          "ended_at": "2026-12-11T17:48:22+08:00"
+        },
+        {
+          "started_at": "2026-12-11T17:48:22+08:00",
+          "ended_at": "2026-12-11T17:48:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原题与教学检查、记录复习和准备管道例，排除。"
+        },
+        {
+          "started_at": "2026-12-11T17:48:37+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "首讲默认管道状态及缺输入计数0；等待学生判断报告可信性。 期间多轮教师讲解和记录未完整分离，净有效未知；详见日志。",
+          "ended_at": "2026-12-11T18:01:39+08:00"
+        },
+        {
+          "started_at": "2026-12-11T18:01:39+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "正文/状态收口后，检查无匹配但允许零条的业务策略；教师处理另排除，净值待确认。 学生本人执行终端实验并自选组合，详见日志；期间教师准备未完整分离，有效分钟未知。",
+          "ended_at": "2026-12-11T18:10:23+08:00"
+        },
+        {
+          "started_at": "2026-12-11T18:10:23+08:00",
+          "ended_at": "2026-12-11T18:10:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "只读核验学生文件、保留字节与记录反馈，排除。"
+        },
+        {
+          "started_at": "2026-12-11T18:10:44+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "反馈本人管道、追加与复制实验；诊断无匹配时候选变化而mv跳过。 多轮状态变量、if/elif、then与分号的讲解及本人终端尝试；教师处理未完整分离，净有效未知。",
+          "ended_at": "2026-12-11T18:49:49+08:00"
+        },
+        {
+          "started_at": "2026-12-11T18:49:49+08:00",
+          "ended_at": "2026-12-11T18:50:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对教学规范、纠错表并保存断点，排除。"
+        },
+        {
+          "started_at": "2026-12-11T18:50:24+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "恢复未完成的原报告发布组合，等待学生条件及发布核心，不重跑已验机械题。 学生填发布判断，教师语法/重定向讲解和工具间隔未完全分离，净有效未知。",
+          "ended_at": "2026-12-11T19:04:03+08:00"
+        },
+        {
+          "started_at": "2026-12-11T19:04:03+08:00",
+          "ended_at": "2026-12-11T19:05:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师读当前源、四组隔离代验、记录实测与状态传播限制，排除。"
+        },
+        {
+          "started_at": "2026-12-11T19:05:00+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "报告内容保护单元完成，接显式脚本退出状态；未收课。 exit补写及教师代验、重定向解释与教师题意纠错均未完整分离，净有效未知。",
+          "ended_at": "2026-12-11T19:16:38+08:00"
+        },
+        {
+          "started_at": "2026-12-11T19:16:38+08:00",
+          "ended_at": "2026-12-11T19:18:38+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师重出题、准备目录/空白核心/旧依赖、预检与纠错记录，排除。"
+        },
+        {
+          "started_at": "2026-12-11T19:18:38+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "D32两份日志新题，条件完整展示后等学生新增双路重定向核心。 学生双路搜索两版提交，包含教师题面/提示，净有效未知。",
+          "ended_at": "2026-12-11T19:28:15+08:00"
+        },
+        {
+          "started_at": "2026-12-11T19:28:15+08:00",
+          "ended_at": "2026-12-11T19:29:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "四场景五次隔离代验及增量留证，排除。"
+        },
+        {
+          "started_at": "2026-12-11T19:29:07+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "双路搜索通过后的诊断范围迁移：errors空不等于报告发布成功，等学生反例。",
+          "ended_at": "2026-12-11T20:23:56+08:00"
+        }
+      ],
+      "latest_status_check": {
+        "sampled_at": "2026-12-11T20:12:02+08:00",
+        "classroom_ended": false,
+        "planned_minutes": 300,
+        "wall_minutes": 148.017,
+        "effective_minutes": null,
+        "delivery_status": "units1-5 main deliverables covered; unit6 independent diagnostic pending; final recap pending; six targeted judgment questions answered"
+      },
+      "latest_content_check": {
+        "sampled_at": "2026-12-11T20:23:37+08:00",
+        "all_main_content_covered": true,
+        "daily_recap_prepared": true,
+        "independent_delayed_transfer": "pending 2026-12-16 through 2026-12-20",
+        "effective_minutes": null,
+        "classroom_ended": false
+      },
+      "ended_at": "2026-12-11T20:23:56+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-11T20:23:56+08:00",
+        "wall_minutes": 159.917,
+        "net_effective_minutes": null,
+        "note": "Multiple teacher explanations, corrections and tool periods were not fully separated; no 300-minute claim. Close administration excluded."
+      }
     }
   ]
 }

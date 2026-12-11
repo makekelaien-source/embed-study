@@ -1,0 +1,56 @@
+{
+  "role": "teacher D33 preflight, not student mastery",
+  "runs": [
+    {
+      "argv": [
+        "python3",
+        "--version"
+      ],
+      "stdout": "Python 3.12.3\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "/tmp/D33-runtime-19hnenwi/demo.py"
+      ],
+      "stdout": "D33_RUNTIME_OK\n/usr/bin/python3\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "venv",
+        "/tmp/D33-runtime-19hnenwi/env"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/tmp/D33-runtime-19hnenwi/env/bin/python",
+        "/tmp/D33-runtime-19hnenwi/demo.py"
+      ],
+      "stdout": "D33_RUNTIME_OK\n/tmp/D33-runtime-19hnenwi/env/bin/python\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/tmp/D33-runtime-19hnenwi/env/bin/python",
+        "-m",
+        "pip",
+        "--version"
+      ],
+      "stdout": "pip 24.0 from /tmp/D33-runtime-19hnenwi/env/lib/python3.12/site-packages/pip (python 3.12)\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ],
+  "all_passed": true,
+  "wsl_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

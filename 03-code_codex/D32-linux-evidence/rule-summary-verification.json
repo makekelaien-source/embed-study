@@ -1,0 +1,55 @@
+{
+  "role": "teacher final rule verification",
+  "cases": [
+    {
+      "command": "echo hello | wc -l",
+      "stdout": "1\n",
+      "exit": 0,
+      "files": {
+        "matches": "one\ntwo\nthree\nfour\nfive\n"
+      }
+    },
+    {
+      "command": "echo hello > saved | wc -l",
+      "stdout": "0\n",
+      "exit": 0,
+      "files": {
+        "saved": "hello\n",
+        "matches": "one\ntwo\nthree\nfour\nfive\n"
+      }
+    },
+    {
+      "command": "wc -l < saved",
+      "stdout": "1\n",
+      "exit": 0,
+      "files": {
+        "saved": "hello\n",
+        "matches": "one\ntwo\nthree\nfour\nfive\n"
+      }
+    },
+    {
+      "command": "echo hello | wc -l < matches > draft",
+      "stdout": "",
+      "exit": 0,
+      "files": {
+        "saved": "hello\n",
+        "matches": "one\ntwo\nthree\nfour\nfive\n",
+        "draft": "5\n"
+      }
+    },
+    {
+      "command": "echo hello > first > second",
+      "stdout": "",
+      "exit": 0,
+      "files": {
+        "saved": "hello\n",
+        "matches": "one\ntwo\nthree\nfour\nfive\n",
+        "draft": "5\n",
+        "first": "",
+        "second": "hello\n"
+      }
+    }
+  ],
+  "exit": 0,
+  "wsl_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}
