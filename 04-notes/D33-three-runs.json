@@ -1,0 +1,36 @@
+{
+  "cwd": "/tmp/D33-likqoxuu",
+  "scripts": {
+    "ready.py": "print(\"READY\")\n",
+    "check_serial.py": "import serial\nprint(\"READY\")\n"
+  },
+  "runs": [
+    {
+      "command": [
+        "/home/box/d33-runtime/env/bin/python3",
+        "ready.py"
+      ],
+      "out": "READY\n",
+      "error": "",
+      "exit": 0
+    },
+    {
+      "command": [
+        "/home/box/d33-runtime/env/bin/python3",
+        "check-serial.py"
+      ],
+      "out": "",
+      "error": "/home/box/d33-runtime/env/bin/python3: can't open file '/tmp/D33-likqoxuu/check-serial.py': [Errno 2] No such file or directory\n",
+      "exit": 2
+    },
+    {
+      "command": [
+        "/home/box/d33-runtime/env/bin/python3",
+        "check_serial.py"
+      ],
+      "out": "",
+      "error": "Traceback (most recent call last):\n  File \"/tmp/D33-likqoxuu/check_serial.py\", line 1, in <module>\n    import serial\nModuleNotFoundError: No module named 'serial'\n",
+      "exit": 1
+    }
+  ]
+}

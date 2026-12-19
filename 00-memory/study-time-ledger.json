@@ -8006,6 +8006,432 @@
         "net_effective_minutes": null,
         "note": "Multiple teacher explanations, corrections and tool periods were not fully separated; no 300-minute claim. Close administration excluded."
       }
+    },
+    {
+      "date": "2026-12-19",
+      "lesson": "D33",
+      "started_at": "2026-12-19T15:16:27+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-19T15:16:27+08:00",
+          "ended_at": "2026-12-19T15:20:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师核对计划、D32 原件、周结与工具环境，隔离复核首问。"
+        },
+        {
+          "started_at": "2026-12-19T15:20:31+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "首问独立推演，搜索与计数正文正确，计数退出状态误判。净时长未确认。",
+          "ended_at": "2026-12-19T15:27:14+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:27:14+08:00",
+          "ended_at": "2026-12-19T15:28:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核原题、隔离验证计数与管道变式、记录反馈，排除。"
+        },
+        {
+          "started_at": "2026-12-19T15:28:08+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "管道变式尚未作答，学生提出重讲管道。",
+          "ended_at": "2026-12-19T15:31:06+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:31:06+08:00",
+          "ended_at": "2026-12-19T15:31:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对既有管道规则、四组示例实测及记录，排除。"
+        },
+        {
+          "started_at": "2026-12-19T15:31:53+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "管道复习后答 0，启用 pipefail 时整条管道状态判断待补。",
+          "ended_at": "2026-12-19T15:34:38+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:34:38+08:00",
+          "ended_at": "2026-12-19T15:34:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "同一输入下隔离核验开关及记录。"
+        },
+        {
+          "started_at": "2026-12-19T15:34:55+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生概括全零条件，询问 $? 是否就近取状态。",
+          "ended_at": "2026-12-19T15:38:00+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:38:00+08:00",
+          "ended_at": "2026-12-19T15:38:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核状态对照与教师检查。"
+        },
+        {
+          "started_at": "2026-12-19T15:38:11+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "澄清管道状态与 $? 的关系。",
+          "ended_at": "2026-12-19T15:39:02+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:39:02+08:00",
+          "ended_at": "2026-12-19T15:39:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对复习断点及下一单元。"
+        },
+        {
+          "started_at": "2026-12-19T15:39:17+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生答 2 A，最右非零规则仍待迁移。",
+          "ended_at": "2026-12-19T15:39:47+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:39:47+08:00",
+          "ended_at": "2026-12-19T15:40:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师实测四段状态与解释器命令，记录单元断点。"
+        },
+        {
+          "started_at": "2026-12-19T15:40:08+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生质疑两终端题的前置，不计回答错误。",
+          "ended_at": "2026-12-19T15:46:23+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:46:23+08:00",
+          "ended_at": "2026-12-19T15:46:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核讲解并实测同版本不同入口。"
+        },
+        {
+          "started_at": "2026-12-19T15:46:40+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "补讲命令查找顺序、入口与版本。",
+          "ended_at": "2026-12-19T15:49:04+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:49:04+08:00",
+          "ended_at": "2026-12-19T15:49:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "只读核对三个路径。"
+        },
+        {
+          "started_at": "2026-12-19T15:49:14+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "区分搜索目录存在和目录内有可执行入口。",
+          "ended_at": "2026-12-19T15:50:54+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:50:54+08:00",
+          "ended_at": "2026-12-19T15:51:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "纠正例题缺前提，复验与修订排除。"
+        },
+        {
+          "started_at": "2026-12-19T15:51:09+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "按完整初态解释搜索顺序。",
+          "ended_at": "2026-12-19T15:52:02+08:00"
+        },
+        {
+          "started_at": "2026-12-19T15:52:02+08:00",
+          "ended_at": "2026-12-19T15:52:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对已学 Linux 内容并汇总。"
+        },
+        {
+          "started_at": "2026-12-19T15:52:48+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "自主复习窗口 41 分 50 秒，实际有效分钟未确认。",
+          "ended_at": "2026-12-19T16:34:38+08:00"
+        },
+        {
+          "started_at": "2026-12-19T16:34:38+08:00",
+          "ended_at": "2026-12-19T16:35:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教材核对与三种工作目录情境代验。"
+        },
+        {
+          "started_at": "2026-12-19T16:35:00+08:00",
+          "category": "computer_basics",
+          "effective_minutes": null,
+          "note": "学生提及从当前文件夹访问，但选 AUTO，未正确对应文件。",
+          "ended_at": "2026-12-19T16:40:22+08:00"
+        },
+        {
+          "started_at": "2026-12-19T16:40:22+08:00",
+          "ended_at": "2026-12-19T16:40:32+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原代码和第三组实测。"
+        },
+        {
+          "started_at": "2026-12-19T16:40:32+08:00",
+          "category": "computer_basics",
+          "effective_minutes": null,
+          "note": "补讲后学生给出 robot/mode.txt 正确。",
+          "ended_at": "2026-12-19T16:42:11+08:00"
+        },
+        {
+          "started_at": "2026-12-19T16:42:11+08:00",
+          "ended_at": "2026-12-19T16:42:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师临时副本验证相对路径。"
+        },
+        {
+          "started_at": "2026-12-19T16:42:22+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "虚拟环境解释器路径正确，脚本路径漏目录。",
+          "ended_at": "2026-12-19T16:46:22+08:00"
+        },
+        {
+          "started_at": "2026-12-19T16:46:22+08:00",
+          "ended_at": "2026-12-19T16:46:31+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师隔离验证两个相对路径。"
+        },
+        {
+          "started_at": "2026-12-19T16:46:31+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "含解释器名称追问，学生补对脚本路径，净时长未确认。",
+          "ended_at": "2026-12-19T16:59:05+08:00"
+        },
+        {
+          "started_at": "2026-12-19T16:59:05+08:00",
+          "ended_at": "2026-12-19T16:59:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "验证学生修订和 pip 示例。"
+        },
+        {
+          "started_at": "2026-12-19T16:59:23+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "本人正确写出 env/bin/python -m pip list，尚无终端回传。",
+          "ended_at": "2026-12-19T17:01:48+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:01:48+08:00",
+          "ended_at": "2026-12-19T17:02:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师核对原条件并准备空目录。"
+        },
+        {
+          "started_at": "2026-12-19T17:02:02+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "本人终端实操，虚拟环境及 pip 24.0 已观察。",
+          "ended_at": "2026-12-19T17:07:50+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:07:50+08:00",
+          "ended_at": "2026-12-19T17:08:01+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师只读验证路径属性、记录。"
+        },
+        {
+          "started_at": "2026-12-19T17:08:01+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "本人回传 pip 路径及版本。",
+          "ended_at": "2026-12-19T17:10:26+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:10:26+08:00",
+          "ended_at": "2026-12-19T17:10:36+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对本人回传与讲义，留证。"
+        },
+        {
+          "started_at": "2026-12-19T17:10:36+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生正确判断只有 pip 24.0 不能满足 pyserial 3.5。",
+          "ended_at": "2026-12-19T17:16:17+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:16:17+08:00",
+          "ended_at": "2026-12-19T17:16:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师核验模块错误及示例。"
+        },
+        {
+          "started_at": "2026-12-19T17:16:30+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生第一次重定向保存了 Bash 诊断。",
+          "ended_at": "2026-12-19T17:23:07+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:23:07+08:00",
+          "ended_at": "2026-12-19T17:23:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "只读留存原文件和命令。"
+        },
+        {
+          "started_at": "2026-12-19T17:23:17+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生口述正确重定向，不要求重跑。",
+          "ended_at": "2026-12-19T17:26:03+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:26:03+08:00",
+          "ended_at": "2026-12-19T17:26:15+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "临时目录三种运行对照。"
+        },
+        {
+          "started_at": "2026-12-19T17:26:15+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生识别系统环境缺模块，但将 /usr/bin/python3 当作相对路径，预测退出 2。",
+          "ended_at": "2026-12-19T17:30:37+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:30:37+08:00",
+          "ended_at": "2026-12-19T17:30:49+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对假设目录范围与条件。"
+        },
+        {
+          "started_at": "2026-12-19T17:30:49+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生给出路径类别和顺序，尚未填具体文件名。",
+          "ended_at": "2026-12-19T17:32:12+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:32:12+08:00",
+          "ended_at": "2026-12-19T17:32:20+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对假设路径及原答。"
+        },
+        {
+          "started_at": "2026-12-19T17:32:20+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生表示理解，未增加独立通过。",
+          "ended_at": "2026-12-19T17:33:31+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:33:31+08:00",
+          "ended_at": "2026-12-19T17:33:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复盘题两种管道模式隔离测试。"
+        },
+        {
+          "started_at": "2026-12-19T17:33:40+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生答 READY 1，指出缺模块，疑惑为何能打印。",
+          "ended_at": "2026-12-19T17:37:02+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:37:02+08:00",
+          "ended_at": "2026-12-19T17:37:15+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原验收并实测交换两行。"
+        },
+        {
+          "started_at": "2026-12-19T17:37:15+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生追问 wc 自身输出、管道传递的内容，已补讲。",
+          "ended_at": "2026-12-19T17:42:02+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:42:02+08:00",
+          "ended_at": "2026-12-19T17:42:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "隔离验证两种诊断归属。"
+        },
+        {
+          "started_at": "2026-12-19T17:42:11+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "综合题二两组共六项预测正确，Python 退出 1 正确。",
+          "ended_at": "2026-12-19T17:50:23+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:50:23+08:00",
+          "ended_at": "2026-12-19T17:50:32+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原题与回执比对，记录反馈。"
+        },
+        {
+          "started_at": "2026-12-19T17:50:32+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "综合题三口答三项均正确。",
+          "ended_at": "2026-12-19T17:52:23+08:00"
+        },
+        {
+          "started_at": "2026-12-19T17:52:23+08:00",
+          "ended_at": "2026-12-19T17:52:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师按原命令代验并记录。"
+        },
+        {
+          "started_at": "2026-12-19T17:52:33+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "反馈综合题三，学生明确日终。",
+          "ended_at": "2026-12-19T17:56:07+08:00"
+        }
+      ],
+      "ended_at": "2026-12-19T17:56:07+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-19T17:56:07+08:00",
+        "wall_minutes": 159.66666666666666,
+        "sampled_teacher_minutes": 11.783333333333333,
+        "student_interval_upper_bound_minutes": 147.88333333333333,
+        "net_effective_minutes": null,
+        "note": "自主复习及长间隔未完整确认，教师处理仅排除已采样部分。收尾另计。"
+      }
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "role": "teacher temporary directory only",
+  "source": "print(\"robot\")",
+  "runs": [
+    {
+      "cwd": "/tmp/D33-4pu7r4hn",
+      "cmd": [
+        "robot/env/bin/python",
+        "robot.py"
+      ],
+      "exit": 2,
+      "out": "",
+      "err": "robot/env/bin/python: can't open file '/tmp/D33-4pu7r4hn/robot.py': [Errno 2] No such file or directory\n"
+    },
+    {
+      "cwd": "/tmp/D33-4pu7r4hn",
+      "cmd": [
+        "robot/env/bin/python",
+        "robot/robot.py"
+      ],
+      "exit": 0,
+      "out": "robot\n",
+      "err": ""
+    }
+  ]
+}

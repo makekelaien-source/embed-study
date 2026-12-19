@@ -1,0 +1,17 @@
+{
+  "files": {
+    "D33-out.txt": "",
+    "D33-error.txt": "1: command not found\n",
+    "check_serial.py": "import serial\nprint(\"READY\")\n"
+  },
+  "submitted": [
+    "env/bin/python3 check-serial.py",
+    "env/bin/python3 check_serial.py",
+    "$? > D33-out.txt 2> D33-error.txt",
+    "ls",
+    "head D33-out.txt",
+    "head -n D33-out.txt",
+    "head -n D33-error.txt",
+    "head D33-error.txt"
+  ]
+}

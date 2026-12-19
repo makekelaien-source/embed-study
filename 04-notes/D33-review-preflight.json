@@ -1,0 +1,48 @@
+{
+  "role": "Teacher check only. No student assessment.",
+  "source_sha256": "f9dba7f582d9832b4f2b17257c18f77ac38eae7438942d7cddd09412efb95617",
+  "initial": {
+    "node-a.log": "OK motor\n",
+    "node-b.log": "",
+    "matches": "node-a.log:WARN motor\nnode-b.log:WARN fan\n",
+    "errors": "old-error\n",
+    "report": "2\n"
+  },
+  "draft_initial": "absent",
+  "change": "Only cd target replaced with temporary directory. Second isolated run adds bash -x.",
+  "runs": [
+    {
+      "trace": false,
+      "passed": true,
+      "files": {
+        "errors": "",
+        "matches": "",
+        "node-a.log": "OK motor\n",
+        "node-b.log": "",
+        "report": "0\n"
+      },
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "trace": true,
+      "passed": true,
+      "files": {
+        "errors": "",
+        "matches": "",
+        "node-a.log": "OK motor\n",
+        "node-b.log": "",
+        "report": "0\n"
+      },
+      "exit": 0,
+      "stdout": "",
+      "stderr": "+ cd <isolated>\n+ grep WARN node-a.log node-b.log\n+ status=1\n+ test 1 -eq 2\n+ wc -l\n+ status2=0\n+ test 0 -eq 0\n+ mv draft report\n"
+    }
+  ],
+  "all_passed": true,
+  "book": "02-logs/D32-2026-12-11.md",
+  "source": "03-code_codex/D32-two-log-report.sh",
+  "wsl_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00",
+  "process_exit": 0
+}
