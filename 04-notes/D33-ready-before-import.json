@@ -1,7 +1,0 @@
-{
-  "source": "print(\"READY\")\nimport serial\n",
-  "cmd": "set -o pipefail\n/home/box/d33-runtime/env/bin/python3 check_serial.py 2> errors | wc -l\nstate=$?\necho \"$state\"\n",
-  "stdout": "1\n1\n",
-  "errors": "Traceback (most recent call last):\n  File \"/tmp/tmpaqe1dfpb/check_serial.py\", line 2, in <module>\n    import serial\nModuleNotFoundError: No module named 'serial'\n",
-  "exit": 0
-}
