@@ -1,0 +1,15 @@
+{
+  "compile": [
+    "gcc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D34-plan-c-v1.c",
+    "D34-plan-c-test.c"
+  ],
+  "compiled": true,
+  "exit": 1,
+  "out": "job=0 before=100 now=135 actual=1/135 expected=1/130 FAIL\njob=0 before=135 now=136 actual=0/135 expected=0/130 FAIL\njob=0 before=135 now=140 actual=0/135 expected=1/140 FAIL\njob=1 before=103 now=135 actual=1/128 expected=1/133 FAIL\njob=2 before=100 now=109 actual=0/100 expected=0/100 PASS\njob=2 before=100 now=110 actual=1/110 expected=1/110 PASS\njob=3 before=100 now=130 actual=1/130 expected=1/130 PASS\n"
+}

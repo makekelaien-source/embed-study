@@ -1,0 +1,5 @@
+{
+  "role": "teacher",
+  "debounce": "t=0 got=0 stable=0 candidate=0 since=0 PASS\nt=100 got=0 stable=0 candidate=1 since=100 PASS\nt=109 got=0 stable=0 candidate=1 since=100 PASS\nt=110 got=0 stable=0 candidate=0 since=110 PASS\nt=115 got=0 stable=0 candidate=1 since=115 PASS\nt=124 got=0 stable=0 candidate=1 since=115 PASS\nt=130 got=1 stable=1 candidate=1 since=115 PASS\nFAILED_STATE_ROWS=0 TOTAL_STATE_ROWS=7\n",
+  "periodic": "109 0 100\n113 1 113\n120 0 113\n123 1 123\n"
+}

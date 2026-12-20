@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include "D30-periodic-types.h"
+
+int plan_C(struct periodic_job *job, uint32_t now_ms){
+    if (now_ms - job->last_ms >= job->period_ms){
+        int a = now_ms - job->last_ms;
+        int b = a / job->period_ms;
+        job->last_ms += (b * job->period_ms);
+        return 1;
+    }return 0;
+}

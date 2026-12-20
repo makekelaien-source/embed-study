@@ -1,0 +1,13 @@
+{
+  "main": "#include \"D30-periodic-types.h\"\n#include <stdio.h>\n#include <inttypes.h>\nint main(void) {\n    struct periodic_job job = {100u, 10u};\n    uint32_t times[] = {135u, 136u, 137u, 138u, 140u, 145u};\n    for (unsigned i=0; i<6; ++i) {\n        int due = periodic_take(&job, times[i]);\n        printf(\"%\" PRIu32 \" %d %\" PRIu32 \"\\n\",times[i],due,job.last_ms);\n    }\n    return 0;\n}\n",
+  "runs": [
+    {
+      "source": "#include \"D30-periodic-types.h\"\n\nint periodic_take(struct periodic_job *job, uint32_t now_ms){\n    if (now_ms - job->last_ms >= job->period_ms)\n    {\n        job->last_ms = now_ms;\n        return 1;\n    }\n    return 0;\n}/*\u5468\u671f\u5230\u4e86\uff0c\u66f4\u65b0last*/",
+      "out": "135 1 135\n136 0 135\n137 0 135\n138 0 135\n140 0 135\n145 1 145\n"
+    },
+    {
+      "source": "#include \"D30-periodic-types.h\"\n\nint periodic_take(struct periodic_job *job, uint32_t now_ms){\n    if (now_ms - job->last_ms >= job->period_ms)\n    {\n        job->last_ms += job->period_ms;\n        return 1;\n    }\n    return 0;\n}/*\u5468\u671f\u5230\u4e86\uff0c\u66f4\u65b0last*/",
+      "out": "135 1 110\n136 1 120\n137 1 130\n138 0 130\n140 1 140\n145 0 140\n"
+    }
+  ]
+}
