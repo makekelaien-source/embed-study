@@ -1,7 +1,0 @@
-{
-  "source_commit": "6bc34e3dbd7fec92b7f79bb44577e27b8a36a2c7",
-  "source_dir": "03-code_codex/D34-pulse",
-  "teacher_test": "#include \"D30-periodic-types.h\"\n#include <stdio.h>\nint plan_C(struct periodic_job *,uint32_t);\nint main(void){\n    struct periodic_job a={103,10},b=a;\n    unsigned t[]={112,113,145,145,153,155};\n    for(unsigned i=0;i<6;i++){\n        int x=periodic_take(&a,t[i]),y=plan_C(&b,t[i]);\n        printf(\"%u %d %u %d %u\\n\",t[i],x,a.last_ms,y,b.last_ms);\n    }\n}\n",
-  "stdout": "112 0 103 0 103\n113 1 113 1 113\n145 1 145 1 143\n145 0 145 0 143\n153 0 145 1 153\n155 1 155 0 153\n",
-  "exit": 0
-}
