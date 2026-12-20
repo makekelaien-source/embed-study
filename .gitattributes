@@ -1162,3 +1162,17 @@
 /04-notes/D34-periodic-demo.c -text
 /04-notes/D34-periodic-parameters.md -text
 /04-notes/D34-periodic-preflight.json -text
+/02-logs/D35-2026-12-20.md -text
+/03-code_codex/D35-scheduler/D30-periodic-take.c -text
+/03-code_codex/D35-scheduler/D30-periodic-types.h -text
+/03-code_codex/D35-scheduler/D30-pulse-channel.h -text
+/03-code_codex/D35-scheduler/D30-pulse-phase-next.c -text
+/03-code_codex/D35-scheduler/D34-plan-c-v3.c -text
+/03-code_codex/D35-scheduler/D34-pulse-channel-step.c -text
+/03-code_codex/D35-scheduler/D34-update-all.c -text
+/03-code_codex/D35-scheduler/D34-update-all.h -text
+/03-code_codex/D35-scheduler/D35-review.c -text
+/04-notes/D35-preflight.json -text
+/04-notes/D35-scheduler.md -text
+/04-notes/D35-strategy-preflight.json -text
+/04-notes/D35-tick-demo.c -text
