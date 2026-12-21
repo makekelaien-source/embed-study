@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "D36-pair.c": "50dc8fb3fff33baba5133b2277f66331aea80b31190316ef378df368527f80c6",
+    "D36-periodic-report.c": "75d2deb4144b0f64741c7c562680c50f6143343759815089c7c97a859a984880",
+    "D36-pair-test.c": "ef377e83a9c18fc8c3622eb3b99d42615c84fd5000d28d9d67dca40cafa8e318",
+    "D36-pair.h": "aa14b8e3af96a15abe71685a6ef22884132dd5a06b1d33f6e230b483c47b34f3",
+    "D30-periodic-types.h": "8fbfcca90a221243799ccd3e06ec6bf3b91db91d9a10a6b5c58e636bb8ea6138"
+  },
+  "cmd": [
+    "gcc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D36-pair.c",
+    "D36-periodic-report.c",
+    "D36-pair-test.c"
+  ],
+  "build_exit": 1,
+  "stderr": "D36-pair.c: In function 'check_pair':\nD36-pair.c:4:30: error: passing argument 1 of 'periodic_report' from incompatible pointer type [-Wincompatible-pointer-types]\n    4 |     a->run = periodic_report(&a->timer.last_ms,now_ms,&a->skipped);\n      |                              ^~~~~~~~~~~~~~~~~\n      |                              |\n      |                              uint32_t * {aka unsigned int *}\nIn file included from D36-pair.c:1:\nD36-pair.h:11:42: note: expected 'struct periodic_job *' but argument is of type 'uint32_t *' {aka 'unsigned int *'}\n   11 | int periodic_report(struct periodic_job *job, uint32_t now_ms, uint32_t *skipped);\n      |                     ~~~~~~~~~~~~~~~~~~~~~^~~\nD36-pair.c:5:30: error: passing argument 1 of 'periodic_report' from incompatible pointer type [-Wincompatible-pointer-types]\n    5 |     b->run = periodic_report(&b->timer.last_ms,now_ms,&b->skipped);\n      |                              ^~~~~~~~~~~~~~~~~\n      |                              |\n      |                              uint32_t * {aka unsigned int *}\nD36-pair.h:11:42: note: expected 'struct periodic_job *' but argument is of type 'uint32_t *' {aka 'unsigned int *'}\n   11 | int periodic_report(struct periodic_job *job, uint32_t now_ms, uint32_t *skipped);\n      |                     ~~~~~~~~~~~~~~~~~~~~~^~~\n",
+  "tests_run": 0
+}

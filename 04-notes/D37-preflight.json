@@ -1,0 +1,7 @@
+{
+  "sha256": "45bf6d82a076c194866a198c96907ee16cf905f6f27cba07ec1edaff6d64ce36",
+  "stdout": "1 1200 1 1\n2 1800 1 0\n",
+  "exit": 0,
+  "flags": "-std=c11 -Wall -Wextra -Werror -pedantic",
+  "route_variant": "both matched"
+}

@@ -8991,6 +8991,578 @@
         "net_effective_minutes": null,
         "note": "上限包含未核实间隔，净时未知。加餐单列，不合并 D34。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "lesson": "D36",
+      "started_at": "2026-12-21T18:34:13+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-21T18:34:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 D35 断点与 L8 计划，恢复依赖，验证快照短例。",
+          "ended_at": "2026-12-21T18:36:00+08:00"
+        },
+        {
+          "started_at": "2026-12-21T18:36:00+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "两次返回与时钟答对，长间隔待核。",
+          "ended_at": "2026-12-21T19:25:31+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:25:31+08:00",
+          "ended_at": "2026-12-21T19:25:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验写回与跨零题。"
+        },
+        {
+          "started_at": "2026-12-21T19:25:50+08:00",
+          "category": "test_review",
+          "effective_minutes": 3.1167,
+          "note": "跨零作答，估计 187 秒。第二次经过量由教师补充。",
+          "ended_at": "2026-12-21T19:28:57+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:28:57+08:00",
+          "ended_at": "2026-12-21T19:29:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验原示例与单元记录。"
+        },
+        {
+          "started_at": "2026-12-21T19:29:09+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生先答120、125，后者为检查时刻。",
+          "ended_at": "2026-12-21T19:31:16+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:31:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "提示检查后还有3毫秒。",
+          "ended_at": "2026-12-21T19:31:19+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:31:19+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "时间轴提示后正确答128和8。",
+          "ended_at": "2026-12-21T19:31:45+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:31:45+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对取时题，准备双轮对照。",
+          "ended_at": "2026-12-21T19:31:55+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:31:55+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "两轮取时对启动延迟的影响。",
+          "ended_at": "2026-12-21T19:35:13+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:35:13+08:00",
+          "ended_at": "2026-12-21T19:35:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "双轮取时对照复验"
+        },
+        {
+          "started_at": "2026-12-21T19:35:30+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "分清保存时间、检查时间与启动时间。",
+          "ended_at": "2026-12-21T19:39:33+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:39:33+08:00",
+          "ended_at": "2026-12-21T19:39:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "短例验证与记录"
+        },
+        {
+          "started_at": "2026-12-21T19:39:53+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "输出参数与返回值。",
+          "ended_at": "2026-12-21T19:42:08+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:42:08+08:00",
+          "ended_at": "2026-12-21T19:42:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备周期报告支架"
+        },
+        {
+          "started_at": "2026-12-21T19:42:23+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "收到学生原稿，14分36秒区间是否连续练习待核。",
+          "ended_at": "2026-12-21T19:56:59+08:00"
+        },
+        {
+          "started_at": "2026-12-21T19:56:59+08:00",
+          "ended_at": "2026-12-21T19:57:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "首稿保留和严格构建"
+        },
+        {
+          "started_at": "2026-12-21T19:57:14+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生提交第二稿，12分14秒区间待核。",
+          "ended_at": "2026-12-21T20:09:28+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:09:28+08:00",
+          "ended_at": "2026-12-21T20:09:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原八组测试及双任务支架"
+        },
+        {
+          "started_at": "2026-12-21T20:09:56+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "双任务首稿。返回值、相同时间和输出参数正确，第一参数传了字段地址。",
+          "ended_at": "2026-12-21T20:15:55+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:15:55+08:00",
+          "ended_at": "2026-12-21T20:16:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "双任务原稿编译诊断"
+        },
+        {
+          "started_at": "2026-12-21T20:16:07+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "本人经提示改成两个 timer 地址。",
+          "ended_at": "2026-12-21T20:17:49+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:17:49+08:00",
+          "ended_at": "2026-12-21T20:18:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "双任务复验及单元记录"
+        },
+        {
+          "started_at": "2026-12-21T20:18:00+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生选 113、120，预测与基准 100 的示例一致。",
+          "ended_at": "2026-12-21T20:24:38+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:24:38+08:00",
+          "ended_at": "2026-12-21T20:24:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验两种初始基准"
+        },
+        {
+          "started_at": "2026-12-21T20:24:53+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "提示后选 114、123，两个返回序列均正确。",
+          "ended_at": "2026-12-21T20:29:18+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:29:18+08:00",
+          "ended_at": "2026-12-21T20:29:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "策略及定时器例复验"
+        },
+        {
+          "started_at": "2026-12-21T20:29:30+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "周期20正确，答高5低15占25%，需核对计数0。",
+          "ended_at": "2026-12-21T20:34:45+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:34:45+08:00",
+          "ended_at": "2026-12-21T20:34:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验比较值6和5"
+        },
+        {
+          "started_at": "2026-12-21T20:34:53+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "答19999、1501、25%。",
+          "ended_at": "2026-12-21T20:35:51+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:35:51+08:00",
+          "ended_at": "2026-12-21T20:35:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "脉宽三组对照"
+        },
+        {
+          "started_at": "2026-12-21T20:35:59+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "答10000、750、7.5%，总拍数与上限混淆。",
+          "ended_at": "2026-12-21T20:37:46+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:37:46+08:00",
+          "ended_at": "2026-12-21T20:37:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "两种上限对比"
+        },
+        {
+          "started_at": "2026-12-21T20:37:59+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "给定84 MHz，学生答1、每84周期计一次、83。首项单位由教师补。",
+          "ended_at": "2026-12-21T20:45:19+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:45:19+08:00",
+          "ended_at": "2026-12-21T20:45:28+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "预分频对照验证"
+        },
+        {
+          "started_at": "2026-12-21T20:45:28+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "答0.5微秒、PWM减半、脉宽减半、占空比不变。频率与周期需区分。",
+          "ended_at": "2026-12-21T20:52:36+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:52:36+08:00",
+          "ended_at": "2026-12-21T20:52:46+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对频率与周期"
+        },
+        {
+          "started_at": "2026-12-21T20:52:46+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生主动解释波形变化与占空比不变的原因。",
+          "ended_at": "2026-12-21T20:57:50+08:00"
+        },
+        {
+          "started_at": "2026-12-21T20:57:50+08:00",
+          "ended_at": "2026-12-21T20:58:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "修订关联讲法、复验原例"
+        },
+        {
+          "started_at": "2026-12-21T20:58:06+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生主动总结步长与步数。",
+          "ended_at": "2026-12-21T21:00:07+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:00:07+08:00",
+          "ended_at": "2026-12-21T21:00:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录学生理解"
+        },
+        {
+          "started_at": "2026-12-21T21:00:16+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "计数上限和比较值共用计数器。",
+          "ended_at": "2026-12-21T21:00:47+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:00:47+08:00",
+          "ended_at": "2026-12-21T21:00:58+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "两路计数对照"
+        },
+        {
+          "started_at": "2026-12-21T21:00:58+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生答改 CCR 为1200，共用 PSC、ARR。",
+          "ended_at": "2026-12-21T21:03:20+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:03:20+08:00",
+          "ended_at": "2026-12-21T21:03:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对两路题"
+        },
+        {
+          "started_at": "2026-12-21T21:03:29+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生选 TIM3 两个舵机、TIM2 H桥。",
+          "ended_at": "2026-12-21T21:04:31+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:04:31+08:00",
+          "ended_at": "2026-12-21T21:04:43+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "单元记录"
+        },
+        {
+          "started_at": "2026-12-21T21:04:43+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生追问舵机与 H 桥控制关系，故障题待答。",
+          "ended_at": "2026-12-21T21:06:07+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:06:07+08:00",
+          "ended_at": "2026-12-21T21:06:38+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查证两种驱动接口与补全题意"
+        },
+        {
+          "started_at": "2026-12-21T21:06:38+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生说明保持目标时由舵机内部根据反馈纠偏，追问三线传输方式。",
+          "ended_at": "2026-12-21T21:10:55+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:10:55+08:00",
+          "ended_at": "2026-12-21T21:11:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对项目型号和厂家接口"
+        },
+        {
+          "started_at": "2026-12-21T21:11:12+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生辨认电位器与底座倾斜时的相对角度问题。",
+          "ended_at": "2026-12-21T21:15:20+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:15:20+08:00",
+          "ended_at": "2026-12-21T21:15:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查证电位器反馈和静态倾角"
+        },
+        {
+          "started_at": "2026-12-21T21:15:42+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "答2，指出稳平对象是托盘，传感器位置未明确。",
+          "ended_at": "2026-12-21T21:18:16+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:18:16+08:00",
+          "ended_at": "2026-12-21T21:18:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对托盘测量目标"
+        },
+        {
+          "started_at": "2026-12-21T21:18:24+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生提出两种可能。",
+          "ended_at": "2026-12-21T21:23:33+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:23:33+08:00",
+          "ended_at": "2026-12-21T21:23:49+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "题面修订与四种组合推演"
+        },
+        {
+          "started_at": "2026-12-21T21:23:49+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生表示已理解，不重复口问。",
+          "ended_at": "2026-12-21T21:28:54+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:28:54+08:00",
+          "ended_at": "2026-12-21T21:29:32+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对实物版源码与接线图"
+        },
+        {
+          "started_at": "2026-12-21T21:29:32+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "基地址与偏移，学生表示明白，未独立验。",
+          "ended_at": "2026-12-21T21:31:40+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:31:40+08:00",
+          "ended_at": "2026-12-21T21:31:57+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核实使能位"
+        },
+        {
+          "started_at": "2026-12-21T21:31:57+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生算出 0x10，直接写入对固定初态成立。",
+          "ended_at": "2026-12-21T21:36:56+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:36:56+08:00",
+          "ended_at": "2026-12-21T21:37:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "模拟两组寄存器与语法复验"
+        },
+        {
+          "started_at": "2026-12-21T21:37:08+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "提交 0u 左移 0 后直接赋值。",
+          "ended_at": "2026-12-21T21:38:49+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:38:49+08:00",
+          "ended_at": "2026-12-21T21:38:57+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原文和补分号两组模拟"
+        },
+        {
+          "started_at": "2026-12-21T21:38:57+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "询问写 CCER 是否清掉 T4。",
+          "ended_at": "2026-12-21T21:40:23+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:40:23+08:00",
+          "ended_at": "2026-12-21T21:40:26+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对宏"
+        },
+        {
+          "started_at": "2026-12-21T21:40:26+08:00",
+          "ended_at": "2026-12-21T21:45:32+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "追问基地址和偏移量。"
+        },
+        {
+          "started_at": "2026-12-21T21:45:32+08:00",
+          "ended_at": "2026-12-21T21:45:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对偏移与写入值"
+        },
+        {
+          "started_at": "2026-12-21T21:45:42+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生主动指出需读旧值。",
+          "ended_at": "2026-12-21T21:46:43+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:46:43+08:00",
+          "ended_at": "2026-12-21T21:46:46+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核读修改写"
+        },
+        {
+          "started_at": "2026-12-21T21:46:46+08:00",
+          "ended_at": "2026-12-21T21:48:11+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "示范后写 &= ~0u"
+        },
+        {
+          "started_at": "2026-12-21T21:48:11+08:00",
+          "ended_at": "2026-12-21T21:48:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "两组模拟复验"
+        },
+        {
+          "started_at": "2026-12-21T21:48:22+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "提示后正确写出 &= ~1u，末尾缺分号。",
+          "ended_at": "2026-12-21T21:49:00+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:49:00+08:00",
+          "ended_at": "2026-12-21T21:49:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原行与补分号六组模拟"
+        },
+        {
+          "started_at": "2026-12-21T21:49:11+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "已给通式后本人写对按位或与位4，缺分号。",
+          "ended_at": "2026-12-21T21:50:50+08:00"
+        },
+        {
+          "started_at": "2026-12-21T21:50:50+08:00",
+          "ended_at": "2026-12-21T21:51:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原行与补分号四组模拟"
+        },
+        {
+          "started_at": "2026-12-21T21:51:02+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "待核实设备及收口，含教师检查，未计入作答估计。",
+          "ended_at": "2026-12-21T21:52:06+08:00"
+        }
+      ],
+      "ended_at": "2026-12-21T21:52:06+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-21T21:52:06+08:00",
+        "seconds": {
+          "teacher_preparation": 620,
+          "wall": 11873,
+          "test_review": 5782,
+          "unconfirmed": 4645,
+          "main": 5471
+        },
+        "student_interval_upper_bound_minutes": 187.55,
+        "net_effective_minutes": null,
+        "estimated_short_intervals_seconds": 6608,
+        "note": "单元切换、问答间隔按采样估算。三段长间隔及收口前64秒未核实，不直接折为有效学习。"
+      }
     }
   ]
 }

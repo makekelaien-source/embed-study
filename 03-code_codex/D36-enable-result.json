@@ -1,0 +1,12 @@
+[
+  [
+    "",
+    1,
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp_7fntl1p\\reg.c: In function 'main':\nC:\\Users\\Admin\\AppData\\Local\\Temp\\tmp_7fntl1p\\reg.c:7:24: error: expected ';' before 'printf'\n    7 | REG(T4+0x20) |= (1u<<4)\n      |                        ^\n      |                        ;\n    8 | printf(\"%02x -> %"
+  ],
+  [
+    ";",
+    0,
+    "00 -> 10\n01 -> 11\n03 -> 13\n11 -> 11\n"
+  ]
+]

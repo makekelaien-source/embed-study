@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "D36-periodic-report.c": "a1d0559e2ef4ccf9bdc785a88b67e85db6d232362c2f2453858ad6679bfe13ad",
+    "D30-periodic-types.h": "8fbfcca90a221243799ccd3e06ec6bf3b91db91d9a10a6b5c58e636bb8ea6138",
+    "D36-report-test.c": "1ce0b971969a58001f70d42c836484dd42914f2f43777a094974633b239f7f1d"
+  },
+  "cmd": [
+    "gcc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "D36-periodic-report.c",
+    "D36-report-test.c"
+  ],
+  "build_exit": 1,
+  "stderr": "D36-periodic-report.c: In function 'periodic_report':\nD36-periodic-report.c:8:17: error: assignment to 'uint32_t *' {aka 'unsigned int *'} from 'uint32_t' {aka 'unsigned int'} makes pointer from integer without a cast [-Wint-conversion]\n    8 |         skipped = (now_ms-job->last_ms) / job->period_ms;\n      |                 ^\nD36-periodic-report.c:9:34: error: invalid operands to binary * (have 'uint32_t *' {aka 'unsigned int *'} and 'uint32_t' {aka 'unsigned int'})\n    9 |         job->last_ms += (skipped * job->period_ms);\n      |                                  ^ ~~~~~~~~~~~~~~\n      |                                       |\n      |                                       uint32_t {aka unsigned int}\n",
+  "tests_run": 0
+}
