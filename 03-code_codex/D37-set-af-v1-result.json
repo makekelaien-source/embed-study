@@ -1,0 +1,22 @@
+{
+  "sha256": "11f81c699386eaa6395de7b745f7019bb402718cb760f9d90ac59f8e5f91493d",
+  "flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic"
+  ],
+  "original": [
+    1,
+    "03-code_codex\\D37-set-af-v1.c:3:20: error: conversion from 'long long unsigned int' to 'unsigned int' changes value from '30601641984' to '536870912' [-Werror=overflow]\n    3 | uint32_t afr[2] = {0x720000000u, 0xFFFFFFFu};\n      |                    ^~~~~~~~~~~~\ncc1.exe: all warnings being treated as errors\n"
+  ],
+  "function_only": [
+    0,
+    ""
+  ],
+  "tests": [
+    1,
+    "7 2 22000000 2FFFFFFF FAIL\r\n9 2 72000000 FFFFFF2F PASS\r\n13 1 72000000 FF1FFFFF PASS\r\n8 0 72000000 FFFFFFF0 PASS\r\n"
+  ]
+}

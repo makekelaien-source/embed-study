@@ -9563,6 +9563,717 @@
         "estimated_short_intervals_seconds": 6608,
         "note": "单元切换、问答间隔按采样估算。三段长间隔及收口前64秒未核实，不直接折为有效学习。"
       }
+    },
+    {
+      "date": "2026-12-23",
+      "lesson": "D37",
+      "started_at": "2026-12-23T12:49:37+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-23T12:49:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对上次断点、L8 计划、课堂纠错及工程宏，预检 D37 原例与复用条件变式。",
+          "ended_at": "2026-12-23T12:51:20+08:00"
+        },
+        {
+          "started_at": "2026-12-23T12:51:20+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "首答「10011 CH2本来就关着」。二进制与初态相符，通道 2 使能状态误判。",
+          "ended_at": "2026-12-23T12:54:08+08:00"
+        },
+        {
+          "started_at": "2026-12-23T12:54:08+08:00",
+          "ended_at": "2026-12-23T12:54:20+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原值逐位核对与课堂反馈。"
+        },
+        {
+          "started_at": "2026-12-23T12:54:20+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生指出教师又遗漏前因后果，原追问撤回，区间用途未确认，不计作答估计。",
+          "ended_at": "2026-12-23T12:56:05+08:00"
+        },
+        {
+          "started_at": "2026-12-23T12:56:05+08:00",
+          "ended_at": "2026-12-23T12:57:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师纠错，查真实写入与芯片参考手册，复算 32 位模拟值，修订原检查。"
+        },
+        {
+          "started_at": "2026-12-23T12:57:33+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "区分初始化、实际试动代码、纸上另设初值及使能含义。教师补讲。",
+          "ended_at": "2026-12-23T12:58:59+08:00"
+        },
+        {
+          "started_at": "2026-12-23T12:58:59+08:00",
+          "ended_at": "2026-12-23T12:59:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对引脚复用表和示例。"
+        },
+        {
+          "started_at": "2026-12-23T12:59:14+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "独立判断 PB7 误选 AF7 时改比较值不能恢复定时器输出。串口方向和有效电平待澄清。",
+          "ended_at": "2026-12-23T13:05:01+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:05:01+08:00",
+          "ended_at": "2026-12-23T13:05:15+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对引脚方向和模型三组结果"
+        },
+        {
+          "started_at": "2026-12-23T13:05:15+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "独立指出 0x01 仅允许通道 1，是否符合预期取决于目标。追问 AF 是否为外设。",
+          "ended_at": "2026-12-23T13:07:26+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:07:26+08:00",
+          "ended_at": "2026-12-23T13:07:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对条件和两组使能位，修订检查。"
+        },
+        {
+          "started_at": "2026-12-23T13:07:37+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "只改 PB7 的复用时，学生预测定时器不会继续计数，能概括每脚可选多个外设功能，追问 GPIO 输入、推挽和开漏的层级。",
+          "ended_at": "2026-12-23T13:09:52+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:09:52+08:00",
+          "ended_at": "2026-12-23T13:10:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查手册输出类型及复用模式"
+        },
+        {
+          "started_at": "2026-12-23T13:10:10+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生区分直接写电平与固件设占空比。原问“谁决定”未分设定目标和执行边沿。",
+          "ended_at": "2026-12-23T13:13:15+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:13:15+08:00",
+          "ended_at": "2026-12-23T13:13:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核两组时序"
+        },
+        {
+          "started_at": "2026-12-23T13:13:25+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生原答 CRR，正确拼写 CCR。题面未定轴，俯仰对应 CCR1，横滚对应 CCR2。未独立指定通道。",
+          "ended_at": "2026-12-23T13:14:42+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:14:42+08:00",
+          "ended_at": "2026-12-23T13:14:51+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核两处寄存器偏移"
+        },
+        {
+          "started_at": "2026-12-23T13:14:51+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "复用字段宽度首答“7位 8个”，8 个指代未明确。",
+          "ended_at": "2026-12-23T13:18:15+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:18:15+08:00",
+          "ended_at": "2026-12-23T13:18:23+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对字段宽度"
+        },
+        {
+          "started_at": "2026-12-23T13:18:23+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生表示完全听不懂。教师从单脚编号跨到整组排布，撤回剩余 8 脚问题，回到一根线，理解待核。",
+          "ended_at": "2026-12-23T13:21:44+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:21:44+08:00",
+          "ended_at": "2026-12-23T13:21:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "重排例子"
+        },
+        {
+          "started_at": "2026-12-23T13:21:53+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "单脚讲解后正确区分 PB7 的引脚号 7 和 AF2 的功能号 2，对应定时器。",
+          "ended_at": "2026-12-23T13:22:41+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:22:41+08:00",
+          "ended_at": "2026-12-23T13:22:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对例子"
+        },
+        {
+          "started_at": "2026-12-23T13:22:48+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "给出 AF2 示例后学生正确回答 PB7 选 AF7 写 0111。",
+          "ended_at": "2026-12-23T13:24:04+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:24:04+08:00",
+          "ended_at": "2026-12-23T13:24:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对字段次序"
+        },
+        {
+          "started_at": "2026-12-23T13:24:11+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生答 00100010 正确，主动区分编码容量与实际硬件映射。",
+          "ended_at": "2026-12-23T13:25:21+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:25:21+08:00",
+          "ended_at": "2026-12-23T13:25:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核实厂商表 9"
+        },
+        {
+          "started_at": "2026-12-23T13:25:39+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "编码空间与实际复用映射",
+          "ended_at": "2026-12-23T13:29:52+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:29:52+08:00",
+          "ended_at": "2026-12-23T13:30:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对字段及单元证据"
+        },
+        {
+          "started_at": "2026-12-23T13:30:02+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "PB7 定位自主答 2u << 7 * 4，乘法优先，正确。",
+          "ended_at": "2026-12-23T13:32:40+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:32:40+08:00",
+          "ended_at": "2026-12-23T13:32:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "验证移位表达式"
+        },
+        {
+          "started_at": "2026-12-23T13:32:48+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "独立答 0111，主动给出先清四位再写 AF2 的两句核心。",
+          "ended_at": "2026-12-23T13:38:52+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:38:52+08:00",
+          "ended_at": "2026-12-23T13:39:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师四组模拟"
+        },
+        {
+          "started_at": "2026-12-23T13:39:02+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "PB9 正确选择 AFRH 并写 2u<<(9-8) * 4，教师严格 C11 运行得到 00000020。",
+          "ended_at": "2026-12-23T13:40:25+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:40:25+08:00",
+          "ended_at": "2026-12-23T13:40:32+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 PB9 移位"
+        },
+        {
+          "started_at": "2026-12-23T13:40:32+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "PB13 独立答 AFRH、余数 5，初答左移五位，提示区分格数位数后答 20 正确。",
+          "ended_at": "2026-12-23T13:44:53+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:44:53+08:00",
+          "ended_at": "2026-12-23T13:45:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核验字段，准备空文件和用例"
+        },
+        {
+          "started_at": "2026-12-23T13:45:03+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "set_af v1 掩码移位正确。原文件全局初值超宽，严格 C11 退出 1。临时仅隔离全局数组，原函数严格编译退出 0，四组测试 3/4，退出 1。PB7 误改高寄存器为 2FFFFFFF。",
+          "ended_at": "2026-12-23T13:52:25+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:52:25+08:00",
+          "ended_at": "2026-12-23T13:52:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原稿与独立测试"
+        },
+        {
+          "started_at": "2026-12-23T13:52:59+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "D37 13:54:49 第三单元，set_af v2。学生独立写位运算，经 H2 指出无条件写后本人加 else、修正初值。教师严格 C11 原组 4/4，非对称初值下 16×16 组字段 256/256，均退出 0。非实机。12月28日至1月1日独立迁移。接按键事件与输出许可。",
+          "ended_at": "2026-12-23T13:54:49+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:54:49+08:00",
+          "ended_at": "2026-12-23T13:55:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验与记录"
+        },
+        {
+          "started_at": "2026-12-23T13:55:09+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生主动提出从引脚电平的持续时间识别抖动。未确认休息，未计入实学。",
+          "ended_at": "2026-12-23T13:57:37+08:00"
+        },
+        {
+          "started_at": "2026-12-23T13:57:37+08:00",
+          "ended_at": "2026-12-23T13:57:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对旧实现与真实固件"
+        },
+        {
+          "started_at": "2026-12-23T13:57:54+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生独立答 A 事件、B 状态。",
+          "ended_at": "2026-12-23T14:00:05+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:00:05+08:00",
+          "ended_at": "2026-12-23T14:00:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对事件与状态"
+        },
+        {
+          "started_at": "2026-12-23T14:00:13+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生提出记录一次按下事件。若事件以校准后真实稳定样本的 1 到 0 为准且松开清许可，方案成立。首次采样基准待核。",
+          "ended_at": "2026-12-23T14:02:09+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:02:09+08:00",
+          "ended_at": "2026-12-23T14:02:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对事件方案"
+        },
+        {
+          "started_at": "2026-12-23T14:02:17+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生指出不回 1 是按住。教师前问按下事件指 1→0，未明确学生是否指完整按放。D29 key_released 原函数实测 previous=1，输入 0001001 返回 0001001，前三次无释放事件。",
+          "ended_at": "2026-12-23T14:06:01+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:06:01+08:00",
+          "ended_at": "2026-12-23T14:06:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验 D29 松开事件"
+        },
+        {
+          "started_at": "2026-12-23T14:06:13+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "D37 14:08 教师纠错。学生明确“检测到按下即下降沿，才开始执行”，独立方案成立。撤回教师关于需要先检测松开沿的推断。人为预置 1 是教师另设的错误实现，非学生条件。校准后仅比较相邻真实稳定样本，复核 000 无下降沿，00010 和 110 均仅最后一次有下降沿。无需完整按放或单独识别上升沿。未验实机。",
+          "ended_at": "2026-12-23T14:08:03+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:08:03+08:00",
+          "ended_at": "2026-12-23T14:08:14+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "纠正对下降沿方案的误读"
+        },
+        {
+          "started_at": "2026-12-23T14:08:14+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "按下降沿启动，按住维持，松开撤销",
+          "ended_at": "2026-12-23T14:08:46+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:08:46+08:00",
+          "ended_at": "2026-12-23T14:08:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备双通道选例"
+        },
+        {
+          "started_at": "2026-12-23T14:08:56+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "两路接头归属与独立变化",
+          "ended_at": "2026-12-23T14:10:52+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:10:52+08:00",
+          "ended_at": "2026-12-23T14:10:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核线序"
+        },
+        {
+          "started_at": "2026-12-23T14:10:59+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "非对称输入诊断",
+          "ended_at": "2026-12-23T14:15:31+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:15:31+08:00",
+          "ended_at": "2026-12-23T14:15:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "比对两种读回情境"
+        },
+        {
+          "started_at": "2026-12-23T14:15:39+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生独立提出写前看 p、r，写后看两个寄存器。学生确认这 11 分 49 秒中休息了一会儿，具体时长不明，整段从估算排除。",
+          "ended_at": "2026-12-23T14:27:28+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:27:28+08:00",
+          "ended_at": "2026-12-23T14:27:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对源码落点"
+        },
+        {
+          "started_at": "2026-12-23T14:27:37+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "写前写后断点选择",
+          "ended_at": "2026-12-23T14:29:32+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:29:32+08:00",
+          "ended_at": "2026-12-23T14:29:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师观察点示例实测"
+        },
+        {
+          "started_at": "2026-12-23T14:29:54+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "单路诊断与观察点",
+          "ended_at": "2026-12-23T14:31:46+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:31:46+08:00",
+          "ended_at": "2026-12-23T14:31:58+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "主机 GDB 对照与故障注入"
+        },
+        {
+          "started_at": "2026-12-23T14:31:58+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "双路覆盖故障定位",
+          "ended_at": "2026-12-23T14:35:02+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:35:02+08:00",
+          "ended_at": "2026-12-23T14:35:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "同一源码检查两个对象"
+        },
+        {
+          "started_at": "2026-12-23T14:35:25+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "区分目标与输出",
+          "ended_at": "2026-12-23T14:35:54+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:35:54+08:00",
+          "ended_at": "2026-12-23T14:36:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "调用栈示例实测"
+        },
+        {
+          "started_at": "2026-12-23T14:36:11+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生指出 pitch_task 带入 1500 使第二次 apply 写 1200、1500，建议重写。教师补充副本过时，临时只调整保存顺序，GDB 对 1700、1600 原版均回 1500，调整后两例保留新值。学生确认14分15秒中含休息，未拆分，整段暂不计入。",
+          "ended_at": "2026-12-23T14:50:26+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:50:26+08:00",
+          "ended_at": "2026-12-23T14:50:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "四组主机复验"
+        },
+        {
+          "started_at": "2026-12-23T14:50:44+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "副本与写入时机",
+          "ended_at": "2026-12-23T14:51:47+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:51:47+08:00",
+          "ended_at": "2026-12-23T14:52:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核算休息及复盘证据"
+        },
+        {
+          "started_at": "2026-12-23T14:52:17+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "复盘第1题独立答可继续输出、20毫秒、7.5% 正确，教师补 5 个周期时长及硬件比较原因。",
+          "ended_at": "2026-12-23T14:58:10+08:00"
+        },
+        {
+          "started_at": "2026-12-23T14:58:10+08:00",
+          "ended_at": "2026-12-23T14:58:18+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对时间和占空比"
+        },
+        {
+          "started_at": "2026-12-23T14:58:18+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "复盘第2题正确区分内部计数、波形与 PB7 串口接收路径。补充复用模式不变，只换功能。14:58:18 至 17:20:36 长间隔待核，暂不计有效时间。",
+          "ended_at": "2026-12-23T17:20:36+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:20:36+08:00",
+          "ended_at": "2026-12-23T17:20:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对复用模式与功能"
+        },
+        {
+          "started_at": "2026-12-23T17:20:44+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "复盘第3题推挽高正确。开漏写 1 答 GND，需区分高阻释放与接地。提出上拉方向正确，补充经电阻接合适的 3.3V 电源。",
+          "ended_at": "2026-12-23T17:23:14+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:23:14+08:00",
+          "ended_at": "2026-12-23T17:23:22+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对开漏释放"
+        },
+        {
+          "started_at": "2026-12-23T17:23:22+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生正确指出开漏引脚直连 3.3 V 再写 0 会短路。仅纸上推演。",
+          "ended_at": "2026-12-23T17:24:36+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:24:36+08:00",
+          "ended_at": "2026-12-23T17:25:01+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对开漏输出电路"
+        },
+        {
+          "started_at": "2026-12-23T17:25:01+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "复盘第4题独立判断一方拉低全线低、上拉限流、A 高阻。教师澄清同一节点电势相同，A 输出级高阻不代表线路悬空。",
+          "ended_at": "2026-12-23T17:28:44+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:28:44+08:00",
+          "ended_at": "2026-12-23T17:28:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对线路和驱动状态"
+        },
+        {
+          "started_at": "2026-12-23T17:28:52+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "复盘第5题独立判断推挽相反输出形成绕过上拉电阻的低阻通路。仅纸面推演。",
+          "ended_at": "2026-12-23T17:29:46+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:29:46+08:00",
+          "ended_at": "2026-12-23T17:30:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对输出争用"
+        },
+        {
+          "started_at": "2026-12-23T17:30:02+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "PB10 独立选 afr[1]、组内编号 2。学生反馈计算量大，教师改用一位十六进制对应四位二进制，示范右数第三位 F 改 4，左移 8 位，复算 0xABCDE412。",
+          "ended_at": "2026-12-23T17:33:35+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:33:35+08:00",
+          "ended_at": "2026-12-23T17:33:43+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "校验十六进制"
+        },
+        {
+          "started_at": "2026-12-23T17:33:43+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生表示明白十六进制读取方法，待迁移。",
+          "ended_at": "2026-12-23T17:34:37+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:34:37+08:00",
+          "ended_at": "2026-12-23T17:34:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对复盘条件"
+        },
+        {
+          "started_at": "2026-12-23T17:34:44+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "D37 复盘第7题，学生独立定位 AFRL 的 PB7 应选 AF2 并提出测 PB7 波形。教师区分引脚号与位号，补完整 0x22000000 和两路验收标准。纸面诊断，未实测。",
+          "ended_at": "2026-12-23T17:38:15+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:38:15+08:00",
+          "ended_at": "2026-12-23T17:38:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对第七题验收"
+        },
+        {
+          "started_at": "2026-12-23T17:38:24+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生请求总结寄存器，复盘继续。",
+          "ended_at": "2026-12-23T17:41:02+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:41:02+08:00",
+          "ended_at": "2026-12-23T17:41:45+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查册编制寄存器速查"
+        },
+        {
+          "started_at": "2026-12-23T17:41:45+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生追问寄存器的物理元件与构成。",
+          "ended_at": "2026-12-23T17:46:07+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:46:07+08:00",
+          "ended_at": "2026-12-23T17:46:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对静态存储模型"
+        },
+        {
+          "started_at": "2026-12-23T17:46:24+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生概括为多个触发器并联，询问是否差别只在外设。",
+          "ended_at": "2026-12-23T17:49:06+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:49:06+08:00",
+          "ended_at": "2026-12-23T17:49:16+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对两种写语义"
+        },
+        {
+          "started_at": "2026-12-23T17:49:16+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "追问 PB7 与多功能选择电路的物理连接。",
+          "ended_at": "2026-12-23T17:52:05+08:00"
+        },
+        {
+          "started_at": "2026-12-23T17:52:05+08:00",
+          "ended_at": "2026-12-23T17:52:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核图 20"
+        },
+        {
+          "started_at": "2026-12-23T17:52:21+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "PB7 物理连接",
+          "ended_at": "2026-12-23T17:58:33+08:00"
+        }
+      ],
+      "ended_at": "2026-12-23T17:58:33+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-23T17:58:33+08:00",
+        "seconds": {
+          "teacher_preparation": 823,
+          "test_review": 2897,
+          "unconfirmed": 10355,
+          "main": 4461,
+          "wall": 18536
+        },
+        "estimated_short_intervals_seconds": 7358,
+        "net_effective_minutes": null,
+        "note": "主线与复盘按短段估计。未拆分区间不当作学习或全休。"
+      }
     }
   ]
 }
