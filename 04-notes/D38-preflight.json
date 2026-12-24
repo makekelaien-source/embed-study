@@ -1,6 +1,0 @@
-{
-  "environment": "Ubuntu-24.04 Bash",
-  "sha256": "4f9f8600a64b16713ef32c34070d964e13dc444605773665c9e89cf04350fcec",
-  "stdout": "0\ntotal=0 stages=0 1 0\n0\ntotal=1 stages=0 1 0\n",
-  "exit": 0
-}
