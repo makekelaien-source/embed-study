@@ -1,0 +1,39 @@
+D37 original SHA256 9c63b431d94299b295b6a7336156573585f76e32e15dd5f67a1db88df297f649
+gcc -std=c11 -g -O0 -Wall -Wextra -Werror -pedantic D37-writers.c -o writers.exe
+(gdb) start
+Temporary breakpoint 1 at 0x1400017ce: file D37-writers.c, line 21.
+[New Thread 26220.0x12a0 (id 2)]
+
+Thread 1 hit Temporary breakpoint 1, main () at D37-writers.c:21
+21	    unsigned saved_roll = pulse[1];
+(gdb) watch pulse[1]
+Hardware watchpoint 2: pulse[1]
+(gdb) continue
+
+Thread 1 hit Hardware watchpoint 2: pulse[1]
+
+Old value = 1500
+New value = 1700
+apply (pitch=1500, roll=1700) at D37-writers.c:7
+7	}
+(gdb) bt
+#0  apply (pitch=1500, roll=1700) at D37-writers.c:7
+#1  0x00007ff68e9a1799 in roll_task () at D37-writers.c:11
+#2  0x00007ff68e9a17dc in main () at D37-writers.c:22
+(gdb) continue
+
+Thread 1 hit Hardware watchpoint 2: pulse[1]
+
+Old value = 1700
+New value = 1500
+apply (pitch=1200, roll=1500) at D37-writers.c:7
+7	}
+(gdb) bt
+#0  apply (pitch=1200, roll=1500) at D37-writers.c:7
+#1  0x00007ff68e9a17ba in pitch_task (saved_roll=1500) at D37-writers.c:16
+#2  0x00007ff68e9a17e6 in main () at D37-writers.c:23
+(gdb) continue
+[Thread 26220.0x12a0 (id 2) exited with code 0]
+[Inferior 1 (process 26220) exited normally]
+
+GDB exit 0

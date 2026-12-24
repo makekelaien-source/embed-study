@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "empty",
+    "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > draft.txt\nsearch=${PIPESTATUS[0]} count=${PIPESTATUS[1]}\nprintf 'search=%s count=%s\\n' \"$search\" \"$count\"\n",
+    "stdout": "search=1 count=0\n",
+    "stderr": "",
+    "script_rc": 0,
+    "draft": "0\n"
+  },
+  {
+    "kind": "two",
+    "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > draft.txt\nsearch=${PIPESTATUS[0]} count=${PIPESTATUS[1]}\nprintf 'search=%s count=%s\\n' \"$search\" \"$count\"\n",
+    "stdout": "search=0 count=0\n",
+    "stderr": "",
+    "script_rc": 0,
+    "draft": "2\n"
+  },
+  {
+    "kind": "blocked",
+    "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > draft.txt\nsearch=${PIPESTATUS[0]} count=${PIPESTATUS[1]}\nprintf 'search=%s count=%s\\n' \"$search\" \"$count\"\n",
+    "stdout": "search=1 count=1\n",
+    "stderr": "bash: line 3: draft.txt: Is a directory\n",
+    "script_rc": 0,
+    "draft": null
+  },
+  {
+    "kind": "full",
+    "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > /dev/full\nsearch=${PIPESTATUS[0]} count=${PIPESTATUS[1]}\nprintf 'search=%s count=%s\\n' \"$search\" \"$count\"\n",
+    "stdout": "search=1 count=1\n",
+    "stderr": "wc: write error\n",
+    "script_rc": 0,
+    "draft": null
+  },
+  {
+    "kind": "read-error",
+    "script": "wc -l .\n",
+    "stdout": "0 .\n",
+    "stderr": "wc: .: Is a directory\n",
+    "script_rc": 1,
+    "draft": null
+  }
+]

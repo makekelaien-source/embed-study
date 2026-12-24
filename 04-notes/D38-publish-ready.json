@@ -1,0 +1,8 @@
+{
+  "cmd": "mv -T draft.txt report.txt && echo READY",
+  "draft": "2\n",
+  "empty_dir": true,
+  "stdout": "",
+  "stderr": "mv: cannot overwrite directory 'report.txt' with non-directory\n",
+  "rc": 1
+}

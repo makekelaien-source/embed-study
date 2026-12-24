@@ -1,0 +1,70 @@
+{
+  "temporary_root": "/tmp/d38-ccdwbrh6",
+  "programs": {
+    "bash": "/usr/bin/bash",
+    "grep": "/usr/bin/grep",
+    "wc": "/usr/bin/wc"
+  },
+  "command": [
+    "bash",
+    "/tmp/d38-ccdwbrh6/project/D38-report-draft.sh"
+  ],
+  "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > draft.txt\nprintf 'total=%s stages=%s\\n' \"$?\" \"${PIPESTATUS[*]}\"\n",
+  "sha256": "869548e902ca5fd82e9459a6d32804d704023c2774fbef9d3ea805e93e11645e",
+  "cases": [
+    {
+      "name": "A",
+      "cwd": "/tmp/d38-ccdwbrh6/project",
+      "initial": {
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/report.txt": "OLD\n"
+      },
+      "stdout": "total=0 stages=0 0\n",
+      "stderr": "",
+      "shell_exit": 0,
+      "final": {
+        "project/draft.txt": "2\n",
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/read.err": "",
+        "project/report.txt": "OLD\n"
+      }
+    },
+    {
+      "name": "B",
+      "cwd": "/tmp/d38-ccdwbrh6/job",
+      "initial": {
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/report.txt": "OLD\n"
+      },
+      "stdout": "total=2 stages=2 0\n",
+      "stderr": "",
+      "shell_exit": 0,
+      "final": {
+        "job/draft.txt": "0\n",
+        "job/read.err": "grep: motion.log: No such file or directory\n",
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/report.txt": "OLD\n"
+      }
+    },
+    {
+      "name": "C",
+      "cwd": "/tmp/d38-ccdwbrh6/job",
+      "initial": {
+        "job/motion.log": "motion=on\n",
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/report.txt": "OLD\n"
+      },
+      "stdout": "total=0 stages=0 0\n",
+      "stderr": "",
+      "shell_exit": 0,
+      "final": {
+        "job/draft.txt": "1\n",
+        "job/motion.log": "motion=on\n",
+        "job/read.err": "",
+        "project/motion.log": "motion=on\nmotion=off\nmotion=on\n",
+        "project/report.txt": "OLD\n"
+      }
+    }
+  ],
+  "host_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

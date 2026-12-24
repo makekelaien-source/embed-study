@@ -1,0 +1,64 @@
+{
+  "script": "set +e\nset -o pipefail\ngrep 'motion=on' motion.log 2>read.err | wc -l > draft.txt\nprintf 'total=%s stages=%s\\n' \"$?\" \"${PIPESTATUS[*]}\"\n",
+  "sha256": "869548e902ca5fd82e9459a6d32804d704023c2774fbef9d3ea805e93e11645e",
+  "environment": "Ubuntu-24.04 Bash; isolated new directories; check grep alone and the original script with the same input",
+  "cases": [
+    {
+      "name": "empty",
+      "log_exists": true,
+      "bytes": 0,
+      "input": "",
+      "grep_stdout": "",
+      "grep_stderr": "",
+      "grep_exit": 1,
+      "script_stdout": "total=1 stages=1 0\n",
+      "script_stderr": "",
+      "script_exit": 0,
+      "read_err": "",
+      "draft": "0\n"
+    },
+    {
+      "name": "missing",
+      "log_exists": false,
+      "bytes": null,
+      "input": null,
+      "grep_stdout": "",
+      "grep_stderr": "grep: motion.log: No such file or directory\n",
+      "grep_exit": 2,
+      "script_stdout": "total=2 stages=2 0\n",
+      "script_stderr": "",
+      "script_exit": 0,
+      "read_err": "grep: motion.log: No such file or directory\n",
+      "draft": "0\n"
+    },
+    {
+      "name": "no-match",
+      "log_exists": true,
+      "bytes": 11,
+      "input": "motion=off\n",
+      "grep_stdout": "",
+      "grep_stderr": "",
+      "grep_exit": 1,
+      "script_stdout": "total=1 stages=1 0\n",
+      "script_stderr": "",
+      "script_exit": 0,
+      "read_err": "",
+      "draft": "0\n"
+    },
+    {
+      "name": "match",
+      "log_exists": true,
+      "bytes": 10,
+      "input": "motion=on\n",
+      "grep_stdout": "motion=on\n",
+      "grep_stderr": "",
+      "grep_exit": 0,
+      "script_stdout": "total=0 stages=0 0\n",
+      "script_stderr": "",
+      "script_exit": 0,
+      "read_err": "",
+      "draft": "1\n"
+    }
+  ],
+  "host_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

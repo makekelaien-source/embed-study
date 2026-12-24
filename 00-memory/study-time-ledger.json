@@ -10274,6 +10274,525 @@
         "net_effective_minutes": null,
         "note": "主线与复盘按短段估计。未拆分区间不当作学习或全休。"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "lesson": "D38",
+      "started_at": "2026-12-24T11:28:51+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-24T11:28:51+08:00",
+          "ended_at": "2026-12-24T11:30:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 D37 断点、原例、观察点记录、L8 和 D38 预检回执。"
+        },
+        {
+          "started_at": "2026-12-24T11:30:05+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "首答记得 watch 后 continue 捕捉下一次变化，未明说如何辨认调用者。",
+          "ended_at": "2026-12-24T11:36:09+08:00"
+        },
+        {
+          "started_at": "2026-12-24T11:36:09+08:00",
+          "ended_at": "2026-12-24T11:37:20+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原课堂记录，在主机分开验证 continue、bt 及保存顺序变式。"
+        },
+        {
+          "started_at": "2026-12-24T11:37:20+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "学生辨认两次 apply 调用及来源，普通观察点次数未明确。",
+          "ended_at": "2026-12-24T11:39:07+08:00"
+        },
+        {
+          "started_at": "2026-12-24T11:39:07+08:00",
+          "ended_at": "2026-12-24T11:40:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "同一程序内同时实测断点和观察点，更新复习单元和 Linux 入口。"
+        },
+        {
+          "started_at": "2026-12-24T11:40:03+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "已讲管道首轮预测条件，学生追问上一单元同值写入的显示，管道题未答。",
+          "ended_at": "2026-12-24T11:41:09+08:00"
+        },
+        {
+          "started_at": "2026-12-24T11:41:09+08:00",
+          "ended_at": "2026-12-24T11:41:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 GDB 官方手册并在同一变式前后取值实测普通 watch 的输出。"
+        },
+        {
+          "started_at": "2026-12-24T11:41:39+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "同值写入追问后学生提出栈与相关术语问题。",
+          "ended_at": "2026-12-24T11:44:03+08:00"
+        },
+        {
+          "started_at": "2026-12-24T11:44:03+08:00",
+          "ended_at": "2026-12-24T11:45:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对栈及 GDB 回溯定义，用同一变式验证七处调用与返回时的实际栈帧。"
+        },
+        {
+          "started_at": "2026-12-24T11:45:10+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "栈讲解后 10 分 34 秒待核，是否含休息未确认，暂不计入有效时间。",
+          "ended_at": "2026-12-24T11:55:44+08:00"
+        },
+        {
+          "started_at": "2026-12-24T11:55:44+08:00",
+          "ended_at": "2026-12-24T11:55:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "记录插问、区分技术栈与调用栈。"
+        },
+        {
+          "started_at": "2026-12-24T11:55:53+08:00",
+          "category": "computer_basics",
+          "effective_minutes": null,
+          "note": "全栈插问结束，学生回到 Bash 题，单独的 0 未标明对象。",
+          "ended_at": "2026-12-24T12:03:07+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:03:07+08:00",
+          "ended_at": "2026-12-24T12:03:38+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 Bash 内建命令、同一状态打印连续两次及三段原例。"
+        },
+        {
+          "started_at": "2026-12-24T12:03:38+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "本人正确指出管道把 printf 的输出送给 grep，所以 printf 不直接打印到终端。",
+          "ended_at": "2026-12-24T12:05:34+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:05:34+08:00",
+          "ended_at": "2026-12-24T12:05:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "固定输入实测单命令、无匹配、有匹配和追加计数四例。"
+        },
+        {
+          "started_at": "2026-12-24T12:05:56+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生两轮均答对计数与整体状态，逐段写 010，实际分隔为空格。",
+          "ended_at": "2026-12-24T12:08:49+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:08:49+08:00",
+          "ended_at": "2026-12-24T12:09:51+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "重新运行原脚本及独立目录三例，核验输出与错误文件，保存第二单元。"
+        },
+        {
+          "started_at": "2026-12-24T12:09:51+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "独立判断 A 允许写 0、B 因 cat 失败保留旧报告，追问普通管道传正确内容还是特定输出。",
+          "ended_at": "2026-12-24T12:18:53+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:18:53+08:00",
+          "ended_at": "2026-12-24T12:19:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师控制输入不变，验证同一 cat 同时输出数据和诊断的五种管道及错误文件结果。"
+        },
+        {
+          "started_at": "2026-12-24T12:19:29+08:00",
+          "category": "language_tools",
+          "effective_minutes": 12.383333333333333,
+          "confirmed_seconds": 743,
+          "note": "12:36:17 学生确认此段 12 分 23 秒在独立思考。本人答对末段错误重定向，主动提出用输入重定向简化。",
+          "ended_at": "2026-12-24T12:31:52+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:31:52+08:00",
+          "ended_at": "2026-12-24T12:32:34+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师对比相同文件条件下的三种输入方式与重定向顺序。"
+        },
+        {
+          "started_at": "2026-12-24T12:32:34+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生确认早前间隔在独立思考，要求接着讲。",
+          "ended_at": "2026-12-24T12:36:17+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:36:17+08:00",
+          "ended_at": "2026-12-24T12:37:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对独立思考采时，临时目录实测重定向顺序及报告保护案例。"
+        },
+        {
+          "started_at": "2026-12-24T12:37:05+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "判断旧报告被覆盖，仍误以为诊断文字会送到 wc。",
+          "ended_at": "2026-12-24T12:46:25+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:46:25+08:00",
+          "ended_at": "2026-12-24T12:47:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原脚本与草稿口头诊断示例各三个条件复验，核对报错、计数和文件。"
+        },
+        {
+          "started_at": "2026-12-24T12:47:04+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "第五题本人正确判定草稿、逐段退出状态、整体状态与发布决策 3/3。",
+          "ended_at": "2026-12-24T12:51:30+08:00"
+        },
+        {
+          "started_at": "2026-12-24T12:51:30+08:00",
+          "ended_at": "2026-12-24T12:52:51+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对口头预测与原回执，D33 迁移例在独立临时目录实测，完成第三单元留证。"
+        },
+        {
+          "started_at": "2026-12-24T12:52:51+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第六题路径、草稿、状态和是否可用均正确，15 分 26 秒待核。",
+          "ended_at": "2026-12-24T13:08:17+08:00"
+        },
+        {
+          "started_at": "2026-12-24T13:08:17+08:00",
+          "ended_at": "2026-12-24T13:09:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师验证同名等计数与目录切换条件的五组对照。"
+        },
+        {
+          "started_at": "2026-12-24T13:09:02+08:00",
+          "category": "language_tools",
+          "effective_minutes": null,
+          "note": "学生正确区分换行和条件执行，误以为 job 没有日志且 grep 失败不生成草稿。",
+          "ended_at": "2026-12-24T13:12:04+08:00"
+        },
+        {
+          "started_at": "2026-12-24T13:12:04+08:00",
+          "ended_at": "2026-12-24T13:12:49+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原始条件，在相同入口对比有无日志两个条件，验证父子进程状态。"
+        },
+        {
+          "started_at": "2026-12-24T13:12:49+08:00",
+          "category": "computer_basics",
+          "effective_minutes": null,
+          "note": "学生追问空文件、缺失和 grep 失败的区别，尚未回答外层命令。",
+          "ended_at": "2026-12-24T13:17:14+08:00"
+        },
+        {
+          "started_at": "2026-12-24T13:17:14+08:00",
+          "ended_at": "2026-12-24T13:17:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "独立对照零字节文件、缺失、无匹配和有匹配，核实原脚本与 grep 输出。"
+        },
+        {
+          "started_at": "2026-12-24T13:17:41+08:00",
+          "category": "computer_basics",
+          "effective_minutes": null,
+          "note": "学生正确预测最后 printf 成功，子脚本退出 0，外层会执行 echo。",
+          "ended_at": "2026-12-24T13:22:40+08:00"
+        },
+        {
+          "started_at": "2026-12-24T13:22:40+08:00",
+          "ended_at": "2026-12-24T13:23:27+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师对照原版及显式退出，验证四个输入、拆开赋值与保存过晚。"
+        },
+        {
+          "started_at": "2026-12-24T13:23:27+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第九题四项口头判断正确。间隔 27 分 25 秒待核。",
+          "ended_at": "2026-12-24T13:50:52+08:00"
+        },
+        {
+          "started_at": "2026-12-24T13:50:52+08:00",
+          "ended_at": "2026-12-24T13:52:43+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对第九题，创建空白学生文件和教师前置，预检六组目录及两组控制。"
+        },
+        {
+          "started_at": "2026-12-24T13:52:43+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "学生提交未完成第十题草稿并请求 Bash 条件判断补讲。20 分 36 秒分配待核。",
+          "ended_at": "2026-12-24T14:13:19+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:13:19+08:00",
+          "ended_at": "2026-12-24T14:15:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "保存草稿，独立检查语法、比较命令和分支示例。"
+        },
+        {
+          "started_at": "2026-12-24T14:15:50+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生复习条件判断后提交第二稿，估计 8 分 44 秒。",
+          "ended_at": "2026-12-24T14:24:34+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:24:34+08:00",
+          "ended_at": "2026-12-24T14:25:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "第二稿按六组原条件在临时目录检查，核对脚本状态、外层与路径，留存原稿。"
+        },
+        {
+          "started_at": "2026-12-24T14:25:29+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生第三稿，修订判断顺序并补齐比较命令，估计 1 分 24 秒。",
+          "ended_at": "2026-12-24T14:26:53+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:26:53+08:00",
+          "ended_at": "2026-12-24T14:27:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师复验原六组与六种状态，留存原稿与结果，补充教师遗漏的状态检查。"
+        },
+        {
+          "started_at": "2026-12-24T14:27:59+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "学生提交第四稿，移除对 search 的多余限制，估计 3 分 23 秒。",
+          "ended_at": "2026-12-24T14:31:22+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:31:22+08:00",
+          "ended_at": "2026-12-24T14:32:25+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复测六个文件场景与六组单独赋值并核实临时交换分支的对照，更新记录。"
+        },
+        {
+          "started_at": "2026-12-24T14:32:25+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "本人选出 2 1 反例并判断文件不变，两个版本退出状态说反，追问 wc 何时失败。",
+          "ended_at": "2026-12-24T14:38:11+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:38:11+08:00",
+          "ended_at": "2026-12-24T14:38:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核实两版退出值并对照五种 wc 输入与输出。"
+        },
+        {
+          "started_at": "2026-12-24T14:38:33+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "判断部分输出及更新，估计 3 分 23 秒。",
+          "ended_at": "2026-12-24T14:41:56+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:41:56+08:00",
+          "ended_at": "2026-12-24T14:42:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "模拟采集对照并核对报告。"
+        },
+        {
+          "started_at": "2026-12-24T14:42:30+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "末段无 0 的口头预测正确，15 分 07 秒待核。",
+          "ended_at": "2026-12-24T14:57:37+08:00"
+        },
+        {
+          "started_at": "2026-12-24T14:57:37+08:00",
+          "ended_at": "2026-12-24T14:58:07+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "准备逐行输入支架和算术示例，验证空输入和样本顺序。"
+        },
+        {
+          "started_at": "2026-12-24T14:58:07+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "学生完成统计第一稿，估计 8 分 40 秒。",
+          "ended_at": "2026-12-24T15:06:47+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:06:47+08:00",
+          "ended_at": "2026-12-24T15:07:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原稿语法、原核心六例及赋值对照。"
+        },
+        {
+          "started_at": "2026-12-24T15:07:12+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "第二稿分支与赋值，估计 3 分 01 秒。",
+          "ended_at": "2026-12-24T15:10:13+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:10:13+08:00",
+          "ended_at": "2026-12-24T15:10:35+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师在临时副本单独补 then，核实两种展开与脚本名。"
+        },
+        {
+          "started_at": "2026-12-24T15:10:35+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "学生第三稿，估计 1 分 36 秒。",
+          "ended_at": "2026-12-24T15:12:11+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:12:11+08:00",
+          "ended_at": "2026-12-24T15:12:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师按原脚本核对全部 23 步和 6 个最终值，验证末组换行数。"
+        },
+        {
+          "started_at": "2026-12-24T15:12:39+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "逐行读取与调试输出问题，分流题答 2、7，含讲解等待，净时待核。",
+          "ended_at": "2026-12-24T15:19:28+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:19:28+08:00",
+          "ended_at": "2026-12-24T15:19:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "用教师临时副本核对七行调试输出和管道结果。"
+        },
+        {
+          "started_at": "2026-12-24T15:19:50+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "本人澄清看漏换行位置。",
+          "ended_at": "2026-12-24T15:22:23+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:22:23+08:00",
+          "ended_at": "2026-12-24T15:22:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "验证三段管道对照。"
+        },
+        {
+          "started_at": "2026-12-24T15:22:40+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "第十四题判断发布正确，B 逐段顺序有误。",
+          "ended_at": "2026-12-24T15:26:22+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:26:22+08:00",
+          "ended_at": "2026-12-24T15:26:28+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原始两组记录。"
+        },
+        {
+          "started_at": "2026-12-24T15:26:28+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "三段规则漏合法无匹配，补充后表示理解，含讲解时间。",
+          "ended_at": "2026-12-24T15:29:00+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:29:00+08:00",
+          "ended_at": "2026-12-24T15:29:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "验证移动到普通文件和目录的四组结果。"
+        },
+        {
+          "started_at": "2026-12-24T15:29:21+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "第十六题四项预测正确。",
+          "ended_at": "2026-12-24T15:31:54+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:31:54+08:00",
+          "ended_at": "2026-12-24T15:32:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "临时目录实测完整命令。"
+        },
+        {
+          "started_at": "2026-12-24T15:32:04+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "第十六题反馈后询问 D38 内容进度。",
+          "ended_at": "2026-12-24T15:32:56+08:00"
+        },
+        {
+          "started_at": "2026-12-24T15:32:56+08:00",
+          "ended_at": "2026-12-24T15:33:01+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对八单元与学时，未收课。"
+        },
+        {
+          "started_at": "2026-12-24T15:33:01+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "Language design discussion and unmeasured reply time.",
+          "ended_at": "2026-12-24T15:37:05+08:00"
+        }
+      ],
+      "ended_at": "2026-12-24T15:37:05+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-24T15:37:05+08:00",
+        "seconds": {
+          "teacher_preparation": 1520,
+          "test_review": 2102,
+          "language_tools": 2871,
+          "unconfirmed": 5592,
+          "computer_basics": 998,
+          "main": 1014,
+          "algorithm": 797,
+          "wall": 14894
+        },
+        "estimated_short_intervals_seconds": 7782,
+        "net_effective_minutes": null,
+        "note": "Short-interval estimate only. Long gaps and final discussion unconfirmed."
+      }
     }
   ]
 }

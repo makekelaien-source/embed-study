@@ -1,0 +1,16 @@
+[
+  {
+    "collect": "printf 'motion=off\\n'\nexit 0\n",
+    "check": "set +e\nset -o pipefail\nbash collect.sh | grep 'motion=on' | wc -l > draft.txt\nprintf 'total=%s stages=%s\\n' \"$?\" \"${PIPESTATUS[*]}\"\n",
+    "out": "total=1 stages=0 1 0\n",
+    "err": "",
+    "draft": "0\n"
+  },
+  {
+    "collect": "printf 'motion=off\\n'\nexit 2\n",
+    "check": "set +e\nset -o pipefail\nbash collect.sh | grep 'motion=on' | wc -l > draft.txt\nprintf 'total=%s stages=%s\\n' \"$?\" \"${PIPESTATUS[*]}\"\n",
+    "out": "total=1 stages=2 1 0\n",
+    "err": "",
+    "draft": "0\n"
+  }
+]

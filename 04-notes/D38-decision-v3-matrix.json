@@ -1,0 +1,87 @@
+{
+  "host": "WSL Ubuntu-24.04 Bash LC_ALL=C",
+  "student_sha256": "d62dc5430a8c268825922516ed5897000cfeb3435e9fdae4a0503cbcc3f657a8",
+  "method": "Separate branch tests. Set search and count directly before the unmodified student code. No pipeline, no publication or report. Original A-F are kept as a separate test.",
+  "cases": [
+    {
+      "search": 0,
+      "count": 0,
+      "script": "search=0\ncount=0\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 0,
+      "actual": 0,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=0\n+ count=0\n+ test 0 -eq 1\n+ test 0 -eq 2\n+ test 0 -eq 1\n+ test 0 -eq 0\n+ exit 0\n",
+      "trace_rc": 0,
+      "passed": true,
+      "in_original_inputs": true
+    },
+    {
+      "search": 0,
+      "count": 1,
+      "script": "search=0\ncount=1\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 3,
+      "actual": 0,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=0\n+ count=1\n+ test 1 -eq 1\n+ test 0 -eq 2\n+ test 0 -eq 2\n+ test 1 -eq 1\n+ test 0 -eq 1\n+ test 0 -eq 0\n+ exit 0\n",
+      "trace_rc": 0,
+      "passed": false,
+      "in_original_inputs": false
+    },
+    {
+      "search": 1,
+      "count": 0,
+      "script": "search=1\ncount=0\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 0,
+      "actual": 0,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=1\n+ count=0\n+ test 0 -eq 1\n+ test 1 -eq 2\n+ test 0 -eq 1\n+ test 1 -eq 0\n+ test 1 -eq 1\n+ exit 0\n",
+      "trace_rc": 0,
+      "passed": true,
+      "in_original_inputs": true
+    },
+    {
+      "search": 1,
+      "count": 1,
+      "script": "search=1\ncount=1\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 3,
+      "actual": 3,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=1\n+ count=1\n+ test 1 -eq 1\n+ test 1 -eq 2\n+ test 1 -eq 2\n+ test 1 -eq 1\n+ test 1 -eq 1\n+ exit 3\n",
+      "trace_rc": 3,
+      "passed": true,
+      "in_original_inputs": true
+    },
+    {
+      "search": 2,
+      "count": 0,
+      "script": "search=2\ncount=0\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 2,
+      "actual": 2,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=2\n+ count=0\n+ test 0 -eq 1\n+ test 2 -eq 2\n+ exit 2\n",
+      "trace_rc": 2,
+      "passed": true,
+      "in_original_inputs": true
+    },
+    {
+      "search": 2,
+      "count": 1,
+      "script": "search=2\ncount=1\nif test \"$count\" -eq 1 && test \"$search\" -eq 2\nthen\n    exit 4\nelif test \"$search\" -eq 2\nthen\n    exit 2\nelif test \"$count\" -eq 1 && test \"$search\" -eq 1\nthen\n    exit 3\nelif test \"$search\" -eq 0 || test \"$search\" -eq 1\nthen\n    exit 0\nfi",
+      "expected": 4,
+      "actual": 4,
+      "stdout": "",
+      "stderr": "",
+      "trace": "+ search=2\n+ count=1\n+ test 1 -eq 1\n+ test 2 -eq 2\n+ exit 4\n",
+      "trace_rc": 4,
+      "passed": true,
+      "in_original_inputs": true
+    }
+  ],
+  "passed": 5,
+  "host_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

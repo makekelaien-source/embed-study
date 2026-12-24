@@ -1,0 +1,45 @@
+{
+  "host": "Ubuntu-24.04 Bash, LC_ALL=C",
+  "original_sha256": "4f9f8600a64b16713ef32c34070d964e13dc444605773665c9e89cf04350fcec",
+  "log_read_sha256": "9dbc6cb5753bee19fe5340f90141c84b374a56e1eae7eeec515bb34b2bc7c742",
+  "setup": "isolated directories; read.err absent; report.txt initially OLD with trailing newline",
+  "cases": [
+    {
+      "name": "original",
+      "input": null,
+      "stdout": "0\ntotal=0 stages=0 1 0\n0\ntotal=1 stages=0 1 0\n",
+      "stderr": "",
+      "read_err": null,
+      "report": "OLD\n",
+      "shell_exit": 0
+    },
+    {
+      "name": "A",
+      "input": "motion=off\n",
+      "stdout": "0\ntotal=1 stages=0 1 0\n",
+      "stderr": "",
+      "read_err": "",
+      "report": "OLD\n",
+      "shell_exit": 0
+    },
+    {
+      "name": "B",
+      "input": null,
+      "stdout": "0\ntotal=1 stages=1 1 0\n",
+      "stderr": "",
+      "read_err": "cat: motion.log: No such file or directory\n",
+      "report": "OLD\n",
+      "shell_exit": 0
+    },
+    {
+      "name": "positive",
+      "input": "motion=on\nmotion=off\nmotion=on\n",
+      "stdout": "2\ntotal=0 stages=0 0 0\n",
+      "stderr": "",
+      "read_err": "",
+      "report": "OLD\n",
+      "shell_exit": 0
+    }
+  ],
+  "host_stderr_hex": "770073006c003a002000c0684b6d305220006c006f00630061006c0068006f00730074002000e34e06744d916e7f0cff464f2a675c95cf5030522000570053004c0002304e00410054002000216a0f5f0b4e84762000570053004c0020000d4e2f65016320006c006f00630061006c0068006f00730074002000e34e067402300d000a00"
+}

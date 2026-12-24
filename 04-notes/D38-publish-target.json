@@ -1,0 +1,38 @@
+[
+  {
+    "initial": "file",
+    "cmd": "mv draft.txt report.txt",
+    "status": 0,
+    "err": "",
+    "files": {
+      "report.txt": "2\n"
+    }
+  },
+  {
+    "initial": "file",
+    "cmd": "mv -T draft.txt report.txt",
+    "status": 0,
+    "err": "",
+    "files": {
+      "report.txt": "2\n"
+    }
+  },
+  {
+    "initial": "dir",
+    "cmd": "mv draft.txt report.txt",
+    "status": 0,
+    "err": "",
+    "files": {
+      "report.txt/draft.txt": "2\n"
+    }
+  },
+  {
+    "initial": "dir",
+    "cmd": "mv -T draft.txt report.txt",
+    "status": 1,
+    "err": "mv: cannot overwrite directory 'report.txt' with non-directory\n",
+    "files": {
+      "draft.txt": "2\n"
+    }
+  }
+]

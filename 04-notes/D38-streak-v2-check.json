@@ -1,0 +1,67 @@
+{
+  "syntax": {
+    "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+    "input": "",
+    "rc": 2,
+    "out": "",
+    "err": "D38-streak.sh: line 14: syntax error near unexpected token `fi'\nD38-streak.sh: line 14: `    fi'\n"
+  },
+  "demo": {
+    "script": "a=4\nx=$(echo 8)\ny=$((a + 1))\nprintf \"x=%s y=%s\\n\" \"$x\" \"$y\"\necho \"$0\"\n",
+    "input": "",
+    "rc": 0,
+    "out": "x=8 y=5\ndemo.sh\n",
+    "err": ""
+  },
+  "teacher_added_then_only": [
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "",
+      "rc": 0,
+      "out": "result=0",
+      "err": ""
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "0\n0\n0\n",
+      "rc": 0,
+      "out": "current=D38-streak.sh longest=0current=D38-streak.sh longest=0current=D38-streak.sh longest=0result=0",
+      "err": ""
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "1\n1\n1\n",
+      "rc": 0,
+      "out": "current= longest=0current= longest=0current= longest=0result=0",
+      "err": "D38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\n"
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "1\n1\n0\n1\n",
+      "rc": 0,
+      "out": "current= longest=0current= longest=0current=D38-streak.sh longest=0current= longest=0result=0",
+      "err": "D38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\n"
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "0\n1\n1\n1\n0\n1\n",
+      "rc": 0,
+      "out": "current=D38-streak.sh longest=0current= longest=0current= longest=0current= longest=0current=D38-streak.sh longest=0current= longest=0result=0",
+      "err": "D38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\n"
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "1\n1\n0\n1\n1\n1\n1\n",
+      "rc": 0,
+      "out": "current= longest=0current= longest=0current=D38-streak.sh longest=0current= longest=0current= longest=0current= longest=0current= longest=0result=0",
+      "err": "D38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\nD38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\n"
+    },
+    {
+      "script": "current=0\nlongest=0\nwhile read sample\ndo\n    if test \"$sample\" -eq 1\n    then\n        current=$(current+1)\n        if test \"$current\" -gt \"$longest\"\n        then\n            longest=$current\n        fi\n    elif test \"$sample\" -eq 0\n    then\n        current=$0\n    fi\n    printf 'current=%s longest=%s' \"$current\" \"$longest\"\ndone\nprintf 'result=%s' \"$longest\"",
+      "input": "1\n0\n",
+      "rc": 0,
+      "out": "current= longest=0current=D38-streak.sh longest=0result=0",
+      "err": "D38-streak.sh: line 7: current+1: command not found\nD38-streak.sh: line 8: test: : integer expression expected\n"
+    }
+  ]
+}
