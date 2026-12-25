@@ -10793,6 +10793,135 @@
         "net_effective_minutes": null,
         "note": "Short-interval estimate only. Long gaps and final discussion unconfirmed."
       }
+    },
+    {
+      "date": "2026-12-25",
+      "lesson": "D39",
+      "started_at": "2026-12-25T12:58:23+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-25T12:58:23+08:00",
+          "ended_at": "2026-12-25T12:59:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 D38 断点、L8 计划、Python 前置及纠错表，临时目录复验 D39 绘图脚本并登记开课。"
+        },
+        {
+          "started_at": "2026-12-25T12:59:52+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "指出信息不足，提出记录错误日志。",
+          "ended_at": "2026-12-25T13:03:48+08:00"
+        },
+        {
+          "started_at": "2026-12-25T13:03:48+08:00",
+          "ended_at": "2026-12-25T13:04:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验原脚本及错误重定向。"
+        },
+        {
+          "started_at": "2026-12-25T13:04:13+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "采集状态与错误日志。",
+          "ended_at": "2026-12-25T13:07:33+08:00"
+        },
+        {
+          "started_at": "2026-12-25T13:07:33+08:00",
+          "ended_at": "2026-12-25T13:07:45+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验新增诊断与计数。"
+        },
+        {
+          "started_at": "2026-12-25T13:07:45+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "参数讲解与连续问答，共用区间含教师处理和潜在间隔，未拆分、不计入确认学时。",
+          "ended_at": "2026-12-25T13:32:22+08:00"
+        },
+        {
+          "started_at": "2026-12-25T13:32:22+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "CSV 入口、纠错、固定行及时间问答，含未拆分教师处理和间隔。",
+          "ended_at": "2026-12-25T13:52:02+08:00"
+        },
+        {
+          "started_at": "2026-12-25T13:52:02+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "离线图与课堂问答，含未拆分教师处理和间隔。学生明确今天暂停 Python。",
+          "ended_at": "2026-12-25T14:04:17+08:00"
+        },
+        {
+          "started_at": "2026-12-25T14:04:17+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "重复题纠正与重排，行政及未拆分时间不计有效学习。",
+          "ended_at": "2026-12-25T14:11:07+08:00"
+        },
+        {
+          "started_at": "2026-12-25T14:11:07+08:00",
+          "ended_at": "2026-12-25T14:11:33+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对 D30 已讲内容、D37 证据和 ST 预装载说明。"
+        },
+        {
+          "started_at": "2026-12-25T14:11:33+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "STM32 双路写入教学、学生作答及教师代测，区间未拆，详见 D39。",
+          "ended_at": "2026-12-25T14:44:32+08:00"
+        },
+        {
+          "started_at": "2026-12-25T14:44:32+08:00",
+          "ended_at": "2026-12-25T14:44:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查 L9 前置证据及 ST 手册。"
+        },
+        {
+          "started_at": "2026-12-25T14:44:59+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "L9 电压、保持及序列首讲，含教师处理和行政修订，未拆分。",
+          "ended_at": "2026-12-25T15:43:39+08:00"
+        },
+        {
+          "started_at": "2026-12-25T15:43:39+08:00",
+          "ended_at": "2026-12-25T15:44:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对强制检查和 C 位域模型。"
+        },
+        {
+          "started_at": "2026-12-25T15:44:08+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "序列位图示范，区间含教学回复，用时未拆分。",
+          "ended_at": "2026-12-25T15:49:16+08:00"
+        }
+      ],
+      "ended_at": "2026-12-25T15:49:16+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-25T15:49:16+08:00",
+        "seconds": {
+          "teacher_preparation": 208,
+          "test_review": 436,
+          "unconfirmed": 9609,
+          "wall": 10253
+        },
+        "estimated_short_intervals_seconds": 436,
+        "net_effective_minutes": null,
+        "note": "Only two initial review intervals separately sampled. Remaining mixed intervals unconfirmed."
+      }
     }
   ]
 }

@@ -1,5 +1,7 @@
 # 2027 年 2 月 15 日｜单片机与 Linux 联合验收
 
+2026-12-25 排课更新。自 D39 断点起采用[连续学习块](rolling-schedule.md#continuous-system-blocks)，下方逐日表此前的 D44 Linux、D45 Python 保留为原排法，执行时分别结转到对应连续块。二月验收内容及时间目标保持，按周核对进度差额。
+
 2026-12-20 学生提出按任务完成推进，提高日任务量，将三月前的目标提前到二月中旬。从 D35 执行，2 月 15 日按验收日安排。对齐[总计划](overview-40week-plan.md)、[语言专项](language-and-tools-plan.md)、[稳平台路线](../05-projects/stabilized-platform/roadmap.md)。三月首投、七月终点与课程总量不变。
 
 ## 交付与判断
