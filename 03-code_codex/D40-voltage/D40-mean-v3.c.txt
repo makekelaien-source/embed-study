@@ -1,6 +1,0 @@
-#include <stdint.h>
-
-uint16_t mean_mv(uint32_t sum){
-    uint16_t a =(((sum*3300)+(10*4095)) / (4095*20));
-    return a ;
-}
