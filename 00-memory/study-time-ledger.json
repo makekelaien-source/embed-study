@@ -10922,6 +10922,662 @@
         "net_effective_minutes": null,
         "note": "Only two initial review intervals separately sampled. Remaining mixed intervals unconfirmed."
       }
+    },
+    {
+      "date": "2026-12-26",
+      "lesson": "D40",
+      "started_at": "2026-12-26T12:33:41+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-26T12:33:41+08:00",
+          "ended_at": "2026-12-26T12:35:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "开课核查、手册及模型复验"
+        },
+        {
+          "started_at": "2026-12-26T12:35:13+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "长间隔待核。独立答对 1 V、2 V，能解释保持作用，采样与转换时段混淆。",
+          "ended_at": "2026-12-26T13:06:48+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:06:48+08:00",
+          "ended_at": "2026-12-26T13:06:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原题和采样时段"
+        },
+        {
+          "started_at": "2026-12-26T13:06:56+08:00",
+          "category": "test_review",
+          "effective_minutes": 0.667,
+          "note": "短段估计40秒。答2.7、延长采样，正确。",
+          "ended_at": "2026-12-26T13:07:36+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:07:36+08:00",
+          "ended_at": "2026-12-26T13:07:48+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D34与D35"
+        },
+        {
+          "started_at": "2026-12-26T13:07:48+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.917,
+          "note": "消抖先答5、9，确认第二项后未展示推导前自行改为6、9，间隔估计115秒。",
+          "ended_at": "2026-12-26T13:09:43+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:09:43+08:00",
+          "ended_at": "2026-12-26T13:10:19+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "含中途自改消息，保守排除，核对D36实测"
+        },
+        {
+          "started_at": "2026-12-26T13:10:19+08:00",
+          "category": "test_review",
+          "effective_minutes": 4,
+          "note": "嵌套取址与分散写回，独立六值全对，短段估计。",
+          "ended_at": "2026-12-26T13:14:19+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:14:19+08:00",
+          "ended_at": "2026-12-26T13:14:37+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "D36代码与错传对照实测"
+        },
+        {
+          "started_at": "2026-12-26T13:14:37+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.833,
+          "note": "独立诊断A重复、B漏执行，短段估计110秒。",
+          "ended_at": "2026-12-26T13:16:27+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:16:27+08:00",
+          "ended_at": "2026-12-26T13:16:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D36证据和启动时限"
+        },
+        {
+          "started_at": "2026-12-26T13:16:39+08:00",
+          "category": "test_review",
+          "effective_minutes": 6.217,
+          "note": "自行选方案二，方案一超时判断正确，第二方案写101，应102。",
+          "ended_at": "2026-12-26T13:22:52+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:22:52+08:00",
+          "ended_at": "2026-12-26T13:23:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核单核抢占与启动时限"
+        },
+        {
+          "started_at": "2026-12-26T13:23:08+08:00",
+          "category": "test_review",
+          "effective_minutes": 3.483,
+          "note": "单核外设分工，正确判断波形持续，需澄清硬件不执行固件。",
+          "ended_at": "2026-12-26T13:26:37+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:26:37+08:00",
+          "ended_at": "2026-12-26T13:26:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D37和定时器手册"
+        },
+        {
+          "started_at": "2026-12-26T13:26:50+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.917,
+          "note": "独立答2ms、50段，短段估计115秒。",
+          "ended_at": "2026-12-26T13:28:45+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:28:45+08:00",
+          "ended_at": "2026-12-26T13:28:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对检查开销与取值位置"
+        },
+        {
+          "started_at": "2026-12-26T13:28:52+08:00",
+          "category": "test_review",
+          "effective_minutes": 2.867,
+          "note": "答1.8ms 100-1.8 100.2。",
+          "ended_at": "2026-12-26T13:31:44+08:00"
+        },
+        {
+          "started_at": "2026-12-26T13:31:44+08:00",
+          "ended_at": "2026-12-26T13:32:11+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对RM0368图1和GPIO模式及DS9716，主机验证"
+        },
+        {
+          "started_at": "2026-12-26T13:32:11+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "架构讲解及阅读混合46分59秒，待核。",
+          "ended_at": "2026-12-26T14:19:10+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:19:10+08:00",
+          "ended_at": "2026-12-26T14:19:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "恢复D36与预检"
+        },
+        {
+          "started_at": "2026-12-26T14:19:40+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "D40-delay 读题及编辑器补全问题，实际练习时长未核。",
+          "ended_at": "2026-12-26T14:24:14+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:24:14+08:00",
+          "ended_at": "2026-12-26T14:24:29+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对VS Code官方快捷键和本机设置"
+        },
+        {
+          "started_at": "2026-12-26T14:24:29+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "补全排查与学生提交首稿混合10分23秒，未拆分。",
+          "ended_at": "2026-12-26T14:34:52+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:34:52+08:00",
+          "ended_at": "2026-12-26T14:35:09+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "严格构建原7例、附加不同基准和留存首稿"
+        },
+        {
+          "started_at": "2026-12-26T14:35:09+08:00",
+          "category": "main",
+          "effective_minutes": 4.317,
+          "note": "第二稿修订通过，估计4分19秒。",
+          "ended_at": "2026-12-26T14:39:28+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:39:28+08:00",
+          "ended_at": "2026-12-26T14:40:04+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原7+1复验，设备枚举和D30证据核查"
+        },
+        {
+          "started_at": "2026-12-26T14:40:04+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第三单元待答，学生回问第二单元，区间未拆分。",
+          "ended_at": "2026-12-26T14:45:28+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:45:28+08:00",
+          "ended_at": "2026-12-26T14:45:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原始输入并做两对固定条件对照"
+        },
+        {
+          "started_at": "2026-12-26T14:45:39+08:00",
+          "category": "main",
+          "effective_minutes": 2.9,
+          "note": "补充启动间隔、计划差与仅B到期，短段估计2分54秒。",
+          "ended_at": "2026-12-26T14:48:33+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:48:33+08:00",
+          "ended_at": "2026-12-26T14:48:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D30实测与两版说明"
+        },
+        {
+          "started_at": "2026-12-26T14:48:42+08:00",
+          "category": "test_review",
+          "effective_minutes": 2.517,
+          "note": "独立指出80毫秒可跨周期，提出共钟并限定窗口，估计2分31秒。",
+          "ended_at": "2026-12-26T14:51:13+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:51:13+08:00",
+          "ended_at": "2026-12-26T14:51:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D30握手与时序"
+        },
+        {
+          "started_at": "2026-12-26T14:51:21+08:00",
+          "category": "test_review",
+          "effective_minutes": 3.3666666666666667,
+          "note": "独立说明请求时可能仍在更新，须等待暂停确认。主动联系I2C应答。",
+          "ended_at": "2026-12-26T14:54:44+08:00"
+        },
+        {
+          "started_at": "2026-12-26T14:54:44+08:00",
+          "ended_at": "2026-12-26T14:54:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对UM10204 §3.1.6"
+        },
+        {
+          "started_at": "2026-12-26T14:54:54+08:00",
+          "category": "test_review",
+          "effective_minutes": 5.683,
+          "note": "学生区分接收与完成，误述每个SDA周期收到ACK，执行者有歧义。",
+          "ended_at": "2026-12-26T15:00:35+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:00:35+08:00",
+          "ended_at": "2026-12-26T15:00:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对第9拍及时间条件"
+        },
+        {
+          "started_at": "2026-12-26T15:00:42+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.9,
+          "note": "一致性、时效判断均正确，提出先更新再确认，澄清冻结区间。",
+          "ended_at": "2026-12-26T15:02:36+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:02:36+08:00",
+          "ended_at": "2026-12-26T15:02:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D30握手与快照"
+        },
+        {
+          "started_at": "2026-12-26T15:02:44+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "学生答70ms、不满足正确，间隔22分45秒待核。",
+          "ended_at": "2026-12-26T15:25:29+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:25:29+08:00",
+          "ended_at": "2026-12-26T15:25:44+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对D30计数与快照来源"
+        },
+        {
+          "started_at": "2026-12-26T15:25:44+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.817,
+          "note": "独立判断正常且能跨两个到期点；具体时刻教师补。",
+          "ended_at": "2026-12-26T15:27:33+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:27:33+08:00",
+          "ended_at": "2026-12-26T15:27:53+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "实测记录与序列模型对照"
+        },
+        {
+          "started_at": "2026-12-26T15:27:53+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "选路讲解与阅读混合11分35秒。学生指出未讲清序列单位及引脚、通道、位置联系，原题撤回。",
+          "ended_at": "2026-12-26T15:39:28+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:39:28+08:00",
+          "ended_at": "2026-12-26T15:39:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师纠错，原题与固定条件反例核对"
+        },
+        {
+          "started_at": "2026-12-26T15:39:52+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "教师补讲，不扣学习预算",
+          "ended_at": "2026-12-26T15:46:13+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:46:13+08:00",
+          "ended_at": "2026-12-26T15:46:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对每项位数与序列容量"
+        },
+        {
+          "started_at": "2026-12-26T15:46:21+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "多轮补讲和追问混合，未拆分。学生表示终于明白了。",
+          "ended_at": "2026-12-26T15:57:17+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:57:17+08:00",
+          "ended_at": "2026-12-26T15:57:24+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "接续记录"
+        },
+        {
+          "started_at": "2026-12-26T15:57:24+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "未收课，接单路采集时序",
+          "ended_at": "2026-12-26T15:58:09+08:00"
+        },
+        {
+          "started_at": "2026-12-26T15:58:09+08:00",
+          "ended_at": "2026-12-26T15:58:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对RM0368 §11.12.1,3,14与主机模型"
+        },
+        {
+          "started_at": "2026-12-26T15:58:50+08:00",
+          "category": "main",
+          "effective_minutes": 7.4,
+          "note": "单次转换时序，短段估计7分24秒。",
+          "ended_at": "2026-12-26T16:06:14+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:06:14+08:00",
+          "ended_at": "2026-12-26T16:06:21+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对题面及标志"
+        },
+        {
+          "started_at": "2026-12-26T16:06:21+08:00",
+          "category": "main",
+          "effective_minutes": 1.6,
+          "note": "独立答2048，追问新样本的定义。",
+          "ended_at": "2026-12-26T16:07:57+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:07:57+08:00",
+          "ended_at": "2026-12-26T16:08:06+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对同值与完成事件语境"
+        },
+        {
+          "started_at": "2026-12-26T16:08:06+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "补清相对上次读取的新样本定义",
+          "ended_at": "2026-12-26T16:12:03+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:12:03+08:00",
+          "ended_at": "2026-12-26T16:12:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核EOC清除、中断与D29计数"
+        },
+        {
+          "started_at": "2026-12-26T16:12:10+08:00",
+          "category": "main",
+          "effective_minutes": 3.7,
+          "note": "独立回答计数与保留历史的区别、数组线性空间。",
+          "ended_at": "2026-12-26T16:15:52+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:15:52+08:00",
+          "ended_at": "2026-12-26T16:15:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "对照D19队列证据"
+        },
+        {
+          "started_at": "2026-12-26T16:15:59+08:00",
+          "category": "main",
+          "effective_minutes": 3.65,
+          "note": "答200、1.2、不能，指出容量线性成本。",
+          "ended_at": "2026-12-26T16:19:38+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:19:38+08:00",
+          "ended_at": "2026-12-26T16:19:45+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核算净积压及容量占用"
+        },
+        {
+          "started_at": "2026-12-26T16:19:45+08:00",
+          "category": "main",
+          "effective_minutes": 2.817,
+          "note": "独立选择固定窗口，结合舵机更新频率与存储成本。",
+          "ended_at": "2026-12-26T16:22:34+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:22:34+08:00",
+          "ended_at": "2026-12-26T16:22:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对分组与滑动窗口及位宽"
+        },
+        {
+          "started_at": "2026-12-26T16:22:41+08:00",
+          "category": "main",
+          "effective_minutes": 1.533,
+          "note": "追问8字节累加状态与实际处理20个值的空间",
+          "ended_at": "2026-12-26T16:24:13+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:24:13+08:00",
+          "ended_at": "2026-12-26T16:24:18+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "区分累计输入与同时存储"
+        },
+        {
+          "started_at": "2026-12-26T16:24:18+08:00",
+          "category": "main",
+          "effective_minutes": 4.483,
+          "note": "独立判断4095乘20超16位，追问四字节范围。",
+          "ended_at": "2026-12-26T16:28:47+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:28:47+08:00",
+          "ended_at": "2026-12-26T16:28:54+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核81900二进制与低16位"
+        },
+        {
+          "started_at": "2026-12-26T16:28:54+08:00",
+          "category": "main",
+          "effective_minutes": 2.017,
+          "note": "字节和位宽补讲后表示明白，非独立复测。",
+          "ended_at": "2026-12-26T16:30:55+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:30:55+08:00",
+          "ended_at": "2026-12-26T16:31:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "严格C11验证毫伏整数换算"
+        },
+        {
+          "started_at": "2026-12-26T16:31:12+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "10分48秒混合待核，分子与位宽三项独立正确",
+          "ended_at": "2026-12-26T16:42:00+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:42:00+08:00",
+          "ended_at": "2026-12-26T16:42:13+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核验81901个期望值与测试程序语法"
+        },
+        {
+          "started_at": "2026-12-26T16:42:13+08:00",
+          "category": "algorithm",
+          "effective_minutes": 4.45,
+          "note": "首稿合并分母，舍入位置和取值错误，估计4分27秒。",
+          "ended_at": "2026-12-26T16:46:40+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:46:40+08:00",
+          "ended_at": "2026-12-26T16:46:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "严格编译与独立诊断测试"
+        },
+        {
+          "started_at": "2026-12-26T16:46:55+08:00",
+          "category": "algorithm",
+          "effective_minutes": 1.717,
+          "note": "本人修正舍入，第二稿数学验证通过，隐式缩窄未修。",
+          "ended_at": "2026-12-26T16:48:38+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:48:38+08:00",
+          "ended_at": "2026-12-26T16:48:52+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原条件复验与保存第二稿"
+        },
+        {
+          "started_at": "2026-12-26T16:48:52+08:00",
+          "category": "algorithm",
+          "effective_minutes": 1.367,
+          "note": "第三稿引入a，隐式缩窄仍存在。",
+          "ended_at": "2026-12-26T16:50:14+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:50:14+08:00",
+          "ended_at": "2026-12-26T16:50:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原验收及独立语法对照"
+        },
+        {
+          "started_at": "2026-12-26T16:50:30+08:00",
+          "category": "algorithm",
+          "effective_minutes": 1.933,
+          "note": "第四稿显式转换通过，估计1分56秒",
+          "ended_at": "2026-12-26T16:52:26+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:52:26+08:00",
+          "ended_at": "2026-12-26T16:52:47+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "严格构建、全域验收、核对L8"
+        },
+        {
+          "started_at": "2026-12-26T16:52:47+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.9,
+          "note": "L8第一题A轨迹及策略选择对，B答20、30、40，首项为基准。",
+          "ended_at": "2026-12-26T16:54:41+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:54:41+08:00",
+          "ended_at": "2026-12-26T16:54:50+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "逐毫秒复核两策略"
+        },
+        {
+          "started_at": "2026-12-26T16:54:50+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.25,
+          "note": "第二题30跳、40和50正常独立正确；period now-last中last含义未明确。",
+          "ended_at": "2026-12-26T16:56:05+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:56:05+08:00",
+          "ended_at": "2026-12-26T16:56:12+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对原条件两基准"
+        },
+        {
+          "started_at": "2026-12-26T16:56:12+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.45,
+          "note": "学生认为跳过不更新，实际启动时间保留正确。",
+          "ended_at": "2026-12-26T16:57:39+08:00"
+        },
+        {
+          "started_at": "2026-12-26T16:57:39+08:00",
+          "ended_at": "2026-12-26T16:57:46+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "逐毫秒对照到期及漏补"
+        },
+        {
+          "started_at": "2026-12-26T16:57:46+08:00",
+          "category": "test_review",
+          "effective_minutes": 2.583,
+          "note": "学生表示已理解，属讲解后理解。",
+          "ended_at": "2026-12-26T17:00:21+08:00"
+        },
+        {
+          "started_at": "2026-12-26T17:00:21+08:00",
+          "ended_at": "2026-12-26T17:00:28+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核验观察条件"
+        },
+        {
+          "started_at": "2026-12-26T17:00:28+08:00",
+          "category": "test_review",
+          "effective_minutes": 1.383,
+          "note": "独立识别日志不足，选择计划基准，观测时机由教师补充。",
+          "ended_at": "2026-12-26T17:01:51+08:00"
+        },
+        {
+          "started_at": "2026-12-26T17:01:51+08:00",
+          "ended_at": "2026-12-26T17:01:59+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复核记录时机"
+        },
+        {
+          "started_at": "2026-12-26T17:01:59+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "评估反馈至明确收课，未单独确认。",
+          "ended_at": "2026-12-26T17:03:40+08:00"
+        }
+      ],
+      "ended_at": "2026-12-26T17:03:40+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-26T17:03:40+08:00",
+        "seconds": {
+          "teacher_preparation": 697,
+          "unconfirmed": 10063,
+          "test_review": 2806,
+          "main": 2065,
+          "algorithm": 568,
+          "wall": 16199
+        },
+        "estimated_short_intervals_seconds": 5439,
+        "net_effective_minutes": null,
+        "note": "混合段含教师补讲与等待，未核销。截止17:08:40。"
+      }
     }
   ]
 }

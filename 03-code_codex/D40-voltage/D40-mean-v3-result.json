@@ -1,0 +1,82 @@
+{
+  "sha256": "ed68ca7c4e67be41ae8ca2d68df6a8edafe752d9b40dd59a0f5174dc7d3e55f7",
+  "strict": [
+    [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Werror",
+      "D40-mean.c",
+      "D40-test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp/run.exe"
+    ],
+    1,
+    "",
+    "D40-mean.c: In function 'mean_mv':\nD40-mean.c:4:17: error: conversion from 'uint32_t' {aka 'unsigned int'} to 'uint16_t' {aka 'short unsigned int'} may change value [-Werror=conversion]\n    4 |     uint16_t a =(((sum*3300)+(10*4095)) / (4095*20));\n      |                 ^\ncc1.exe: all warnings being treated as errors\n"
+  ],
+  "diagnostic": [
+    [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Werror",
+      "D40-mean.c",
+      "D40-test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp/run.exe",
+      "-Wno-error=conversion"
+    ],
+    0,
+    "",
+    "D40-mean.c: In function 'mean_mv':\nD40-mean.c:4:17: warning: conversion from 'uint32_t' {aka 'unsigned int'} to 'uint16_t' {aka 'short unsigned int'} may change value [-Wconversion]\n    4 |     uint16_t a =(((sum*3300)+(10*4095)) / (4095*20));\n      |                 ^\n"
+  ],
+  "test": [
+    [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp/run.exe"
+    ],
+    0,
+    "checked=81901 errors=0\n",
+    ""
+  ],
+  "demo0": "#include <stdint.h>\nuint16_t demo(uint32_t value) {\n    uint16_t a = value;\n    return a;\n}\n",
+  "build0": [
+    [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Werror",
+      "-fsyntax-only",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp\\demo.c"
+    ],
+    1,
+    "",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp\\demo.c: In function 'demo':\nC:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp\\demo.c:3:18: error: conversion from 'uint32_t' {aka 'unsigned int'} to 'uint16_t' {aka 'short unsigned int'} may change value [-Werror=conversion]\n    3 |     uint16_t a = value;\n      |                  ^~~~~\ncc1.exe: all warnings being treated as errors\n"
+  ],
+  "demo1": "#include <stdint.h>\nuint16_t demo(uint32_t value) {\n    uint16_t a = (uint16_t)value;\n    return a;\n}\n",
+  "build1": [
+    [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Werror",
+      "-fsyntax-only",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp3oavjjwp\\demo.c"
+    ],
+    0,
+    "",
+    ""
+  ]
+}
