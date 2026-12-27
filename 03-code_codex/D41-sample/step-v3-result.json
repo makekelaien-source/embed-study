@@ -1,0 +1,72 @@
+{
+  "source": "#include \"machine.h\"\r\n\r\nAction sample_step(Sampler *s, uint32_t now_ms, \r\n                    int request, int ready){\r\n    if (s->state == IDLE )\r\n    {\r\n        if (request == 0){\r\n            return NONE;}\r\n        s->since_ms = now_ms;\r\n        s->state = WAITING;\r\n        return START;\r\n    }else if (s->state == WAITING)\r\n    {\r\n        int a = decide_sample(s->since_ms, now_ms, ready);\r\n        if (a == WAIT)\r\n        {\r\n            return NONE;\r\n        }else if (a == READ)\r\n        {\r\n            s->state = IDLE;\r\n            return PUBLISH;\r\n        }else if (a == TIMEOUT)\r\n        {\r\n            s->state = RECOVERING;\r\n            s->since_ms = now_ms;\r\n            return NONE;\r\n        }    \r\n    }else if (s->state == RECOVERING)\r\n    {\r\n        int b = decide_recovery(s->since_ms, now_ms, ready);\r\n        if (b == PENDING)\r\n        {\r\n            return NONE;\r\n        }else if (b == DRAIN)\r\n        {\r\n            s->state = IDLE;\r\n            return DISCARD;\r\n        }else if (b == EXPIRED)\r\n        {\r\n            s->state = FAULT;\r\n            return NONE;\r\n        }    \r\n    }else if (s->state == FAULT)\r\n    {\r\n        return NONE;\r\n    }\r\nreturn NONE ;\r\n}",
+  "steps": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "test_step.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp2ir9rdzj/check.exe"
+    ],
+    "compile": 0,
+    "stderr": "",
+    "run": 0,
+    "out": "errors=0\n"
+  },
+  "isolated": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "-x",
+      "c",
+      "-",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp2ir9rdzj/check.exe"
+    ],
+    "compile": 0,
+    "stderr": "",
+    "run": 0,
+    "out": "2 0 100"
+  },
+  "sample": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp2ir9rdzj/check.exe"
+    ],
+    "compile": 0,
+    "stderr": "",
+    "run": 0,
+    "out": "1 got=0 expected=0\n2 got=1 expected=1\n3 got=2 expected=2\n4 got=2 expected=2\n5 got=1 expected=1\n6 got=2 expected=2\n7 got=2 expected=2\n8 got=2 expected=2\n"
+  },
+  "test": "#include \"machine.h\"\n#include <stdio.h>\nint main(void){Sampler s={WAITING,100u}; Action a=sample_step(&s,105u,0,1); printf(\"%d %d %u\",(int)a,(int)s.state,(unsigned)s.since_ms);return 0;}"
+}

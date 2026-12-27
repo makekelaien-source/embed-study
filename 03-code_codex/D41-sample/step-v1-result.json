@@ -1,0 +1,68 @@
+{
+  "source": "#include \"machine.h\"\r\n\r\nAction sample_step(Sampler *s, uint32_t now_ms, \r\n                    int request, int ready){\r\n    if (request == 0)\r\n    {\r\n        return NONE;\r\n    }else{\r\n        if (s->state == IDLE )\r\n        {\r\n            s->since_ms = now_ms;\r\n            return START;\r\n        }else if (s->state == WAITING)\r\n        {\r\n            int a = decide_sample(s->since_ms, now_ms, ready);\r\n            if (a == WAIT)\r\n            {\r\n                return NONE;\r\n            }else if (a == READ)\r\n            {\r\n                s->state = IDLE;\r\n                return PUBLISH;\r\n            }else if (a == TIMEOUT)\r\n            {\r\n                s->state = RECOVERING;\r\n                s->since_ms = now_ms;\r\n                return NONE;\r\n            }    \r\n        }else if (s->state == RECOVERING)\r\n        {\r\n            int b = decide_recovery(s->since_ms, now_ms, ready);\r\n            if (b == PENDING)\r\n            {\r\n                return NONE;\r\n            }else if (b == DRAIN)\r\n            {\r\n                s->state = IDLE;\r\n                return DISCARD;\r\n            }else if (b == EXPIRED)\r\n            {\r\n                s->state = FAULT;\r\n                return NONE;\r\n            }    \r\n        }else if (s->state = FAULT)\r\n        {\r\n            return NONE;\r\n        }\r\n    }\r\n    \r\n}",
+  "strict": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "test_step.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpbrtd0rah\\run.exe"
+    ],
+    "exit": 1,
+    "stderr": "step.c: In function 'sample_step':\nstep.c:44:19: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]\n   44 |         }else if (s->state = FAULT)\n      |                   ^\nstep.c:50:1: error: control reaches end of non-void function [-Werror=return-type]\n   50 | }\n      | ^\ncc1.exe: all warnings being treated as errors\n"
+  },
+  "trace": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "test_step.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpbrtd0rah\\run.exe"
+    ],
+    "exit": 0,
+    "stderr": "step.c: In function 'sample_step':\nstep.c:44:19: warning: suggest parentheses around assignment used as truth value [-Wparentheses]\n   44 |         }else if (s->state = FAULT)\n      |                   ^\nstep.c:50:1: warning: control reaches end of non-void function [-Wreturn-type]\n   50 | }\n      | ^\n",
+    "run": 16,
+    "stdout": "row 2: action=1 state=0 since=100\nrow 3: action=1 state=0 since=103\nrow 4: action=0 state=0 since=103\nrow 5: action=0 state=0 since=103\nrow 6: action=1 state=0 since=110\nrow 7: action=0 state=0 since=110\nrow 8: action=1 state=0 since=117\nrow 9: action=1 state=0 since=120\nrow 10: action=0 state=0 since=120\nrow 11: action=1 state=0 since=130\nrow 12: action=0 state=0 since=130\nrow 13: action=1 state=0 since=4294967293\nrow 14: action=0 state=0 since=4294967293\nrow 15: action=0 state=0 since=4294967293\nrow 16: action=0 state=0 since=4294967293\nrow 17: action=1 state=0 since=8\nerrors=16\n"
+  },
+  "isolated": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "decide.c",
+      "recovery.c",
+      "step.c",
+      "-x",
+      "c",
+      "-",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpbrtd0rah\\run.exe"
+    ],
+    "exit": 0,
+    "stderr": "step.c: In function 'sample_step':\nstep.c:44:19: warning: suggest parentheses around assignment used as truth value [-Wparentheses]\n   44 |         }else if (s->state = FAULT)\n      |                   ^\nstep.c:50:1: warning: control reaches end of non-void function [-Wreturn-type]\n   50 | }\n      | ^\n",
+    "run": 0,
+    "stdout": "0 1 100",
+    "test": "#include \"machine.h\"\n#include <stdio.h>\nint main(void){Sampler s={WAITING,100u}; Action a=sample_step(&s,105u,0,1); printf(\"%d %d %u\",(int)a,(int)s.state,(unsigned)s.since_ms);return 0;}"
+  }
+}

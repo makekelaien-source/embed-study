@@ -1,0 +1,20 @@
+{
+  "cmd": [
+    "gcc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-Werror",
+    "decide.c",
+    "test.c",
+    "-o",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp9qgz9938\\test.exe"
+  ],
+  "source": "#include \"sample.h\"\r\n\r\nint decide_sample(uint32_t start_ms, uint32_t now_ms, int ready){\r\n    if (now_ms - start_ms >= 6)\r\n    {\r\n        return TIMEOUT;\r\n    }else{\r\n        if (ready == 1)\r\n        {\r\n            return READ;\r\n        }else {\r\n            return WAIT;\r\n        }\r\n    }\r\n}",
+  "diagnostics": "",
+  "output": "1 got=0 expected=0\n2 got=1 expected=1\n3 got=2 expected=2\n4 got=2 expected=2\n5 got=1 expected=1\n6 got=2 expected=2\n7 got=2 expected=2\n8 got=2 expected=2\n",
+  "exit": 0
+}

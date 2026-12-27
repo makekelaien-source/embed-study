@@ -11578,6 +11578,362 @@
         "net_effective_minutes": null,
         "note": "混合段含教师补讲与等待，未核销。截止17:08:40。"
       }
+    },
+    {
+      "date": "2026-12-27",
+      "lesson": "D41",
+      "started_at": "2026-12-27T12:41:09+08:00",
+      "effective_minutes": null,
+      "current_state": "closed",
+      "classroom_ended": true,
+      "planned_effective_minutes": 300,
+      "segments": [
+        {
+          "started_at": "2026-12-27T12:41:09+08:00",
+          "ended_at": "2026-12-27T12:41:32+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "D41 课前核对"
+        },
+        {
+          "started_at": "2026-12-27T12:41:32+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "独立区分硬件完成与软件晚检查，提出Watch配合定时器，短段估计372秒",
+          "ended_at": "2026-12-27T12:47:44+08:00"
+        },
+        {
+          "started_at": "2026-12-27T12:47:44+08:00",
+          "ended_at": "2026-12-27T12:47:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "核对完成标志与观察时刻"
+        },
+        {
+          "started_at": "2026-12-27T12:47:55+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "独立判断(102,104]，短段估计108秒",
+          "ended_at": "2026-12-27T12:49:43+08:00"
+        },
+        {
+          "started_at": "2026-12-27T12:49:43+08:00",
+          "ended_at": "2026-12-27T12:49:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "主机验证与单元记录"
+        },
+        {
+          "started_at": "2026-12-27T12:49:55+08:00",
+          "category": "foundation",
+          "effective_minutes": null,
+          "note": "原题首答107 timeout，后两行冲突，教师补两层循环，短段估计509秒",
+          "ended_at": "2026-12-27T12:58:24+08:00"
+        },
+        {
+          "started_at": "2026-12-27T12:58:24+08:00",
+          "ended_at": "2026-12-27T13:01:19+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "教师补讲与学生回答混合175秒"
+        },
+        {
+          "started_at": "2026-12-27T13:01:19+08:00",
+          "ended_at": "2026-12-27T13:01:38+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "交换分支验证、测试支架"
+        },
+        {
+          "started_at": "2026-12-27T13:01:38+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "独立首稿，短段估计233秒",
+          "ended_at": "2026-12-27T13:05:31+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:05:31+08:00",
+          "ended_at": "2026-12-27T13:05:42+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原件和对照编译"
+        },
+        {
+          "started_at": "2026-12-27T13:05:42+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "本人修正拼写，短段估计210秒",
+          "ended_at": "2026-12-27T13:09:12+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:09:12+08:00",
+          "ended_at": "2026-12-27T13:09:40+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "第二稿验证与记录"
+        },
+        {
+          "started_at": "2026-12-27T13:09:40+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第四单元含教师补讲，混合351秒",
+          "ended_at": "2026-12-27T13:15:31+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:15:31+08:00",
+          "ended_at": "2026-12-27T13:15:41+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "查读后状态和补讲记录"
+        },
+        {
+          "started_at": "2026-12-27T13:15:41+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "恢复等待与状态机，含教师讲解混合312秒",
+          "ended_at": "2026-12-27T13:20:53+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:20:53+08:00",
+          "ended_at": "2026-12-27T13:21:05+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "状态图纠正与验证"
+        },
+        {
+          "started_at": "2026-12-27T13:21:05+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "多轮讨论恢复函数，混合未核",
+          "ended_at": "2026-12-27T13:32:37+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:32:37+08:00",
+          "ended_at": "2026-12-27T13:33:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "状态机支架验证"
+        },
+        {
+          "started_at": "2026-12-27T13:33:02+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "含初值答疑和写题，混合待核",
+          "ended_at": "2026-12-27T13:54:42+08:00"
+        },
+        {
+          "started_at": "2026-12-27T13:54:42+08:00",
+          "ended_at": "2026-12-27T13:54:58+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "首稿编译诊断"
+        },
+        {
+          "started_at": "2026-12-27T13:54:58+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第二稿修改，待核",
+          "ended_at": "2026-12-27T14:06:41+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:06:41+08:00",
+          "ended_at": "2026-12-27T14:07:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "第二稿分版本复测"
+        },
+        {
+          "started_at": "2026-12-27T14:07:02+08:00",
+          "category": "main",
+          "effective_minutes": null,
+          "note": "第三稿本人修订，估计81秒",
+          "ended_at": "2026-12-27T14:08:23+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:08:23+08:00",
+          "ended_at": "2026-12-27T14:09:00+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复验和设备枚举"
+        },
+        {
+          "started_at": "2026-12-27T14:09:00+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "连接设备及答疑，混合待核",
+          "ended_at": "2026-12-27T14:21:42+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:21:42+08:00",
+          "ended_at": "2026-12-27T14:38:17+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师读回和复核"
+        },
+        {
+          "started_at": "2026-12-27T14:38:17+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "旋钮调整及等待未拆",
+          "ended_at": "2026-12-27T14:44:43+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:44:43+08:00",
+          "ended_at": "2026-12-27T14:45:02+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "教师实板复读"
+        },
+        {
+          "started_at": "2026-12-27T14:45:02+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "调节与等待未拆",
+          "ended_at": "2026-12-27T14:46:17+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:46:17+08:00",
+          "ended_at": "2026-12-27T14:46:30+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "两次复读"
+        },
+        {
+          "started_at": "2026-12-27T14:46:30+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "多轮旋钮确认、映射、舍入和教师讲解混合未拆",
+          "ended_at": "2026-12-27T14:57:38+08:00"
+        },
+        {
+          "started_at": "2026-12-27T14:57:38+08:00",
+          "ended_at": "2026-12-27T14:57:55+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "验证均值换算"
+        },
+        {
+          "started_at": "2026-12-27T14:57:55+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "参考电压讨论与教师讲解混合未拆",
+          "ended_at": "2026-12-27T15:05:33+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:05:33+08:00",
+          "ended_at": "2026-12-27T15:05:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "角度测试准备"
+        },
+        {
+          "started_at": "2026-12-27T15:05:56+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "角度练习，短段估计283秒",
+          "ended_at": "2026-12-27T15:10:39+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:10:39+08:00",
+          "ended_at": "2026-12-27T15:16:51+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "学生同时编程，教师独立烧录温湿度固件与电脑端验证，混合未核"
+        },
+        {
+          "started_at": "2026-12-27T15:16:51+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "角度首稿提交估计124秒",
+          "ended_at": "2026-12-27T15:18:55+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:18:55+08:00",
+          "ended_at": "2026-12-27T15:19:10+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "原题及分组诊断"
+        },
+        {
+          "started_at": "2026-12-27T15:19:10+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "角度第二稿修订估计93秒",
+          "ended_at": "2026-12-27T15:20:43+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:20:43+08:00",
+          "ended_at": "2026-12-27T15:20:56+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "第二稿原条件复测"
+        },
+        {
+          "started_at": "2026-12-27T15:20:56+08:00",
+          "category": "algorithm",
+          "effective_minutes": null,
+          "note": "第三稿修正转换范围估计70秒",
+          "ended_at": "2026-12-27T15:22:06+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:22:06+08:00",
+          "ended_at": "2026-12-27T15:22:39+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "第三稿验收与综合测试"
+        },
+        {
+          "started_at": "2026-12-27T15:22:39+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "第七单元问题待答，转处理温湿度软件",
+          "ended_at": "2026-12-27T15:24:08+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:24:08+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "电脑端修正及等待返回课堂，不计学习，未收课",
+          "ended_at": "2026-12-27T15:31:48+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:31:48+08:00",
+          "category": "test_review",
+          "effective_minutes": null,
+          "note": "独立判断EOC清零，估计66秒",
+          "ended_at": "2026-12-27T15:32:54+08:00"
+        },
+        {
+          "started_at": "2026-12-27T15:32:54+08:00",
+          "ended_at": "2026-12-27T15:33:03+08:00",
+          "category": "teacher_preparation",
+          "effective_minutes": 0,
+          "note": "复盘与时序扩展"
+        },
+        {
+          "started_at": "2026-12-27T15:33:03+08:00",
+          "category": "unconfirmed",
+          "effective_minutes": null,
+          "note": "扩展题未作答，至明确结束，不核销",
+          "ended_at": "2026-12-27T15:34:00+08:00"
+        }
+      ],
+      "ended_at": "2026-12-27T15:34:00+08:00",
+      "last_time_audit": {
+        "sampled_at": "2026-12-27T15:34:00+08:00",
+        "seconds": {
+          "teacher_preparation": 1822,
+          "test_review": 546,
+          "foundation": 509,
+          "unconfirmed": 6400,
+          "main": 524,
+          "algorithm": 570,
+          "wall": 10371
+        },
+        "estimated_short_intervals_seconds": 2149,
+        "net_effective_minutes": null,
+        "note": "混合区间未拆，教师及收尾不计。截止15:39:00。"
+      }
     }
   ]
 }

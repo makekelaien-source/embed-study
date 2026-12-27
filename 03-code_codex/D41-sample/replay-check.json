@@ -1,0 +1,25 @@
+{
+  "original": {
+    "source": "#include <stdio.h>\n\nint main(void)\n{\n    enum { NONE, START, PUBLISH, DISCARD };\n    int time[] =   {105, 106, 107, 108, 112};\n    int ready[] =  {0, 1, 1, 0, 1};\n    int action[] = {NONE, NONE, DISCARD, START, PUBLISH};\n    int angle[] =  {90, 180, 180, 180, 0};\n    int target = 90;\n\n    for (int i = 0; i < 5; ++i) {\n        if (ready[i] == 1)\n            target = angle[i];\n        printf(\"%d %d %d\\n\", time[i], action[i], target);\n    }\n    return 0;\n}\n",
+    "exit": 0,
+    "diagnostic": "",
+    "output": "105 0 90\n106 0 180\n107 3 180\n108 1 180\n112 2 0\n"
+  },
+  "student": {
+    "source": "#include <stdio.h>\n\nint main(void)\n{\n    enum { NONE, START, PUBLISH, DISCARD };\n    int time[] =   {105, 106, 107, 108, 112};\n    int ready[] =  {0, 1, 1, 0, 1};\n    int action[] = {NONE, NONE, DISCARD, START, PUBLISH};\n    int angle[] =  {90, 180, 180, 180, 0};\n    int target = 90;\n\n    for (int i = 0; i < 5; ++i) {\n        if (ready[i] == 1 && action[i] == PUBLISH)\n            target = angle[i];\n        printf(\"%d %d %d\\n\", time[i], action[i], target);\n    }\n    return 0;\n}\n",
+    "exit": 0,
+    "diagnostic": "",
+    "output": "105 0 90\n106 0 90\n107 3 90\n108 1 90\n112 2 0\n"
+  },
+  "control_first": {
+    "source": "#include <stdio.h>\n\nint main(void)\n{\n    enum { NONE, START, PUBLISH, DISCARD };\n    int time[] =   {105, 106, 107, 108, 112};\n    int ready[] =  {0, 1, 1, 0, 1};\n    int action[] = {NONE, NONE, DISCARD, START, PUBLISH};\n    int angle[] =  {90, 180, 180, 180, 0};\n    int target = 90;\n\n    for (int i = 0; i < 5; ++i) {\n        if (action[i] == PUBLISH)\n            target = angle[i];\n        printf(\"%d %d %d\\n\", time[i], action[i], target);\n    }\n    return 0;\n}\n",
+    "exit": 1,
+    "diagnostic": "<stdin>: In function 'main':\n<stdin>:7:9: error: unused variable 'ready' [-Werror=unused-variable]\ncc1.exe: all warnings being treated as errors\n"
+  },
+  "control": {
+    "source": "#include <stdio.h>\n\nint main(void)\n{\n    enum { NONE, START, PUBLISH, DISCARD };\n    int time[] =   {105, 106, 107, 108, 112};\n    int action[] = {NONE, NONE, DISCARD, START, PUBLISH};\n    int angle[] =  {90, 180, 180, 180, 0};\n    int target = 90;\n\n    for (int i = 0; i < 5; ++i) {\n        if (action[i] == PUBLISH)\n            target = angle[i];\n        printf(\"%d %d %d\\n\", time[i], action[i], target);\n    }\n    return 0;\n}\n",
+    "exit": 0,
+    "diagnostic": "",
+    "output": "105 0 90\n106 0 90\n107 3 90\n108 1 90\n112 2 0\n"
+  }
+}

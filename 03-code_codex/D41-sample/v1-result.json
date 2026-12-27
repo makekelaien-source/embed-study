@@ -1,0 +1,43 @@
+{
+  "source": "#include \"sample.h\"\r\n\r\nint decide_sample(uint32_t start_ms, uint32_t now_ms, int ready){\r\n    if (now_ms - start_ms >= 6)\r\n    {\r\n        return TIMEOUT;\r\n    }else{\r\n        if (ready == 1)\r\n        {\r\n            return READ;\r\n        }esle {\r\n            return WAIT;\r\n        }\r\n    }\r\n}",
+  "original": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "-I.",
+      "decide.c",
+      "test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpai3q3din\\test.exe"
+    ],
+    "exit": 1,
+    "stderr": "decide.c: In function 'decide_sample':\ndecide.c:11:10: error: 'esle' undeclared (first use in this function)\n   11 |         }esle {\n      |          ^~~~\ndecide.c:11:10: note: each undeclared identifier is reported only once for each function it appears in\ndecide.c:11:14: error: expected ';' before '{' token\n   11 |         }esle {\n      |              ^~\n      |              ;\ndecide.c:15:1: error: control reaches end of non-void function [-Werror=return-type]\n   15 | }\n      | ^\ncc1.exe: all warnings being treated as errors\n"
+  },
+  "teacher": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "-I.",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpai3q3din\\decide.c",
+      "test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpai3q3din\\test.exe"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "output": "1 got=0 expected=0\n2 got=1 expected=1\n3 got=2 expected=2\n4 got=2 expected=2\n5 got=1 expected=1\n6 got=2 expected=2\n7 got=2 expected=2\n8 got=2 expected=2\n",
+    "run": 0
+  }
+}
