@@ -1,0 +1,87 @@
+{
+  "source": "#include \"frame.h\"\r\n\r\nvoid finish_round(unsigned current, unsigned elapsed, \r\n                Sample a,Sample b, Report *out){\r\n    if (elapsed <6)\r\n    {\r\n        if ( a.round = current &&a.round == b.round )\r\n        {\r\n            out->accepted ++;\r\n            out->a = a.value;\r\n            out->b = b.value;\r\n        }\r\n    }\r\n    else{\r\n        out->faults ++;\r\n    }\r\n}",
+  "sha256": {
+    "finish.c": "96da42dbb538c5f08bcb7257b65a6bdd9b6155dcd81985818e1893e2178d8635",
+    "frame.h": "62d857b18441129b684d8a3f0772c56c50fe35e0ed04bb2b10f4c0beaf94d419",
+    "test.c": "a42f3d6317fbc416eb901ac9e94e5fb7e8899bd8aa7761a6ecd320c43963afde"
+  },
+  "strict": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "-I.",
+      "finish.c",
+      "test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\check.exe"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "finish.c: In function 'finish_round':\nfinish.c:7:14: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]\n    7 |         if ( a.round = current &&a.round == b.round )\n      |              ^\ncc1.exe: all warnings being treated as errors\n"
+  },
+  "diagnostic_build": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "-I.",
+      "finish.c",
+      "-Wno-error=parentheses",
+      "test.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\check.exe"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "finish.c: In function 'finish_round':\nfinish.c:7:14: warning: suggest parentheses around assignment used as truth value [-Wparentheses]\n    7 |         if ( a.round = current &&a.round == b.round )\n      |              ^\n"
+  },
+  "original_test": {
+    "cmd": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\check.exe"
+    ],
+    "exit": 1,
+    "stdout": "7 1 0 210 1454\r\n8 1 1 210 1454\r\n9 2 1 4092 0\r\n10 2 2 4092 0\r\n11 2 2 4092 0\r\n",
+    "stderr": ""
+  },
+  "supplemental_trace": "#include \"frame.h\"\n#include <stdio.h>\n\nint main(void)\n{\n    const struct {\n        unsigned current, elapsed;\n        Sample a, b;\n        Report expected;\n    } cases[] = {\n        {7, 4, {7,210}, {7,1454}, {1,0,210,1454}},\n        {8, 6, {8,211}, {7,1454}, {1,1,210,1454}},\n        {9, 5, {9,4092}, {9,0}, {2,1,4092,0}},\n        {10, 6, {10,300}, {10,400}, {2,2,4092,0}},\n        {11, 4, {10,300}, {11,400}, {2,3,4092,0}},\n        {12, 4, {10,300}, {10,400}, {2,4,4092,0}},\n        {13, 4, {13,4092}, {13,0}, {3,4,4092,0}},\n        {14, 7, {14,1}, {14,2}, {3,5,4092,0}},\n        {15, 3, {15,0}, {15,0}, {4,5,0,0}}\n    };\n    Report out = {0}; int bad=0;\n    for (unsigned i = 0; i < sizeof cases / sizeof cases[0]; ++i) {\n        finish_round(cases[i].current, cases[i].elapsed,\n                     cases[i].a, cases[i].b, &out);\n        printf(\"%u %u %u %u %u\\n\", cases[i].current, out.accepted,\n               out.faults, out.a, out.b);\n        Report e = cases[i].expected;\n        if (out.accepted != e.accepted || out.faults != e.faults ||\n            out.a != e.a || out.b != e.b) {\n            ++bad;\n        }\n    }\n    return bad;\n}\n",
+  "trace_build": {
+    "cmd": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-Werror",
+      "-I.",
+      "finish.c",
+      "-Wno-error=parentheses",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\trace.c",
+      "-o",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\check.exe"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "finish.c: In function 'finish_round':\nfinish.c:7:14: warning: suggest parentheses around assignment used as truth value [-Wparentheses]\n    7 |         if ( a.round = current &&a.round == b.round )\n      |              ^\n"
+  },
+  "all_rows": {
+    "cmd": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpmv0h_srz\\check.exe"
+    ],
+    "exit": 5,
+    "stdout": "7 1 0 210 1454\r\n8 1 1 210 1454\r\n9 2 1 4092 0\r\n10 2 2 4092 0\r\n11 2 2 4092 0\r\n12 3 2 300 400\r\n13 4 2 4092 0\r\n14 4 3 4092 0\r\n15 5 3 0 0\r\n",
+    "stderr": ""
+  }
+}

@@ -1347,3 +1347,13 @@
 /03-code_codex/D41-sample/v2-result.json -text
 /04-notes/D41-ready.c -text
 /04-notes/D41-stm32.md -text
+/02-logs/D42-2026-12-28.md -text
+/04-notes/D42-stm32.md -text
+/04-notes/D42-pair.c -text
+/03-code_codex/D42-frame/frame.h -text
+/03-code_codex/D42-frame/finish.c -text
+/03-code_codex/D42-frame/test.c -text
+/03-code_codex/D42-frame/finish-v1-result.json -text
+/03-code_codex/D42-frame/finish-v2-result.json -text
+/03-code_codex/D42-frame/fault-check.json -text
+/03-code_codex/D42-frame/recovery-check.json -text
