@@ -1,0 +1,141 @@
+{
+  "day": "D43",
+  "host_only": true,
+  "student_implementation_tested": false,
+  "compiler": "16.2.0",
+  "from_D36": "8b3f6f0b9865683bd37b034260279b9d13af7f73",
+  "original_hashes": {
+    "D36-periodic-report.c": "75d2deb4144b0f64741c7c562680c50f6143343759815089c7c97a859a984880",
+    "D30-periodic-types.h": "8fbfcca90a221243799ccd3e06ec6bf3b91db91d9a10a6b5c58e636bb8ea6138",
+    "D36-report-test.c": "1ce0b971969a58001f70d42c836484dd42914f2f43777a094974633b239f7f1d"
+  },
+  "files": {
+    "D30-periodic-types.h": "8fbfcca90a221243799ccd3e06ec6bf3b91db91d9a10a6b5c58e636bb8ea6138",
+    "D36-periodic-report.c": "75d2deb4144b0f64741c7c562680c50f6143343759815089c7c97a859a984880",
+    "sampler.h": "417594f5942001290c19f0328488d438d1addfcd2d1e76e710d4d7e19f5c2f44",
+    "start.c": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "test.c": "b371ac7d4df7669654c4e51d04e218598c7b076155280e18307aeef767bd664d"
+  },
+  "checks": [
+    {
+      "cmd": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "D36-periodic-report.c",
+        "D36-report-test.c",
+        "-o",
+        "old.exe"
+      ],
+      "exit": 0,
+      "expected": "",
+      "actual": "",
+      "diagnostics": ""
+    },
+    {
+      "cmd": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D43_vn2sep22\\old.exe"
+      ],
+      "exit": 0,
+      "expected": "112 0 0 103\n113 1 0 113\n145 1 2 143\n145 0 0 143\n153 1 0 153\n155 0 0 153\n7 1 0 4\n3000000005 1 299999999 3000000000\n",
+      "actual": "112 0 0 103\n113 1 0 113\n145 1 2 143\n145 0 0 143\n153 1 0 153\n155 0 0 153\n7 1 0 4\n3000000005 1 299999999 3000000000\n",
+      "diagnostics": ""
+    },
+    {
+      "cmd": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-fsyntax-only",
+        "-include",
+        "sampler.h",
+        "D36-periodic-report.c",
+        "test.c"
+      ],
+      "exit": 0,
+      "expected": "",
+      "actual": "",
+      "diagnostics": ""
+    },
+    {
+      "cmd": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-c",
+        "test.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D43_vn2sep22\\test.o"
+      ],
+      "exit": 0,
+      "expected": "",
+      "actual": "",
+      "diagnostics": ""
+    },
+    {
+      "cmd": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-I.",
+        "D36-periodic-report.c",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D43_vn2sep22\\probe.c",
+        "-o",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D43_vn2sep22\\probe.exe"
+      ],
+      "exit": 0,
+      "expected": "",
+      "actual": "",
+      "diagnostics": ""
+    },
+    {
+      "cmd": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\D43_vn2sep22\\probe.exe"
+      ],
+      "exit": 0,
+      "expected": "99 0 90 0\n100 1 100 0\n137 1 130 2\n137 0 130 0\n140 1 140 0\n",
+      "actual": "99 0 90 0\n100 1 100 0\n137 1 130 2\n137 0 130 0\n140 1 140 0\n",
+      "diagnostics": ""
+    }
+  ],
+  "first_attempt": {
+    "teacher_error": true,
+    "build": [
+      "gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "D36-periodic-report.c",
+      "D36-report-test.c",
+      "-o",
+      "old.exe"
+    ],
+    "build_exit": 0,
+    "failed_call": "check(['./old.exe'],old['stdout'],cwd=t)",
+    "error": "FileNotFoundError: [WinError 2] 系统找不到指定的文件。",
+    "run_exit": null,
+    "fix": "先确认临时目录下文件存在，再以可执行文件的完整路径创建进程。保持原构建命令、输入和预期输出一致。"
+  },
+  "probe": "#include \"sampler.h\"\n#include <stdio.h>\nint main(void)\n{\n    struct periodic_job job = {90, 10};\n    uint32_t points[] = {99, 100, 137, 137, 140};\n    uint32_t skipped = 0;\n    for (unsigned i = 0; i < 5; ++i) {\n        int run = periodic_report(&job, points[i], &skipped);\n        printf(\"%u %d %u %u\\n\", points[i], run, job.last_ms, skipped);\n    }\n    return 0;\n}\n",
+  "sampled_at": "2026-12-29T13:24:36+08:00"
+}

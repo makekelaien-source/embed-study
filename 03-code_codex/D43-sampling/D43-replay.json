@@ -1,0 +1,30 @@
+{
+  "command": [
+    "gcc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-Werror",
+    "-I../D43-review",
+    "D36-periodic-report.c",
+    "start.c",
+    "../D43-review/finish.c",
+    "D43-replay.c"
+  ],
+  "sha256": {
+    "D36-periodic-report.c": "75d2deb4144b0f64741c7c562680c50f6143343759815089c7c97a859a984880",
+    "start.c": "bf3f24e739908911e2df5d027260c419fe3227d00e567dc841d41e8fdd390941",
+    "../D43-review/finish.c": "127f1165d844e560b34d4105b2f124b263941f7a4c8fe82250c28f430a3a9e16",
+    "D43-replay.c": "c69bec9f66b8ef6404a1690c24bf2058a8331eeb2fd1bc7b7a6d9333444f030c",
+    "sampler.h": "417594f5942001290c19f0328488d438d1addfcd2d1e76e710d4d7e19f5c2f44",
+    "D30-periodic-types.h": "8fbfcca90a221243799ccd3e06ec6bf3b91db91d9a10a6b5c58e636bb8ea6138",
+    "../D43-review/frame.h": "62d857b18441129b684d8a3f0772c56c50fe35e0ed04bb2b10f4c0beaf94d419"
+  },
+  "expected": "1 0 1 0 210 0\n2 2 2 0 4092 0\n3 0 2 1 4092 0\n4 0 3 1 4092 0\n",
+  "actual": "1 0 1 0 210 0\n2 2 2 0 4092 0\n3 0 2 1 4092 0\n4 0 3 1 4092 0\n",
+  "exit": 0,
+  "build": 0
+}

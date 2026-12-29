@@ -1,0 +1,84 @@
+{
+  "host": "Windows",
+  "compiler": "16.2.0",
+  "source_snapshot": "e9a615eb2daa1d2570c27592eeb2bf08ace7771d",
+  "original_sha256": {
+    "finish.c": "127f1165d844e560b34d4105b2f124b263941f7a4c8fe82250c28f430a3a9e16",
+    "frame.h": "62d857b18441129b684d8a3f0772c56c50fe35e0ed04bb2b10f4c0beaf94d419",
+    "test.c": "a42f3d6317fbc416eb901ac9e94e5fb7e8899bd8aa7761a6ecd320c43963afde"
+  },
+  "tests": [
+    {
+      "name": "D42-original",
+      "flags": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-I."
+      ],
+      "files": {
+        "03-code_codex/D43-review/finish.c": "127f1165d844e560b34d4105b2f124b263941f7a4c8fe82250c28f430a3a9e16",
+        "03-code_codex/D43-review/test.c": "a42f3d6317fbc416eb901ac9e94e5fb7e8899bd8aa7761a6ecd320c43963afde"
+      },
+      "compile_exit": 0,
+      "compile_err": "",
+      "run_exit": 0,
+      "expected": "7 1 0 210 1454\n8 1 1 210 1454\n9 2 1 4092 0\n10 2 2 4092 0\n11 2 3 4092 0\n12 2 4 4092 0\n13 3 4 4092 0\n14 3 5 4092 0\n15 4 5 0 0\n",
+      "actual": "7 1 0 210 1454\n8 1 1 210 1454\n9 2 1 4092 0\n10 2 2 4092 0\n11 2 3 4092 0\n12 2 4 4092 0\n13 3 4 4092 0\n14 3 5 4092 0\n15 4 5 0 0\n",
+      "stderr": ""
+    },
+    {
+      "name": "D43-review",
+      "flags": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-I."
+      ],
+      "files": {
+        "03-code_codex/D43-review/finish.c": "127f1165d844e560b34d4105b2f124b263941f7a4c8fe82250c28f430a3a9e16",
+        "03-code_codex/D43-review/D43-review.c": "9f29b76f17bc5a6d27c3ee5fa64af2f37387fe3fb4d31e5c7cb645a91e0d414b"
+      },
+      "compile_exit": 0,
+      "compile_err": "",
+      "run_exit": 0,
+      "expected": "9 1 0 4092 0\n10 1 1 4092 0\n11 1 2 4092 0\n",
+      "actual": "9 1 0 4092 0\n10 1 1 4092 0\n11 1 2 4092 0\n",
+      "stderr": ""
+    },
+    {
+      "name": "D43-time",
+      "flags": [
+        "gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-I."
+      ],
+      "files": {
+        "04-notes/D43-time.c": "73e10a8eb701280249902344948b504411ed5d48e7f9f366349728acedd5a816"
+      },
+      "compile_exit": 0,
+      "compile_err": "",
+      "run_exit": 0,
+      "expected": "late=3 age=15 since_delivery=12\n",
+      "actual": "late=3 age=15 since_delivery=12\n",
+      "stderr": ""
+    }
+  ],
+  "sampled_at": "2026-12-29T12:38:48+08:00"
+}
